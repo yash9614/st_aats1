@@ -26,7 +26,8 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [codebasics_pvalue_hypothesis_testing.md](codebasics_pvalue_hypothesis_testing.md) | P-value hypothesis testing (marketing campaign sales increase) |
 | [codebasics_ab_design_comparison.md](codebasics_ab_design_comparison.md) | A/B website design comparison using two-sample Z-test |
 | [codebasics_ttest_chisquared.md](codebasics_ttest_chisquared.md) | One-sample t-test and chi-squared tests (goodness of fit & independence) |
-| [krish_naik_stats_notes_index.md](krish_naik_stats_notes_index.md) | Structured index of Krish Naik / Codebasics-style stats PDF notes (distributions, hypothesis testing, CLT, etc.) |
+| [krish_naik_stats_notes_index.md](krish_naik_stats_notes_index.md) | Structured index of Krish Naik / Codebasics-style stats PDF notes |
+| [krish_naik_stats_extracted_notes.md](krish_naik_stats_extracted_notes.md) | OCR-extracted key concepts from Krish Naik stats PDFs (CLT, Normal, Hypothesis Testing, P-value, Z-score) |
 | [statistics_interview_questions.md](statistics_interview_questions.md) | High-priority conceptual interview questions |
 | [statistics_interview_answers.md](statistics_interview_answers.md) | Concise answers to the conceptual questions |
 | [practical_interview_questions.md](practical_interview_questions.md) | Coding-style questions |
@@ -38,7 +39,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 1. [Codebasics Key Takeaways](codebasics_key_takeaways.md) — foundations
 2. [Descriptive Statistics & Outliers](descriptive_statistics_outliers.md) + [Formulas Cheatsheet](formulas_cheatsheet.md)
 3. [Probability Theory](probability_theory.md)
-4. [Krish Naik Stats Notes Index](krish_naik_stats_notes_index.md)
+4. [Krish Naik Stats Notes Index](krish_naik_stats_notes_index.md) + [Extracted Notes](krish_naik_stats_extracted_notes.md)
 5. [Inferential Statistics](inferential_statistics.md) (CLT, CIs, p-values, multicollinearity)
 6. [A/B Testing](ab_testing.md) + [Concepts Notes](concepts_notes.md)
 7. [Practical Python Examples](practical_python_examples.md)
@@ -79,7 +80,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 
 - StrataScratch statistics and probability interview materials
 - Codebasics Math & Stats takeaway PDFs
-- Krish Naik / related stats lecture notes (see `krish_naik_stats_notes_index.md`)
+- Krish Naik / related stats lecture notes (see index + extracted notes)
 - Practical coding-style statistics interview questions
 
 Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
