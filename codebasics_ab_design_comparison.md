@@ -17,9 +17,9 @@ Columns in both: `user_id`, `time_spent_minutes`
 ### Hypotheses
 
 - **H₀:** Design B does not lead to higher average time spent  
-  \( \mu_B \leq \mu_A \)
+  $\mu_B \leq \mu_A$
 - **H₁:** Design B leads to higher average time spent  
-  \( \mu_B > \mu_A \)
+  $\mu_B > \mu_A$
 
 (One-tailed / right-tailed test)
 

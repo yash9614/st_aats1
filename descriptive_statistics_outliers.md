@@ -78,9 +78,9 @@ Outliers can be identified using a normal distribution and standard deviation, a
 **Z-score** shows how many standard deviations a data point is from the mean.
 
 **Formula**:
-\[
+$$
 z = \frac{x - \mu}{\sigma}
-\]
+$$
 
 **Uses**:
 - Comparing datasets

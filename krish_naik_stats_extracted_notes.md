@@ -11,9 +11,9 @@ Cleaned and structured notes extracted via OCR from the image-based PDF lectures
 **Key points from the notes:**
 - The CLT relies on the **sampling distribution** (the probability distribution of a statistic over many samples).
 - The sampling distribution of the **sample mean** becomes approximately **normal** when the sample size is large enough, **regardless of the original population distribution** (normal, Poisson, binomial, etc.).
-- Rule of thumb: \( n \geq 30 \) is usually sufficient.
-- Notation from notes: Sample mean \( \bar{X} \sim \mathcal{N}(\mu, \frac{\sigma^2}{n}) \) for large \( n \).
-- Population data: \( x_1, x_2, \dots \) with mean \( \mu \) and variance \( \sigma^2 \).
+- Rule of thumb: $n \geq 30$ is usually sufficient.
+- Notation from notes: Sample mean $\bar{X} \sim \mathcal{N}(\mu, \frac{\sigma^2}{n})$ for large $n$.
+- Population data: $x_1, x_2, \dots$ with mean $\mu$ and variance $\sigma^2$.
 - The sampling distribution of the mean is Gaussian/Normal.
 
 **Interview takeaway:** Even if the population is not normal, the distribution of sample means is approximately normal for large samples. This is why we can use z-tests and t-tests in practice.
@@ -27,15 +27,15 @@ Cleaned and structured notes extracted via OCR from the image-based PDF lectures
 **Key points:**
 - Continuous probability distribution for a real-valued random variable.
 - Bell-shaped curve.
-- Notation: \( X \sim \mathcal{N}(\mu, \sigma^2) \)
-- Parameters: Mean \( \mu \), Variance \( \sigma^2 \)
+- Notation: $X \sim \mathcal{N}(\mu, \sigma^2)$
+- Parameters: Mean $\mu$, Variance $\sigma^2$
 - Mean = Median = Mode (symmetric).
 - Examples given: Weights of students, Heights of students, etc.
 
 **Empirical Rule (68-95-99.7 Rule)** from the notes:
-- ~68% of data within \( \pm 1\sigma \)
-- ~95% within \( \pm 2\sigma \)
-- ~99.7% within \( \pm 3\sigma \)
+- ~68% of data within $\pm 1\sigma$
+- ~95% within $\pm 2\sigma$
+- ~99.7% within $\pm 3\sigma$
 
 ---
 
@@ -45,7 +45,7 @@ Cleaned and structured notes extracted via OCR from the image-based PDF lectures
 
 **Key points:**
 - Standard Normal: Mean = 0, Standard Deviation = 1.
-- Z-score formula: \( z = \frac{x - \mu}{\sigma} \)
+- Z-score formula: $z = \frac{x - \mu}{\sigma}$
 - Answers the question: "How many standard deviations is this value away from the mean?"
 - Used to standardize any normal distribution.
 
@@ -76,8 +76,8 @@ Cleaned and structured notes extracted via OCR from the image-based PDF lectures
 - The p-value is the probability of observing the data (or something more extreme) if the null hypothesis is true.
 - Used to decide whether to reject H₀.
 - Example in notes: Coin fairness test (H₀: coin is fair, p = 0.5).
-- Significance level (\( \alpha \)) is the threshold for rejection (commonly 0.05).
-- If p-value < \( \alpha \) → reject H₀.
+- Significance level ($\alpha$) is the threshold for rejection (commonly 0.05).
+- If p-value < $\alpha$ → reject H₀.
 
 ---
 
