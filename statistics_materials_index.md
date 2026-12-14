@@ -15,6 +15,27 @@
 | [statistics_interview_answers.md](statistics_interview_answers.md) | Concise answers to the conceptual questions |
 | [practical_interview_questions.md](practical_interview_questions.md) | Coding-style questions |
 | [practical_interview_solutions.md](practical_interview_solutions.md) | Working Python solutions with notes and edge-case handling |
+| [probability_theory.md](probability_theory.md) | Probability rules, Bayes, total probability, expected value and variance, counting |
+| [distributions.md](distributions.md) | Distribution reference table, chooser diagram, worked examples |
+| [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md) | Sampling bias, CLT, SE, bootstrap, confidence intervals |
+| [anova_chi_square_nonparametric.md](anova_chi_square_nonparametric.md) | ANOVA, chi-square, Fisher's exact, permutation and rank tests, multiple testing |
+| [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, prediction intervals, nonlinear regression |
+| [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial, Thompson sampling, naive Bayes |
+
+## Book Notes: Practical Statistics for Data Scientists (2nd ed.)
+
+| File | Description |
+|------|-------------|
+| [Index](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | Chapter map, study order, links to code |
+| [Ch 1 EDA](docs/pdf_notes/practical_statistics_for_data_scientists/ch01_exploratory_data_analysis.md) | Data types, location, variability, distributions, correlation |
+| [Ch 2 Sampling](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md) | Bias, sampling distributions, bootstrap, CIs, distributions |
+| [Ch 3 Experiments](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md) | A/B tests, permutation tests, p-values, t-tests, multiple testing, ANOVA, chi-square, bandits, power |
+| [Ch 4 Regression](docs/pdf_notes/practical_statistics_for_data_scientists/ch04_regression_and_prediction.md) | Simple and multiple regression, factors, interpretation, diagnostics, splines |
+| [Ch 5 Classification](docs/pdf_notes/practical_statistics_for_data_scientists/ch05_classification.md) | Naive Bayes, LDA, logistic regression, metrics, imbalanced data |
+| [Ch 6 Statistical ML](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md) | KNN, trees, bagging, random forest, boosting |
+| [Ch 7 Unsupervised](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md) | PCA, K-means, hierarchical, model-based clustering, scaling |
+| [Interview Q&A](docs/pdf_notes/practical_statistics_for_data_scientists/interview_questions.md) | 50 questions with answers |
+| [code/](code/README.md) | 10 runnable Python scripts + [requirements.txt](requirements.txt) |
 
 ## Topics Covered (aligned with common StrataScratch / FAANG questions)
 
@@ -43,6 +64,17 @@
 - Regression discontinuity designs
 - Sampling bias types
 
+### Added from Practical Statistics for Data Scientists
+- Robust estimates (trimmed mean, MAD), density plots, hexbin and contour plots, contingency tables
+- Selection bias, regression to the mean, bootstrap, sampling distributions
+- Distributions: binomial, Poisson, exponential, Weibull, t, chi-square, F; QQ-plots and long tails
+- Permutation tests, Welch t-test, ANOVA, Fisher's exact test, multiple testing (Bonferroni, Holm, FDR), degrees of freedom
+- Multi-arm bandits, power and sample size
+- Regression diagnostics, confidence vs prediction intervals, dummy coding, interactions, splines and GAMs
+- Naive Bayes, LDA, logistic regression, ROC/AUC, lift, imbalanced data
+- KNN, decision trees, random forests, boosting (XGBoost)
+- PCA, K-means, hierarchical clustering, Gaussian mixtures, Gower's distance
+
 ### Modeling / Systems
 - Ordinary least squares with standard errors
 - Weighted least squares
@@ -56,6 +88,7 @@
 - StrataScratch statistics & probability articles and questions
 - Codebasics Math & Stats takeaway PDFs
 - Practical coding-style statistics interview questions
+- *Practical Statistics for Data Scientists*, 2nd ed. (Bruce, Bruce & Gedeck, O'Reilly 2020)
 
 ## Related Repository
 
@@ -63,4 +96,4 @@ Practical NLP notes and solved notebooks: [yash9614/grnd_a](https://github.com/y
 
 ---
 
-**Last updated**: November 2026
+**Last updated**: December 2026

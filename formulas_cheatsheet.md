@@ -44,3 +44,84 @@ Quick reference for commonly used formulas. All notation follows standard conven
 
 - Normal data: ~68% within $\pm 1\sigma$, ~95% within $\pm 2\sigma$, ~99.7% within $\pm 3\sigma$.
 - Outlier flag: $|z| > 3$ or outside $[Q_1 - 1.5\,IQR,\ Q_3 + 1.5\,IQR]$.
+
+## Robust Statistics & EDA (Practical Statistics for Data Scientists, Ch 1)
+
+| Quantity | Formula |
+|----------|---------|
+| Weighted mean | $\bar{x}_w = \frac{\sum w_i x_i}{\sum w_i}$ |
+| Trimmed mean | $\bar{x}_{trim} = \frac{1}{n-2p}\sum_{i=p+1}^{n-p} x_{(i)}$ (sorted values) |
+| Mean absolute deviation | $\frac{1}{n}\sum \lvert x_i - \bar{x} \rvert$ |
+| Median absolute deviation | $\text{MAD} = \operatorname{median}(\lvert x_i - m \rvert)$, with $\sigma \approx 1.4826\,\text{MAD}$ |
+| Pearson correlation | $r = \frac{\sum (x_i-\bar x)(y_i-\bar y)}{(n-1)s_x s_y}$ |
+| Expected value | $E[X] = \sum x_i\,p(x_i)$ |
+
+## More Distributions (Ch 2)
+
+| Distribution | PMF / PDF | Mean | Variance |
+|--------------|-----------|------|----------|
+| Binomial($n,p$) | $\binom{n}{k}p^k(1-p)^{n-k}$ | $np$ | $np(1-p)$ |
+| Poisson($\lambda$) | $\frac{\lambda^k e^{-\lambda}}{k!}$ | $\lambda$ | $\lambda$ |
+| Exponential($\lambda$) | $\lambda e^{-\lambda x}$ | $1/\lambda$ | $1/\lambda^2$ |
+| Chi-square($k$) | sum of $k$ squared standard normals | $k$ | $2k$ |
+| Student's $t_\nu$ | heavier-tailed than the normal | $0$ | $\frac{\nu}{\nu-2}$ |
+
+Details: [distributions.md](distributions.md)
+
+## Sampling & Bootstrap (Ch 2)
+
+| Quantity | Formula |
+|----------|---------|
+| Standard error (proportion) | $SE = \sqrt{\hat p(1-\hat p)/n}$ |
+| CI for a proportion | $\hat p \pm z_{\alpha/2}\sqrt{\hat p(1-\hat p)/n}$ |
+| Bootstrap SE | SD of $B$ statistics, each computed on a resample drawn with replacement |
+| Bootstrap percentile CI | $[\,q_{\alpha/2},\ q_{1-\alpha/2}\,]$ of the bootstrap statistics |
+
+## Tests (Ch 3)
+
+| Quantity | Formula |
+|----------|---------|
+| Welch t (two samples) | $t = \frac{\bar x_1 - \bar x_2}{\sqrt{s_1^2/n_1 + s_2^2/n_2}}$ |
+| Two-proportion z | $z = \frac{\hat p_1-\hat p_2}{\sqrt{\hat p(1-\hat p)(1/n_1+1/n_2)}}$, with $\hat p$ the pooled rate |
+| One-way ANOVA | $F = \frac{SS_B/(k-1)}{SS_W/(N-k)}$ |
+| Chi-square expected count | $E_{ij} = R_i C_j / N$, $df=(r-1)(c-1)$ |
+| Permutation p-value | $\frac{\#\{T^* \ge T_{obs}\}+1}{R+1}$ |
+| Family-wise error | $1-(1-\alpha)^m$, Bonferroni $\alpha/m$ |
+| Sample size (two proportions, approx.) | $n \approx \frac{(z_{1-\alpha/2}+z_{1-\beta})^2\,[p_1(1-p_1)+p_2(1-p_2)]}{(p_1-p_2)^2}$ per group |
+
+## Regression (Ch 4)
+
+| Quantity | Formula |
+|----------|---------|
+| OLS | $\hat\beta=(X^\top X)^{-1}X^\top y$ |
+| Slope (simple) | $\hat b_1 = r\,s_y/s_x$ |
+| RMSE | $\sqrt{\frac{1}{n}\sum (y_i-\hat y_i)^2}$ |
+| $R^2$ / adjusted $R^2$ | $1-\frac{SS_{res}}{SS_{tot}}$, $\ 1-(1-R^2)\frac{n-1}{n-p-1}$ |
+| AIC | $2P + n\log(RSS/n)$ |
+| VIF | $1/(1-R_j^2)$ |
+| Leverage cutoff | $h_{ii} > 2(p+1)/n$ |
+| Cook's distance cutoff | $D_i > 4/(n-p-1)$ |
+
+## Classification (Ch 5)
+
+| Quantity | Formula |
+|----------|---------|
+| Logistic | $p = 1/(1+e^{-(b_0+b^\top x)})$, $\log\frac{p}{1-p} = b_0+b^\top x$ |
+| Odds ratio | $e^{b_j}$ |
+| Precision / Recall | $\frac{TP}{TP+FP}$ / $\frac{TP}{TP+FN}$ |
+| Specificity | $\frac{TN}{TN+FP}$ |
+| F1 | $2\cdot\frac{\text{precision}\cdot\text{recall}}{\text{precision}+\text{recall}}$ |
+| Lift (top decile) | (rate of 1s in the top decile) / (overall rate of 1s) |
+
+## ML & Unsupervised (Ch 6–7)
+
+| Quantity | Formula |
+|----------|---------|
+| Euclidean / Manhattan | $\sqrt{\sum (x_i-u_i)^2}$ / $\sum \lvert x_i-u_i \rvert$ |
+| Gini impurity | $\sum_k p_k(1-p_k)$ |
+| Entropy | $-\sum_k p_k \log_2 p_k$ |
+| K-means objective | $\sum_k \sum_{i\in C_k}\lVert x_i-\mu_k\rVert^2$ |
+| PCA | Eigenvectors of the covariance matrix. The variance explained by PC $j$ is $\lambda_j/\sum\lambda$ |
+| BIC | $P\ln n - 2\ln \hat L$ |
+
+*Formulas in the sections above added from Practical Statistics for Data Scientists, 2nd ed. See the [chapter notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md).*
