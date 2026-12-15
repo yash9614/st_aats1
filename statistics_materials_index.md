@@ -3,7 +3,7 @@
 ## Start Here
 
 - **[ROADMAP.md](ROADMAP.md)**: phased learning path (Phase 0–13)
-- **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**: 60 concepts for quick recall
+- **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**: 72 concepts for quick recall
 
 ## Core Notes (this repository)
 
@@ -32,6 +32,9 @@
 | [clustering_anomaly_detection.md](clustering_anomaly_detection.md) | DBSCAN, silhouette, Isolation Forest, choosing a clustering method |
 | [math_foundations.md](math_foundations.md) | Linear algebra and calculus for statistics and ML |
 | [interview_qa_extended.md](interview_qa_extended.md) | 45 more interview Q&As |
+| [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md) | Worked problems with checked answers (descriptive, CIs, z/t/proportion, chi-square, ANOVA, regression, A/B, Simpson's paradox) |
+| [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) | Variable types, NOIR scales, sampling techniques, missing data, parametric vs non-parametric |
+| [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) | 38 round-3 interview Q&As |
 
 ## Book Notes: Practical Statistics for Data Scientists (2nd ed.)
 
@@ -46,7 +49,9 @@
 | [Ch 6 Statistical ML](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md) | KNN, trees, bagging, random forest, boosting |
 | [Ch 7 Unsupervised](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md) | PCA, K-means, hierarchical, model-based clustering, scaling |
 | [Interview Q&A](docs/pdf_notes/practical_statistics_for_data_scientists/interview_questions.md) | 50 questions with answers |
-| [code/](code/README.md) | 16 runnable Python scripts + [requirements.txt](requirements.txt) |
+| [Glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md) | 196 key terms from the book's 49 "Key Terms" boxes, with synonyms |
+| [Deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md) | Vast search effect, target shuffling, regression to the mean, weighted median, failure rates, sampling designs, two-way ANOVA, Chebyshev |
+| [code/](code/README.md) | 19 runnable Python scripts + [requirements.txt](requirements.txt) |
 
 ## Topics Covered (aligned with common StrataScratch / FAANG questions)
 
@@ -94,6 +99,12 @@
 - DBSCAN, silhouette score, Isolation Forest
 - Vectors, projections, eigenvectors, PCA geometry, OLS derivation, gradient descent
 
+### Added in round 3 (Krish Naik "Complete Statistics" folder + book deep dives)
+- Measurement scales (NOIR), sampling designs with simulated SEs, MCAR/MAR/MNAR and imputation
+- Outlier masking, modified z-score, coefficient of variation, kurtosis, Chebyshev, Simpson's paradox
+- z and t CIs, one-proportion z-test, chi-square GOF, Yates vs Fisher, ANOVA table by hand, Tukey HSD, two-way ANOVA
+- Vast search effect, target shuffling, regression to the mean, weighted median, failure-rate estimation
+
 ### Modeling / Systems
 - Ordinary least squares with standard errors
 - Weighted least squares
@@ -109,6 +120,7 @@
 - Practical coding-style statistics interview questions
 - *Practical Statistics for Data Scientists*, 2nd ed. (Bruce, Bruce & Gedeck, O'Reilly 2020)
 - [yash9614/Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) Stats and ML folders (Krish Naik notes)
+- [krishnaik06/The-Grand-Complete-Data-Science-Materials, Complete Statistics](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (round 3)
 
 ## Related Repository
 

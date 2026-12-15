@@ -147,4 +147,25 @@ Details: [distributions.md](distributions.md)
 | Gradient descent | $\theta_j:=\theta_j-\alpha\,\partial J/\partial\theta_j$ |
 | Eigen equation | $A\mathbf u=\lambda\mathbf u$ |
 
+## Round 3 Additions (Krish Naik "Complete Statistics" + PSDS deep dives)
+
+| Quantity | Formula |
+|----------|---------|
+| Coefficient of variation | $\text{CV}=s/\bar x$ (ratio-scale data only) |
+| Excess kurtosis | $\frac{1}{n}\sum\left(\frac{x_i-\bar x}{s}\right)^4-3$ (0 for the normal) |
+| Modified z-score | $M_i=0.6745\,(x_i-\tilde x)/\text{MAD}$; flag $\lvert M_i\rvert>3.5$ |
+| Chebyshev | $P(\lvert X-\mu\rvert\ge k\sigma)\le 1/k^2$ |
+| z-interval / t-interval | $\bar x\pm z_{\alpha/2}\,\sigma/\sqrt n$ and $\bar x\pm t_{\alpha/2,n-1}\,s/\sqrt n$ |
+| One-proportion z | $z=(\hat p-p_0)/\sqrt{p_0(1-p_0)/n}$ |
+| Two-tailed p from z | $p=2\,(1-\Phi(\lvert z\rvert))$ |
+| Chi-square GOF / independence | $\chi^2=\sum (O-E)^2/E$; $df=k-1$ or $(r-1)(c-1)$; $E_{ij}=R_iC_j/N$ |
+| Yates correction (2×2) | $\chi^2_Y=\sum(\lvert O-E\rvert-0.5)^2/E$ |
+| One-way ANOVA | $SS_T=SS_B+SS_W$, $F=\dfrac{SS_B/(k-1)}{SS_W/(N-k)}$, $\eta^2=SS_B/SS_T$ |
+| Two-way ANOVA model | $y_{ijk}=\mu+\alpha_i+\beta_j+(\alpha\beta)_{ij}+\varepsilon_{ijk}$ |
+| Spearman (no ties) | $r_s=1-\dfrac{6\sum d_i^2}{n(n^2-1)}$ |
+| Regression to the mean | $E[X_2\mid X_1]\approx\mu+\rho\,(X_1-\mu)$ |
+| Poisson rate exact CI | $\left[\chi^2_{0.025}(2k)/2T,\ \chi^2_{0.975}(2k+2)/2T\right]$; 0 events: upper bound $\approx 3/T$ |
+
+Details: [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md), [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md).
+
 Details: [descriptive_statistics_extras.md](descriptive_statistics_extras.md), [distributions.md](distributions.md), [model_evaluation_metrics.md](model_evaluation_metrics.md), [clustering_anomaly_detection.md](clustering_anomaly_detection.md), [math_foundations.md](math_foundations.md). Learning path: [ROADMAP.md](ROADMAP.md).

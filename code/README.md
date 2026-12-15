@@ -1,6 +1,6 @@
 # Code — Practical Statistics for Data Scientists (Python)
 
-Runnable Python scripts. 01–10 follow the chapters of *Practical Statistics for Data Scientists*, 2nd ed. 11–16 cover the round-2 topics from the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience). They use synthetic data (fixed random seeds), so no downloads are needed.
+Runnable Python scripts. 01–10 follow the chapters of *Practical Statistics for Data Scientists*, 2nd ed. 11–16 cover the round-2 topics from the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience). 17–18 reproduce the round-3 [casebook](../stats_casebook_worked_problems.md), adapted from the Krish Naik "Complete Statistics" folder, and 19 simulates the [PSDS deep dives](../docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md). They use synthetic data (fixed random seeds), so no downloads are needed.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
@@ -26,9 +26,12 @@ python code/01_eda_location_variability.py
 | [14_model_evaluation_cv_regularization.py](14_model_evaluation_cv_regularization.py) | KN ML | MAE/MSE/RMSE, adjusted R², precision/recall/F1/F-beta, KFold/Stratified/TimeSeries/LOOCV, bias-variance, RidgeCV/LassoCV/ElasticNetCV |
 | [15_clustering_anomaly_detection.py](15_clustering_anomaly_detection.py) | KN ML | DBSCAN vs K-means on moons, core/border/noise points, silhouette by hand, Isolation Forest scores |
 | [16_ols_gradient_descent_pca_math.py](16_ols_gradient_descent_pca_math.py) | KN Stats/ML | OLS closed form vs gradient descent vs matrix form, R² = 1 − SSR/SST, PCA via eigen-decomposition and projection |
+| [17_casebook_inferential_tests.py](17_casebook_inferential_tests.py) | KN Complete Statistics | Two-tailed z-test, z vs t CIs, one-proportion z, chi-square GOF, tips chi-square by hand vs scipy (Yates), ANOVA table by hand + Tukey HSD, paired t, OLS slope test, A/B (Welch t, chi-square, Fisher) |
+| [18_descriptive_casebook_outliers.py](18_descriptive_casebook_outliers.py) | KN Complete Statistics | Population vs sample variance and CV, quartile methods, page-load outlier and log, z-score masking vs IQR vs MAD, kurtosis, Simpson's paradox |
+| [19_book_gap_simulations.py](19_book_gap_simulations.py) | 1–4 | Vast search effect and target shuffling, regression to the mean, SRS vs stratified vs cluster vs systematic SEs, weighted median, failure-rate CI and rule of three, two-way ANOVA with interaction |
 
 Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
 
 Chapter notes: [docs/pdf_notes/practical_statistics_for_data_scientists/](../docs/pdf_notes/practical_statistics_for_data_scientists/README.md)
 
-"KN" means the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Stats and ML folders). See the [ROADMAP](../ROADMAP.md) for where each script fits.
+"KN" means the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Stats and ML folders). "KN Complete Statistics" means the [Complete Statistics folder](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) of krishnaik06/The-Grand-Complete-Data-Science-Materials. See the [ROADMAP](../ROADMAP.md) for where each script fits.

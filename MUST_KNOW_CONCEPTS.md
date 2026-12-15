@@ -1,10 +1,15 @@
 # Must-Know Statistics Concepts (Quick Recall)
 
-The ~60 concepts that come up most in data-science interviews and work, one or two lines each, with a link to the deeper note. The order follows the [ROADMAP](ROADMAP.md).
+The ~70 concepts that come up most in data-science interviews and work, one or two lines each, with a link to the deeper note. The order follows the [ROADMAP](ROADMAP.md).
 
 ```mermaid
 mindmap
   root((Statistics for DS))
+    Data and design
+      Scales NOIR
+      Sampling designs
+      Missing data
+      Simpson's paradox
     Describe
       Mean median mode
       Variance SD IQR
@@ -109,6 +114,21 @@ mindmap
 58. **K-means, hierarchical clustering and DBSCAN.** Spherical clusters with K up front; a dendrogram; density-based clusters that find arbitrary shapes and noise. → [clustering_anomaly_detection.md](clustering_anomaly_detection.md)
 59. **Silhouette score.** $(b-a)/\max(a,b)$. Near 1 means well-separated clusters.
 60. **Isolation Forest.** Anomalies are isolated in fewer random splits.
+
+## Data, design and robustness (round 3)
+61. **Measurement scales (NOIR).** Nominal, ordinal, interval, ratio. The scale decides which summaries and tests are valid. → [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md)
+62. **Sampling designs.** SRS; stratified (lower SE); systematic (watch for periodic lists); cluster (cheap, higher SE); convenience (biased).
+63. **Missing-data mechanisms.** MCAR (deletion OK), MAR (impute from observed columns, MICE), MNAR (sensitivity analysis).
+64. **Simpson's paradox.** Subgroup trends reverse when pooled because of a confounder. Stratify or randomize. → [casebook](stats_casebook_worked_problems.md#simpsons-paradox)
+65. **Outlier masking.** Outliers inflate the SD and hide from $\lvert z\rvert>3$. Prefer IQR fences or the median/MAD modified z.
+66. **Kurtosis and CV.** Kurtosis measures tail heaviness (excess 0 for the normal). CV $=s/\bar x$ compares relative spread.
+67. **Chebyshev's inequality.** At least $1-1/k^2$ of any distribution lies within $k$ SD.
+68. **One-proportion z-test and two-tailed p.** $z=(\hat p-p_0)/\sqrt{p_0(1-p_0)/n}$. Two-sided $p=2(1-\Phi(\lvert z\rvert))$.
+69. **Yates vs Fisher.** scipy's 2×2 chi-square uses Yates by default. Use Fisher's exact test when expected counts are below 5.
+70. **ANOVA family and post-hoc.** One-way, repeated measures, factorial (interactions). After a significant F, use Tukey HSD.
+71. **Vast search effect and target shuffling.** Many tries guarantee false finds. Permute the target and repeat the whole search. → [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md)
+72. **Regression to the mean.** Extreme scores are partly luck and move back towards the mean. Use a control group.
+
 
 ---
 

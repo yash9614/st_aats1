@@ -1,6 +1,6 @@
 # Statistics for Data Science — Roadmap
 
-A phased learning path through this repo. Each phase lists what to learn, which repo files to read, the matching chapter of *Practical Statistics for Data Scientists* (2nd ed., abbreviated **PSDS**), the related Krish Naik lecture PDFs in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) or [/ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML), runnable code, and a checkpoint for testing yourself.
+A phased learning path through this repo. Each phase lists what to learn, which repo files to read, the matching chapter of *Practical Statistics for Data Scientists* (2nd ed., abbreviated **PSDS**), the related Krish Naik lecture PDFs in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) or [/ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML), runnable code, and a checkpoint for testing yourself. Round 3 adds worked problems from the [Krish Naik "Complete Statistics" folder](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (marked **KN-CS**) and PSDS deep dives.
 
 > Time estimates assume about 1 hour a day. Short on time? Do the **Must-know** items first ([MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)).
 
@@ -50,19 +50,22 @@ flowchart TD
 - **Checkpoint:** derive $\hat b_1$ for simple regression, and explain why PCA uses the eigenvectors of the covariance matrix.
 
 ## Phase 1 — Descriptive statistics and EDA
-- **Learn:** data types; mean, median, mode, trimmed mean; range, variance, SD, IQR, MAD; percentiles and the five-number summary; histograms, KDE, boxplots; skewness; covariance and correlation.
+- **Learn:** data types and measurement scales (NOIR); mean, median, mode, trimmed mean, weighted median; coefficient of variation; kurtosis; outlier masking; range, variance, SD, IQR, MAD; percentiles and the five-number summary; histograms, KDE, boxplots; skewness; covariance and correlation.
 - **Read:**
   - [descriptive_statistics_outliers.md](descriptive_statistics_outliers.md)
   - [descriptive_statistics_extras.md](descriptive_statistics_extras.md)
   - [PSDS Ch 1](docs/pdf_notes/practical_statistics_for_data_scientists/ch01_exploratory_data_analysis.md)
   - [codebasics_key_takeaways.md](codebasics_key_takeaways.md)
+  - [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) (sections 1–3, 5)
 - **Practice:**
+  - [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md) (descriptive cases, outlier masking, Simpson's paradox)
   - [codebasics_climate_stability_analysis.md](codebasics_climate_stability_analysis.md)
   - [codebasics_sports_league_outliers.md](codebasics_sports_league_outliers.md)
   - [codebasics_workhours_outliers.md](codebasics_workhours_outliers.md)
   - [codebasics_pandas_exercise_solutions.md](codebasics_pandas_exercise_solutions.md)
 - **Krish Naik PDFs:** `1-6-Stats`, `1-Measure Of Central Tendency`, `2-Measure Of Dispersion`, `5-Percentiles And Quartiles`, `6-5 number summary`, `7-Histogram And skewness`, `8-Correlation And Coefficient`
-- **Code:** [01](code/01_eda_location_variability.py), [11](code/11_descriptive_five_number_skew.py)
+- **KN-CS:** `stats1.pdf` (data and variable types, mean vs median with an outlier), `Stats_Practicals.ipynb` (z-score vs IQR outliers), the descriptive section of `Final Stats Intrerview Q&A.pdf`
+- **Code:** [01](code/01_eda_location_variability.py), [11](code/11_descriptive_five_number_skew.py), [18](code/18_descriptive_casebook_outliers.py)
 - **Checkpoint:** given a skewed dataset, choose and justify a center and spread, and find its outliers with the IQR fences.
 
 ## Phase 2 — Probability
@@ -80,21 +83,22 @@ flowchart TD
 - **Checkpoint:** pick the right distribution for five real scenarios, and explain why the PDF is the slope of the CDF.
 
 ## Phase 4 — Sampling, CLT and bootstrap
-- **Learn:** random and stratified sampling, sample bias and selection bias, regression to the mean, sampling distributions, the CLT, standard error, the bootstrap.
-- **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [inferential_statistics.md](inferential_statistics.md) (CLT, bias)
+- **Learn:** random, stratified, systematic and cluster sampling, sample bias and selection bias, the vast search effect and target shuffling, regression to the mean, sampling distributions, the CLT, standard error, the bootstrap.
+- **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [inferential_statistics.md](inferential_statistics.md) (CLT, bias), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) (section 4), [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md)
 - **PSDS:** [Ch 2](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md)
 - **Krish Naik PDFs:** `12-Central Limit Theorem`
-- **Code:** [03](code/03_bootstrap_ci_clt.py)
+- **Code:** [03](code/03_bootstrap_ci_clt.py), [19](code/19_book_gap_simulations.py)
 - **Checkpoint:** explain the difference between SD and SE, and bootstrap a CI for a median.
 
 ## Phase 5 — Estimation and confidence intervals
 - **Learn:** point vs interval estimates, z and t intervals, intervals for proportions, how sample size changes the margin of error, interpreting a CI correctly.
-- **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) (estimates), [codebasics_confidence_interval_exercise.md](codebasics_confidence_interval_exercise.md)
-- **Krish Naik PDFs:** `13-Estimates`
+- **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) (estimates), [codebasics_confidence_interval_exercise.md](codebasics_confidence_interval_exercise.md), [casebook CIs](stats_casebook_worked_problems.md#confidence-intervals-z-and-t)
+- **Krish Naik PDFs:** `13-Estimates`; **KN-CS:** `stats4.pdf` and `stats5.pdf` (z and t intervals for the exam-score example)
+- **Code:** [17](code/17_casebook_inferential_tests.py) (section 2)
 - **Checkpoint:** compute 90%, 95% and 99% CIs by hand and explain why they get wider.
 
 ## Phase 6 — Hypothesis testing
-- **Learn:** $H_0$ and $H_1$, one- vs two-tailed tests, p-values, alpha, Type I and II errors, power; z vs t; one-sample, paired and Welch t-tests; chi-square; ANOVA; permutation and rank tests; multiple testing.
+- **Learn:** $H_0$ and $H_1$, one- vs two-tailed tests, p-values, alpha, Type I and II errors, power; z vs t; one-sample, paired and Welch t-tests; the one-proportion z-test; chi-square (goodness of fit, independence, Yates vs Fisher); ANOVA (one-way by hand, Tukey HSD, repeated measures, two-way); permutation and rank tests; multiple testing.
 - **Read:**
   - [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md)
   - [inferential_statistics.md](inferential_statistics.md)
@@ -103,16 +107,19 @@ flowchart TD
   - [codebasics_ztest_hypothesis_testing.md](codebasics_ztest_hypothesis_testing.md)
   - [codebasics_pvalue_hypothesis_testing.md](codebasics_pvalue_hypothesis_testing.md)
   - [codebasics_ttest_chisquared.md](codebasics_ttest_chisquared.md)
+  - [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md) (z, proportion, t, chi-square and ANOVA cases, plus corrections to the source)
 - **PSDS:** [Ch 3](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md)
 - **Krish Naik PDFs:** `1.0-Hypothesis Testing And Mechanism`, `2.0-P value`, `3-Z test`, `4.0-student t distribution`, `6.0-ztestvsttest`, `7.0-type1 and type 2 error`
-- **Code:** [04](code/04_permutation_test.py), [05](code/05_anova_chisquare_multiple_testing.py), [12](code/12_z_t_tests_worked_examples.py)
+- **KN-CS:** `stats2.pdf`–`stats5.pdf` (testing recipe, court analogy, z/proportion tests, chi-square GOF, ANOVA types), `Hypothesis_Testing.ipynb` (tips chi-square, t-tests, iris ANOVA)
+- **Code:** [04](code/04_permutation_test.py), [05](code/05_anova_chisquare_multiple_testing.py), [12](code/12_z_t_tests_worked_examples.py), [17](code/17_casebook_inferential_tests.py)
 - **Checkpoint:** pick and run the right test for six scenarios, and explain a p-value without the common mistakes.
 
 ## Phase 7 — A/B testing and experiments
 - **Learn:** control groups, randomization, metric choice, power and sample size, SRM, CUPED, network effects, multi-arm bandits.
 - **Read:** [ab_testing.md](ab_testing.md), [codebasics_ab_design_comparison.md](codebasics_ab_design_comparison.md), [concepts_notes.md](concepts_notes.md) (bucketing, Poisson rates)
 - **PSDS:** [Ch 3](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md) (sections 1, 10, 11)
-- **Code:** [06](code/06_power_sample_size_bandit.py)
+- **Practice:** [the end-to-end A/B case](stats_casebook_worked_problems.md#an-end-to-end-ab-case) (Welch t on engagement, Fisher on conversions)
+- **Code:** [06](code/06_power_sample_size_bandit.py), [17](code/17_casebook_inferential_tests.py) (section 11)
 - **Checkpoint:** design an A/B test end to end: hypothesis, metric, sample size, analysis plan, pitfalls.
 
 ## Phase 8 — Regression and correlation
@@ -167,6 +174,8 @@ flowchart TD
    - [codebasics_statistics_interview_questions.md](codebasics_statistics_interview_questions.md) → [answers](codebasics_statistics_interview_answers.md)
    - [PSDS interview Q&A (50)](docs/pdf_notes/practical_statistics_for_data_scientists/interview_questions.md)
    - [interview_qa_extended.md](interview_qa_extended.md) (45 more)
+   - [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) (38 more, round 3)
+   - [PSDS glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md): synonyms across statistics and ML vocabulary
 4. Coding: [practical_interview_questions.md](practical_interview_questions.md) → [solutions](practical_interview_solutions.md).
 5. Run every script in [code/](code/README.md) and change the inputs to predict the outputs before you run them.
 

@@ -18,6 +18,8 @@ These are my own condensed study notes, not a copy of the book. The Python examp
 | 6 | Statistical Machine Learning | [ch06](ch06_statistical_machine_learning.md) | [09](../../../code/09_knn_trees_ensembles.py) | — |
 | 7 | Unsupervised Learning | [ch07](ch07_unsupervised_learning.md) | [10](../../../code/10_pca_clustering.py) | — |
 | — | Interview questions from the book | [interview_questions.md](interview_questions.md) | — | [statistics_interview_questions.md](../../../statistics_interview_questions.md) |
+| — | Glossary: 196 key terms with synonyms | [glossary.md](glossary.md) | — | [MUST_KNOW_CONCEPTS.md](../../../MUST_KNOW_CONCEPTS.md) |
+| 1–4 | Deep dives: vast search effect, regression to the mean, weighted median, failure rates, sampling designs, two-way ANOVA | [book_deep_dives.md](book_deep_dives.md) | [19](../../../code/19_book_gap_simulations.py) | [data_types_sampling_missing_data.md](../../../data_types_sampling_missing_data.md), [stats_casebook_worked_problems.md](../../../stats_casebook_worked_problems.md) |
 
 ## How the book fits together
 
@@ -41,6 +43,7 @@ flowchart LR
 3. Ch 4 → Ch 5: regression, then logistic regression and classifier metrics.
 4. Ch 6 → Ch 7: tree ensembles and unsupervised methods.
 5. Test yourself with the [interview questions](interview_questions.md) and run each script in `code/`.
+6. Use the [glossary](glossary.md) to translate between statistics and ML vocabulary, and work through the [deep dives](book_deep_dives.md).
 
 ## The book's core themes
 
