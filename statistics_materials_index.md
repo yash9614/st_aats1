@@ -1,5 +1,10 @@
 # Statistics Materials Index
 
+## Start Here
+
+- **[ROADMAP.md](ROADMAP.md)**: phased learning path (Phase 0–13)
+- **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**: 60 concepts for quick recall
+
 ## Core Notes (this repository)
 
 | File | Description |
@@ -20,7 +25,13 @@
 | [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md) | Sampling bias, CLT, SE, bootstrap, confidence intervals |
 | [anova_chi_square_nonparametric.md](anova_chi_square_nonparametric.md) | ANOVA, chi-square, Fisher's exact, permutation and rank tests, multiple testing |
 | [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, prediction intervals, nonlinear regression |
-| [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial, Thompson sampling, naive Bayes |
+| [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial, Thompson sampling, naive Bayes and its variants |
+| [descriptive_statistics_extras.md](descriptive_statistics_extras.md) | Five-number summary, fences, skewness, covariance, choosing a center |
+| [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) | z vs t, worked z, t and paired tests, estimates, Type I/II errors |
+| [model_evaluation_metrics.md](model_evaluation_metrics.md) | Regression and classification metrics, cross-validation, bias-variance, regularization |
+| [clustering_anomaly_detection.md](clustering_anomaly_detection.md) | DBSCAN, silhouette, Isolation Forest, choosing a clustering method |
+| [math_foundations.md](math_foundations.md) | Linear algebra and calculus for statistics and ML |
+| [interview_qa_extended.md](interview_qa_extended.md) | 45 more interview Q&As |
 
 ## Book Notes: Practical Statistics for Data Scientists (2nd ed.)
 
@@ -35,7 +46,7 @@
 | [Ch 6 Statistical ML](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md) | KNN, trees, bagging, random forest, boosting |
 | [Ch 7 Unsupervised](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md) | PCA, K-means, hierarchical, model-based clustering, scaling |
 | [Interview Q&A](docs/pdf_notes/practical_statistics_for_data_scientists/interview_questions.md) | 50 questions with answers |
-| [code/](code/README.md) | 10 runnable Python scripts + [requirements.txt](requirements.txt) |
+| [code/](code/README.md) | 16 runnable Python scripts + [requirements.txt](requirements.txt) |
 
 ## Topics Covered (aligned with common StrataScratch / FAANG questions)
 
@@ -75,6 +86,14 @@
 - KNN, decision trees, random forests, boosting (XGBoost)
 - PCA, K-means, hierarchical clustering, Gaussian mixtures, Gower's distance
 
+### Added in round 2 (Krish Naik notes, Nrish_Karik_SataDience)
+- PMF/PDF/CDF, Bernoulli median and mode, uniform, log-normal, power law, Pareto, Box-Cox and Yeo-Johnson
+- Five-number summary with fences, skewness and quartile gaps, covariance worked example
+- z vs t decision, worked z, t and paired tests, point vs interval estimates
+- MAE/MSE/RMSE, adjusted R², F-beta, cross-validation types, OOB, bias-variance, ridge/lasso/elastic net
+- DBSCAN, silhouette score, Isolation Forest
+- Vectors, projections, eigenvectors, PCA geometry, OLS derivation, gradient descent
+
 ### Modeling / Systems
 - Ordinary least squares with standard errors
 - Weighted least squares
@@ -89,6 +108,7 @@
 - Codebasics Math & Stats takeaway PDFs
 - Practical coding-style statistics interview questions
 - *Practical Statistics for Data Scientists*, 2nd ed. (Bruce, Bruce & Gedeck, O'Reilly 2020)
+- [yash9614/Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) Stats and ML folders (Krish Naik notes)
 
 ## Related Repository
 

@@ -93,3 +93,19 @@ These notes complement the existing files in this repository:
 Use the PDF filenames above as a reference when reviewing the original notes in the source repository.
 
 **Source:** [yash9614/Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats)
+
+---
+
+## Where this material is expanded in this repo (round 2)
+
+| Krish Naik topic / file | Expanded in |
+|-------------------------|-------------|
+| Central tendency, dispersion, percentiles, 5-number summary, skewness, covariance | [descriptive_statistics_extras.md](descriptive_statistics_extras.md), [code/11](code/11_descriptive_five_number_skew.py) |
+| Random variables, PDF/PMF/CDF, Bernoulli, binomial, Poisson, uniform, log-normal, power law, Pareto | [distributions.md](distributions.md) (round 2 section), [code/13](code/13_distributions_transformations.py) |
+| Hypothesis testing, p-value, z-test, t-distribution, z vs t, Type I/II errors, estimates | [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md), [code/12](code/12_z_t_tests_worked_examples.py) |
+| Bayes theorem (and ML naive Bayes variants) | [bayesian_methods.md](bayesian_methods.md) |
+| Performance metrics, overfitting and underfitting (and ML MSE/MAE, cross-validation, ridge/lasso) | [model_evaluation_metrics.md](model_evaluation_metrics.md), [code/14](code/14_model_evaluation_cv_regularization.py) |
+| PCA, linear algebra, derivatives, chain rule | [math_foundations.md](math_foundations.md), [code/16](code/16_ols_gradient_descent_pca_math.py) |
+| (ML) K-means, hierarchical, DBSCAN, silhouette, Isolation Forest | [clustering_anomaly_detection.md](clustering_anomaly_detection.md), [code/15](code/15_clustering_anomaly_detection.py) |
+
+Full learning path: [ROADMAP.md](ROADMAP.md)

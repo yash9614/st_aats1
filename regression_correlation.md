@@ -84,3 +84,7 @@ flowchart TD
     F --> B
     G --> B
 ```
+
+---
+
+**See also (round 2):** [model_evaluation_metrics.md](model_evaluation_metrics.md) for MAE/MSE/RMSE, adjusted R², cross-validation and ridge/lasso/elastic net, and [math_foundations.md](math_foundations.md) for the OLS derivation and gradient descent. Both draw on the Krish Naik ML notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML).

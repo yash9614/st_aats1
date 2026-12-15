@@ -65,3 +65,27 @@ flowchart LR
     PO -->|becomes next prior| U
     PO --> D[Decisions: credible interval, P B beats A, bandit allocation]
 ```
+
+
+## Naive Bayes variants (round 2)
+
+> Source: [Nrish_Karik_SataDience/ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML): `1.0-Naive Bayes Classifier Indepth Intuition`, `2.0-Variants of Naive Bayes`, `3.0-Naive Bayes Implementation`, and [Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) `8.0-Bayes theorem`. In my own words.
+
+| Variant | Feature type | Likelihood $P(x_j\mid y)$ | Typical use |
+|---------|--------------|------------------------------|-------------|
+| **Bernoulli NB** | Binary (0/1) features | Bernoulli | Yes/no attributes, binary bag-of-words |
+| **Multinomial NB** | Counts or frequencies | Multinomial | Text classification (spam) with bag-of-words or TF-IDF |
+| **Gaussian NB** | Continuous features | Normal, with a per-class mean and variance | Measurements such as height, weight, the iris dataset |
+
+$$
+\hat y=\arg\max_k\ P(y=k)\prod_{j}P(x_j\mid y=k)
+$$
+
+Work in log space, $\sum_j\log P(x_j\mid y)$, to avoid numerical underflow.
+
+```python
+from sklearn.naive_bayes import GaussianNB, MultinomialNB, BernoulliNB
+from sklearn.datasets import load_iris
+X, y = load_iris(return_X_y=True)
+print(GaussianNB().fit(X, y).score(X, y))   # ~0.96 on training data
+```

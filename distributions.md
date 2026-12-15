@@ -60,3 +60,60 @@ stats.t.ppf(0.975, df=10)           # 2.228
 stats.chi2.ppf(0.95, df=3)          # 7.815  (critical value)
 stats.expon(scale=5).mean()         # 5.0
 ```
+
+
+## Additions from the Krish Naik notes (round 2)
+
+> Source: [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats): `4-Random variable`, `2-finalpdf,pmf,cdf`, `3-Bernoulli`, `4-Binomial`, `5-Poisson`, `8-Uniform`, `9-Log Normal`, `10-Power Law`, `11-Pareto`. Re-explained in my own words. Code: [code/13_distributions_transformations.py](code/13_distributions_transformations.py).
+
+### Random variables, PMF, PDF and CDF
+
+| | Discrete random variable | Continuous random variable |
+|-|---------------------------|----------------------------|
+| Example | Rolling a die, number of defective items | Height, weight, rainfall |
+| Probability function | **PMF** $P(X=x)$, the bars sum to 1 | **PDF** $f(x)$, total area $\int f(x)\,dx=1$. $P(X=a)=0$ |
+| CDF | $F(x)=P(X\le x)=\sum_{k\le x}P(X=k)$ (a step function) | $F(x)=\int_{-\infty}^{x}f(t)\,dt$ (smooth) |
+| Link | — | $f(x)=F'(x)$: the PDF is the **slope** of the CDF |
+
+Example: for a fair die, $P(X\le2)=P(1)+P(2)=2/6$.
+
+### Bernoulli details
+
+For $X\sim\text{Bernoulli}(p)$ with $q=1-p$: $P(X=k)=p^k q^{1-k}$ for $k\in\{0,1\}$, mean $p$ and variance $pq$.
+- **Median:** 0 if $p<0.5$, 1 if $p>0.5$, and any value in $[0,1]$ if $p=0.5$.
+- **Mode:** works the same way.
+
+### Binomial worked example (quality control)
+
+Each item is defective with $p=0.1$. In a sample of $n=10$:
+
+$$
+P(X=2)=\binom{10}{2}(0.1)^2(0.9)^8\approx0.194
+$$
+
+### Uniform distribution
+
+| | Continuous $U(a,b)$ | Discrete $U\{a,\dots,b\}$ |
+|-|----------------------|-------------------------------|
+| PDF / PMF | $\frac{1}{b-a}$ on $[a,b]$ | $\frac1n$ with $n=b-a+1$ |
+| Mean = median | $\frac{a+b}{2}$ | $\frac{a+b}{2}$ |
+| Variance | $\frac{(b-a)^2}{12}$ | $\frac{n^2-1}{12}$ |
+| Example | Candies sold per day are uniform between 10 and 40, so $P(15\le X\le30)=15/30=0.5$ | A fair die: mean 3.5, variance 2.917 |
+
+### Log-normal, power law and Pareto
+
+- **Log-normal:** $X$ is log-normal if $Y=\ln X$ is normal, or equivalently $X=e^{Y}$. It is right-skewed. Examples: income, time spent on an article, comment lengths.
+- **Power law:** $p(x)\propto x^{-\alpha}$. A relative change in one quantity gives a proportional relative change in another. Examples: word frequencies, city sizes, popularity rankings (a "long tail").
+- **Pareto (Type I):** a power-law distribution with $P(X>x)=(x_m/x)^{\alpha}$ for $x\ge x_m$. With $\alpha\approx1.16$, the **80/20 rule** appears: the top 20% hold about 80% of the total. In a finite simulation the share is usually somewhat lower, because the tail is so heavy.
+- **Check:** a power law is a straight line on a **log-log** plot of the survival function, and its slope is $-\alpha$.
+
+### Transforming non-Gaussian data
+
+| Transform | Formula | Works for |
+|-----------|---------|-----------|
+| Log | $\ln x$ | Positive, right-skewed data (log-normal becomes normal) |
+| Square root | $\sqrt x$ | Counts |
+| Box-Cox | $\frac{x^\lambda-1}{\lambda}$ ($\lambda\ne0$), $\ln x$ ($\lambda=0$) | Positive data. $\lambda$ is chosen by maximum likelihood |
+| Yeo-Johnson | Box-Cox extended to zero and negative values | Any real data |
+
+Why transform? Many models and tests (linear regression residuals, z and t procedures, LDA) work better with roughly normal, symmetric inputs. Check the result with a **QQ-plot**.

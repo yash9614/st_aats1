@@ -4,6 +4,8 @@
 
 These are my own condensed study notes, not a copy of the book. The Python examples in [`code/`](../../../code/) use synthetic data, so they run without downloading the book's datasets.
 
+> The repo-wide learning path, which also covers the Krish Naik material, is the [ROADMAP](../../../ROADMAP.md).
+
 ## Chapters
 
 | # | Chapter | Notes | Code | Related topic guides in this repo |

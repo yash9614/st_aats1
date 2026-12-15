@@ -125,3 +125,26 @@ Details: [distributions.md](distributions.md)
 | BIC | $P\ln n - 2\ln \hat L$ |
 
 *Formulas in the sections above added from Practical Statistics for Data Scientists, 2nd ed. See the [chapter notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md).*
+
+## Round 2 Additions (Krish Naik notes, Nrish_Karik_SataDience)
+
+| Quantity | Formula |
+|----------|---------|
+| Percentile position ($n+1$ rule) | $\frac{p}{100}(n+1)$ in the sorted data |
+| Population vs sample variance | $\sigma^2=\frac1N\sum(x_i-\mu)^2$, $\ s^2=\frac{1}{n-1}\sum(x_i-\bar x)^2$ |
+| Covariance | $\operatorname{Cov}(X,Y)=\frac{1}{n-1}\sum(x_i-\bar x)(y_i-\bar y)$ |
+| Uniform $U(a,b)$ | mean $\frac{a+b}{2}$, variance $\frac{(b-a)^2}{12}$ |
+| Discrete uniform ($n$ values) | variance $\frac{n^2-1}{12}$ |
+| Pareto survival | $P(X>x)=(x_m/x)^{\alpha}$ |
+| Box-Cox | $\frac{x^\lambda-1}{\lambda}$ ($\lambda\ne0$), $\ln x$ ($\lambda=0$) |
+| PDF from CDF | $f(x)=F'(x)$ |
+| MAE / MSE / RMSE | $\frac1n\sum\lvert e_i\rvert$, $\ \frac1n\sum e_i^2$, $\ \sqrt{\text{MSE}}$ |
+| F-beta | $(1+\beta^2)\frac{PR}{\beta^2P+R}$ |
+| Ridge / Lasso penalty | $\lambda\sum\beta_j^2$ / $\lambda\sum\lvert\beta_j\rvert$ |
+| Bias-variance | $E[(y-\hat f)^2]=\text{Bias}^2+\text{Var}+\sigma^2$ |
+| Silhouette | $s(i)=\frac{b(i)-a(i)}{\max\{a(i),b(i)\}}$ |
+| Isolation Forest score | $s(x,m)=2^{-E[h(x)]/c(m)}$ |
+| Gradient descent | $\theta_j:=\theta_j-\alpha\,\partial J/\partial\theta_j$ |
+| Eigen equation | $A\mathbf u=\lambda\mathbf u$ |
+
+Details: [descriptive_statistics_extras.md](descriptive_statistics_extras.md), [distributions.md](distributions.md), [model_evaluation_metrics.md](model_evaluation_metrics.md), [clustering_anomaly_detection.md](clustering_anomaly_detection.md), [math_foundations.md](math_foundations.md). Learning path: [ROADMAP.md](ROADMAP.md).

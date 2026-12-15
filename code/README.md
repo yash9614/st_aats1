@@ -1,6 +1,6 @@
 # Code — Practical Statistics for Data Scientists (Python)
 
-Runnable Python scripts for each chapter of *Practical Statistics for Data Scientists*, 2nd ed. They use synthetic data (fixed random seeds), so no downloads are needed.
+Runnable Python scripts. 01–10 follow the chapters of *Practical Statistics for Data Scientists*, 2nd ed. 11–16 cover the round-2 topics from the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience). They use synthetic data (fixed random seeds), so no downloads are needed.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
@@ -8,7 +8,7 @@ pip install -r requirements.txt
 python code/01_eda_location_variability.py
 ```
 
-| Script | Chapter | What it shows |
+| Script | Chapter / source | What it shows |
 |--------|---------|---------------|
 | [01_eda_location_variability.py](01_eda_location_variability.py) | 1 | Mean vs median vs trimmed mean, SD vs MAD and IQR, frequency table, Pearson vs Spearman, expected value |
 | [02_distributions.py](02_distributions.py) | 2 | Normal, t, binomial (plus normal approximation), Poisson, exponential, Weibull, chi-square, F, QQ check |
@@ -20,7 +20,15 @@ python code/01_eda_location_variability.py
 | [08_classification_metrics.py](08_classification_metrics.py) | 5 | Naive Bayes, LDA, logistic (plus odds ratios), confusion metrics, ROC/AUC, lift, cutoffs, class weights |
 | [09_knn_trees_ensembles.py](09_knn_trees_ensembles.py) | 6 | KNN with and without scaling and choice of K, full vs pruned tree, random forest OOB and importance, boosting grid search |
 | [10_pca_clustering.py](10_pca_clustering.py) | 7 | PCA loadings and explained variance, K-means elbow and silhouette, hierarchical linkages, GMM with BIC |
+| [11_descriptive_five_number_skew.py](11_descriptive_five_number_skew.py) | KN Stats | Five-number summary and fences ((n+1) percentile rule), percentile rank, skewness vs quartile gaps, covariance |
+| [12_z_t_tests_worked_examples.py](12_z_t_tests_worked_examples.py) | KN Stats | Two- and one-tailed z-tests, one-sample t, statsmodels ztest, paired vs Welch, t vs z critical values, CI |
+| [13_distributions_transformations.py](13_distributions_transformations.py) | KN Stats | Uniform (continuous and discrete), Bernoulli, log-normal, Pareto 80/20, log-log slope, Box-Cox, Yeo-Johnson, PDF = dCDF/dx |
+| [14_model_evaluation_cv_regularization.py](14_model_evaluation_cv_regularization.py) | KN ML | MAE/MSE/RMSE, adjusted R², precision/recall/F1/F-beta, KFold/Stratified/TimeSeries/LOOCV, bias-variance, RidgeCV/LassoCV/ElasticNetCV |
+| [15_clustering_anomaly_detection.py](15_clustering_anomaly_detection.py) | KN ML | DBSCAN vs K-means on moons, core/border/noise points, silhouette by hand, Isolation Forest scores |
+| [16_ols_gradient_descent_pca_math.py](16_ols_gradient_descent_pca_math.py) | KN Stats/ML | OLS closed form vs gradient descent vs matrix form, R² = 1 − SSR/SST, PCA via eigen-decomposition and projection |
 
 Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
 
 Chapter notes: [docs/pdf_notes/practical_statistics_for_data_scientists/](../docs/pdf_notes/practical_statistics_for_data_scientists/README.md)
+
+"KN" means the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Stats and ML folders). See the [ROADMAP](../ROADMAP.md) for where each script fits.

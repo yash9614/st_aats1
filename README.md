@@ -6,6 +6,14 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 
 | File | Description |
 |------|-------------|
+| [ROADMAP.md](ROADMAP.md) | **Phased learning path (Phase 0–13), with a Mermaid roadmap linking every file, book chapter, Krish Naik PDF and script** |
+| [MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md) | 60 must-know concepts in one or two lines each, with a concept mind map |
+| [descriptive_statistics_extras.md](descriptive_statistics_extras.md) | Descriptive vs inferential, choosing a center, five-number summary and fences, skewness, covariance (worked examples) |
+| [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) | Point vs interval estimates, z vs t decision tree, worked z, t and paired tests, Type I/II errors |
+| [model_evaluation_metrics.md](model_evaluation_metrics.md) | MAE/MSE/RMSE/R²/adjusted R², precision/recall/F-beta, cross-validation types, bias-variance, ridge/lasso/elastic net |
+| [clustering_anomaly_detection.md](clustering_anomaly_detection.md) | K-means vs hierarchical vs DBSCAN vs GMM, silhouette formula, Isolation Forest |
+| [math_foundations.md](math_foundations.md) | Vectors, projections, matrices, eigenvectors, PCA geometry, derivatives, chain rule, OLS derivation, gradient descent |
+| [interview_qa_extended.md](interview_qa_extended.md) | 45 more interview Q&As on the round-2 topics |
 | [formulas_cheatsheet.md](formulas_cheatsheet.md) | Quick-reference formulas (now including the book's regression, classification, ML and clustering formulas) |
 | [descriptive_statistics_outliers.md](descriptive_statistics_outliers.md) | Center, spread, normal distribution, outlier detection |
 | [probability_theory.md](probability_theory.md) | Probability basics, addition/multiplication rules, conditional probability, Bayes’ theorem, total probability, expected value and variance, counting |
@@ -38,10 +46,12 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, CI vs prediction intervals, splines (PSDS Ch 4) |
 | [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial A/B tests, Thompson sampling, naive Bayes (PSDS Ch 3 and 5) |
 | [docs/pdf_notes/practical_statistics_for_data_scientists/](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | **Chapter notes for *Practical Statistics for Data Scientists*, 2nd ed. (all 7 chapters) and 50 interview Q&As** |
-| [code/](code/README.md) | 10 runnable Python scripts, one or more per book chapter (see [requirements.txt](requirements.txt)) |
+| [code/](code/README.md) | 16 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics (see [requirements.txt](requirements.txt)) |
 | [statistics_materials_index.md](statistics_materials_index.md) | Index of notes and topics |
 
 ## Suggested Learning Path
+
+> **New:** follow the phased **[ROADMAP](ROADMAP.md)** (Phase 0 math → Phase 13 interview prep). For quick revision, use **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**. The numbered list below is the original order.
 
 1. [Codebasics Key Takeaways](codebasics_key_takeaways.md) — foundations
 2. [Descriptive Statistics & Outliers](descriptive_statistics_outliers.md) + [Formulas Cheatsheet](formulas_cheatsheet.md)
@@ -72,6 +82,12 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 24. [Ch 4 Regression](docs/pdf_notes/practical_statistics_for_data_scientists/ch04_regression_and_prediction.md) + [Correlation and Regression](regression_correlation.md)
 25. [Ch 5 Classification](docs/pdf_notes/practical_statistics_for_data_scientists/ch05_classification.md) → [Ch 6 Statistical ML](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md) → [Ch 7 Unsupervised](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md)
 26. [Book interview Q&A (50)](docs/pdf_notes/practical_statistics_for_data_scientists/interview_questions.md), and run the [code/](code/README.md) scripts
+
+### Round 2 additions (from the Krish Naik notes in Nrish_Karik_SataDience)
+
+27. [Math foundations](math_foundations.md) → [Descriptive extras](descriptive_statistics_extras.md) → [Hypothesis testing worked examples](hypothesis_testing_worked_examples.md)
+28. [Model evaluation and regularization](model_evaluation_metrics.md) → [Clustering and anomaly detection](clustering_anomaly_detection.md)
+29. [Extended interview Q&A (45)](interview_qa_extended.md) and [Must-know concepts](MUST_KNOW_CONCEPTS.md)
 
 ```mermaid
 flowchart LR
@@ -110,6 +126,12 @@ flowchart LR
 - Classification: naive Bayes, LDA, logistic regression, ROC/AUC, lift, imbalanced data (SMOTE, weighting)
 - Statistical ML: KNN, decision trees, bagging, random forests, boosting
 - Unsupervised learning: PCA, K-means, hierarchical clustering, Gaussian mixtures, Gower's distance
+- Uniform, log-normal, power-law and Pareto distributions; Box-Cox and Yeo-Johnson transformations; PMF/PDF/CDF
+- Five-number summary and fences, skewness rules, covariance vs correlation
+- Worked z, t and paired tests; point vs interval estimates
+- MAE/MSE/RMSE, adjusted R², F-beta, cross-validation types, bias-variance, ridge/lasso/elastic net
+- DBSCAN, silhouette score, Isolation Forest
+- Linear algebra and calculus for ML: eigenvectors/PCA, OLS derivation, gradient descent
 
 ## Sources
 
@@ -118,6 +140,7 @@ flowchart LR
 - Krish Naik / related stats lecture notes (see index + extracted notes)
 - Practical coding-style statistics interview questions
 - *Practical Statistics for Data Scientists*, 2nd ed., by Peter Bruce, Andrew Bruce and Peter Gedeck (O'Reilly, 2020): summarized in my own words
+- [yash9614/Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Krish Naik lecture notes, Stats and ML folders): round-2 topics re-explained in my own words
 
 ## Setup for the code
 
