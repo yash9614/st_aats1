@@ -80,7 +80,7 @@ plt.show()
 
 **Key concepts applied:**
 - Mean and standard deviation
-- Z-score calculation: \( z = \frac{x - \mu}{\sigma} \)
+- Z-score calculation: $z = \frac{x - \mu}{\sigma}$
 - Outlier detection and removal using |z| > 3
 - Standard normal distribution after cleaning
 

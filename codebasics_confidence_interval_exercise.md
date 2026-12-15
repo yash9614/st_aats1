@@ -52,12 +52,12 @@ print("Sample mean:", mean_sample)
 ### Confidence Intervals
 
 **Formula:**
-\[
+$$
 \text{Margin of Error} = z_{\alpha/2} \times \frac{\sigma}{\sqrt{n}}
-\]
-\[
+$$
+$$
 \text{CI} = \bar{x} \pm \text{Margin of Error}
-\]
+$$
 
 ```python
 def confidence_interval(confidence_level, mean_sample, std_dev, n):

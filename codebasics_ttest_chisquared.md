@@ -9,8 +9,8 @@ Practical solutions covering hypothesis testing with one-sample t-test and chi-s
 **Scenario:** A school introduced a new teaching method that claims to improve average exam scores. Historical average = 72. Pilot test on 20 students.
 
 **Hypotheses:**
-- **H₀:** New teaching method does not increase the average exam score (\( \mu \leq 72 \))
-- **H₁:** New teaching method increases the average exam score (\( \mu > 72 \))
+- **H₀:** New teaching method does not increase the average exam score ($\mu \leq 72$)
+- **H₁:** New teaching method increases the average exam score ($\mu > 72$)
 
 ```python
 import pandas as pd

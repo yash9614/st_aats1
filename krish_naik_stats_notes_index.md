@@ -93,3 +93,34 @@ These notes complement the existing files in this repository:
 Use the PDF filenames above as a reference when reviewing the original notes in the source repository.
 
 **Source:** [yash9614/Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats)
+
+---
+
+## Where this material is expanded in this repo (round 2)
+
+| Krish Naik topic / file | Expanded in |
+|-------------------------|-------------|
+| Central tendency, dispersion, percentiles, 5-number summary, skewness, covariance | [descriptive_statistics_extras.md](descriptive_statistics_extras.md), [code/11](code/11_descriptive_five_number_skew.py) |
+| Random variables, PDF/PMF/CDF, Bernoulli, binomial, Poisson, uniform, log-normal, power law, Pareto | [distributions.md](distributions.md) (round 2 section), [code/13](code/13_distributions_transformations.py) |
+| Hypothesis testing, p-value, z-test, t-distribution, z vs t, Type I/II errors, estimates | [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md), [code/12](code/12_z_t_tests_worked_examples.py) |
+| Bayes theorem (and ML naive Bayes variants) | [bayesian_methods.md](bayesian_methods.md) |
+| Performance metrics, overfitting and underfitting (and ML MSE/MAE, cross-validation, ridge/lasso) | [model_evaluation_metrics.md](model_evaluation_metrics.md), [code/14](code/14_model_evaluation_cv_regularization.py) |
+| PCA, linear algebra, derivatives, chain rule | [math_foundations.md](math_foundations.md), [code/16](code/16_ols_gradient_descent_pca_math.py) |
+| (ML) K-means, hierarchical, DBSCAN, silhouette, Isolation Forest | [clustering_anomaly_detection.md](clustering_anomaly_detection.md), [code/15](code/15_clustering_anomaly_detection.py) |
+
+Full learning path: [ROADMAP.md](ROADMAP.md)
+
+---
+
+## Round 3: "Complete Statistics" folder (krishnaik06/The-Grand-Complete-Data-Science-Materials)
+
+Source: [Complete Statistics](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics). The scanned notes were OCR'd locally for study; no PDFs or OCR text are committed.
+
+| Source file | What it covers | Where it lives in this repo |
+|---|---|---|
+| `Final Stats Intrerview Q&A.pdf` | Interview Q&A (CLT, errors, R², missing data, kurtosis, Simpson's paradox, CV vs bootstrap) and worked use cases (regional sales, recovery times, page loads, z/t/ANOVA/chi-square/regression, an A/B case) | [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md) (numbers recomputed, errors listed), [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) |
+| `stats1.pdf` | Types of statistics, population vs sample, sampling techniques, variable types, measurement scales, histograms, mean vs median with an outlier | [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md), [casebook D4](stats_casebook_worked_problems.md#descriptive-cases) |
+| `stats2.pdf`, `stat3.pdf` | Variance, percentiles, five-number summary, covariance, Pearson and Spearman correlation, normal distribution and z-scores | [descriptive_statistics_extras.md](descriptive_statistics_extras.md) (already covered), [data_types_sampling_missing_data.md `7](data_types_sampling_missing_data.md#7-spearman-rank-correlation-stats3-notes), [casebook D5](stats_casebook_worked_problems.md#descriptive-cases) |
+| `stats4.pdf`, `stats5.pdf` | Hypothesis-testing recipe, z and t CIs, one/two-tailed tests, z-tests, proportion test, chi-square GOF, ANOVA types and the ANOVA table | [casebook](stats_casebook_worked_problems.md), [code/17](code/17_casebook_inferential_tests.py) |
+| `Stats_Practicals.ipynb` | z-score and IQR outlier detection with a boxplot | [casebook: outlier masking](stats_casebook_worked_problems.md#outlier-detection-z-score-masking-vs-iqr-vs-robust-z), [code/18](code/18_descriptive_casebook_outliers.py) |
+| `T-test-an-Correlation-using-python-master.zip` (`Hypothesis_Testing.ipynb`) | Chi-square on tips (by hand vs scipy), one-sample, two-sample and paired t-tests, correlation, iris ANOVA | [casebook C2](stats_casebook_worked_problems.md#chi-square-goodness-of-fit-and-independence), [code/17](code/17_casebook_inferential_tests.py) |

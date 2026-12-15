@@ -33,9 +33,9 @@ df.head()
 ### Define Hypotheses
 
 - **Null Hypothesis (H₀):** The reduction in average monthly operational costs is less than or equal to 8%.  
-  \( H_0: \mu \leq 8 \)
+  $H_0: \mu \leq 8$
 - **Alternative Hypothesis (Hₐ):** The reduction in average monthly operational costs is greater than 8%.  
-  \( H_a: \mu > 8 \)
+  $H_a: \mu > 8$
 
 (This is a **one-tailed** test.)
 
@@ -85,7 +85,7 @@ else:
 
 **Key concepts:**
 - One-tailed vs two-tailed tests
-- Z-test statistic: \( z = \frac{\bar{x} - \mu_0}{\sigma / \sqrt{n}} \)
+- Z-test statistic: $z = \frac{\bar{x} - \mu_0}{\sigma / \sqrt{n}}$
 - Critical value and rejection region
 - p-value interpretation
 

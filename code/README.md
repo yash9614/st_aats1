@@ -1,0 +1,37 @@
+# Code — Practical Statistics for Data Scientists (Python)
+
+Runnable Python scripts. 01–10 follow the chapters of *Practical Statistics for Data Scientists*, 2nd ed. 11–16 cover the round-2 topics from the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience). 17–18 reproduce the round-3 [casebook](../stats_casebook_worked_problems.md), adapted from the Krish Naik "Complete Statistics" folder, and 19 simulates the [PSDS deep dives](../docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md). They use synthetic data (fixed random seeds), so no downloads are needed.
+
+```bash
+python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python code/01_eda_location_variability.py
+```
+
+| Script | Chapter / source | What it shows |
+|--------|---------|---------------|
+| [01_eda_location_variability.py](01_eda_location_variability.py) | 1 | Mean vs median vs trimmed mean, SD vs MAD and IQR, frequency table, Pearson vs Spearman, expected value |
+| [02_distributions.py](02_distributions.py) | 2 | Normal, t, binomial (plus normal approximation), Poisson, exponential, Weibull, chi-square, F, QQ check |
+| [03_bootstrap_ci_clt.py](03_bootstrap_ci_clt.py) | 2 | CLT simulation, SE formula vs bootstrap, percentile and BCa CIs, coverage check |
+| [04_permutation_test.py](04_permutation_test.py) | 3 | Permutation test (manual and scipy), Welch t, Mann–Whitney, conversion-rate permutation |
+| [05_anova_chisquare_multiple_testing.py](05_anova_chisquare_multiple_testing.py) | 3 | One-way ANOVA (F and permutation), Kruskal–Wallis, chi-square, Fisher exact, Bonferroni/Holm/BH |
+| [06_power_sample_size_bandit.py](06_power_sample_size_bandit.py) | 3 | Sample size for CTR lifts, power (analytic and simulated), Thompson sampling vs epsilon-greedy |
+| [07_regression_diagnostics.py](07_regression_diagnostics.py) | 4 | Multiple regression with dummies, CI vs PI, VIF, leverage and Cook's D, Breusch–Pagan, WLS, CV RMSE, polynomial and spline |
+| [08_classification_metrics.py](08_classification_metrics.py) | 5 | Naive Bayes, LDA, logistic (plus odds ratios), confusion metrics, ROC/AUC, lift, cutoffs, class weights |
+| [09_knn_trees_ensembles.py](09_knn_trees_ensembles.py) | 6 | KNN with and without scaling and choice of K, full vs pruned tree, random forest OOB and importance, boosting grid search |
+| [10_pca_clustering.py](10_pca_clustering.py) | 7 | PCA loadings and explained variance, K-means elbow and silhouette, hierarchical linkages, GMM with BIC |
+| [11_descriptive_five_number_skew.py](11_descriptive_five_number_skew.py) | KN Stats | Five-number summary and fences ((n+1) percentile rule), percentile rank, skewness vs quartile gaps, covariance |
+| [12_z_t_tests_worked_examples.py](12_z_t_tests_worked_examples.py) | KN Stats | Two- and one-tailed z-tests, one-sample t, statsmodels ztest, paired vs Welch, t vs z critical values, CI |
+| [13_distributions_transformations.py](13_distributions_transformations.py) | KN Stats | Uniform (continuous and discrete), Bernoulli, log-normal, Pareto 80/20, log-log slope, Box-Cox, Yeo-Johnson, PDF = dCDF/dx |
+| [14_model_evaluation_cv_regularization.py](14_model_evaluation_cv_regularization.py) | KN ML | MAE/MSE/RMSE, adjusted R², precision/recall/F1/F-beta, KFold/Stratified/TimeSeries/LOOCV, bias-variance, RidgeCV/LassoCV/ElasticNetCV |
+| [15_clustering_anomaly_detection.py](15_clustering_anomaly_detection.py) | KN ML | DBSCAN vs K-means on moons, core/border/noise points, silhouette by hand, Isolation Forest scores |
+| [16_ols_gradient_descent_pca_math.py](16_ols_gradient_descent_pca_math.py) | KN Stats/ML | OLS closed form vs gradient descent vs matrix form, R² = 1 − SSR/SST, PCA via eigen-decomposition and projection |
+| [17_casebook_inferential_tests.py](17_casebook_inferential_tests.py) | KN Complete Statistics | Two-tailed z-test, z vs t CIs, one-proportion z, chi-square GOF, tips chi-square by hand vs scipy (Yates), ANOVA table by hand + Tukey HSD, paired t, OLS slope test, A/B (Welch t, chi-square, Fisher) |
+| [18_descriptive_casebook_outliers.py](18_descriptive_casebook_outliers.py) | KN Complete Statistics | Population vs sample variance and CV, quartile methods, page-load outlier and log, z-score masking vs IQR vs MAD, kurtosis, Simpson's paradox |
+| [19_book_gap_simulations.py](19_book_gap_simulations.py) | 1–4 | Vast search effect and target shuffling, regression to the mean, SRS vs stratified vs cluster vs systematic SEs, weighted median, failure-rate CI and rule of three, two-way ANOVA with interaction |
+
+Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
+
+Chapter notes: [docs/pdf_notes/practical_statistics_for_data_scientists/](../docs/pdf_notes/practical_statistics_for_data_scientists/README.md)
+
+"KN" means the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Stats and ML folders). "KN Complete Statistics" means the [Complete Statistics folder](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) of krishnaik06/The-Grand-Complete-Data-Science-Materials. See the [ROADMAP](../ROADMAP.md) for where each script fits.

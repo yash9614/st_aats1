@@ -33,9 +33,9 @@ df.head()
 ### Hypotheses
 
 - **H₀:** The increase in average monthly sales ≤ 15%  
-  \( H_0: \mu \leq 15 \)
+  $H_0: \mu \leq 15$
 - **H₁:** The increase in average monthly sales > 15%  
-  \( H_1: \mu > 15 \)
+  $H_1: \mu > 15$
 
 (One-tailed test)
 

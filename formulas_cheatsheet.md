@@ -44,3 +44,128 @@ Quick reference for commonly used formulas. All notation follows standard conven
 
 - Normal data: ~68% within $\pm 1\sigma$, ~95% within $\pm 2\sigma$, ~99.7% within $\pm 3\sigma$.
 - Outlier flag: $|z| > 3$ or outside $[Q_1 - 1.5\,IQR,\ Q_3 + 1.5\,IQR]$.
+
+## Robust Statistics & EDA (Practical Statistics for Data Scientists, Ch 1)
+
+| Quantity | Formula |
+|----------|---------|
+| Weighted mean | $\bar{x}_w = \frac{\sum w_i x_i}{\sum w_i}$ |
+| Trimmed mean | $\bar{x}_{trim} = \frac{1}{n-2p}\sum_{i=p+1}^{n-p} x_{(i)}$ (sorted values) |
+| Mean absolute deviation | $\frac{1}{n}\sum \lvert x_i - \bar{x} \rvert$ |
+| Median absolute deviation | $\text{MAD} = \operatorname{median}(\lvert x_i - m \rvert)$, with $\sigma \approx 1.4826\,\text{MAD}$ |
+| Pearson correlation | $r = \frac{\sum (x_i-\bar x)(y_i-\bar y)}{(n-1)s_x s_y}$ |
+| Expected value | $E[X] = \sum x_i\,p(x_i)$ |
+
+## More Distributions (Ch 2)
+
+| Distribution | PMF / PDF | Mean | Variance |
+|--------------|-----------|------|----------|
+| Binomial($n,p$) | $\binom{n}{k}p^k(1-p)^{n-k}$ | $np$ | $np(1-p)$ |
+| Poisson($\lambda$) | $\frac{\lambda^k e^{-\lambda}}{k!}$ | $\lambda$ | $\lambda$ |
+| Exponential($\lambda$) | $\lambda e^{-\lambda x}$ | $1/\lambda$ | $1/\lambda^2$ |
+| Chi-square($k$) | sum of $k$ squared standard normals | $k$ | $2k$ |
+| Student's $t_\nu$ | heavier-tailed than the normal | $0$ | $\frac{\nu}{\nu-2}$ |
+
+Details: [distributions.md](distributions.md)
+
+## Sampling & Bootstrap (Ch 2)
+
+| Quantity | Formula |
+|----------|---------|
+| Standard error (proportion) | $SE = \sqrt{\hat p(1-\hat p)/n}$ |
+| CI for a proportion | $\hat p \pm z_{\alpha/2}\sqrt{\hat p(1-\hat p)/n}$ |
+| Bootstrap SE | SD of $B$ statistics, each computed on a resample drawn with replacement |
+| Bootstrap percentile CI | $[\,q_{\alpha/2},\ q_{1-\alpha/2}\,]$ of the bootstrap statistics |
+
+## Tests (Ch 3)
+
+| Quantity | Formula |
+|----------|---------|
+| Welch t (two samples) | $t = \frac{\bar x_1 - \bar x_2}{\sqrt{s_1^2/n_1 + s_2^2/n_2}}$ |
+| Two-proportion z | $z = \frac{\hat p_1-\hat p_2}{\sqrt{\hat p(1-\hat p)(1/n_1+1/n_2)}}$, with $\hat p$ the pooled rate |
+| One-way ANOVA | $F = \frac{SS_B/(k-1)}{SS_W/(N-k)}$ |
+| Chi-square expected count | $E_{ij} = R_i C_j / N$, $df=(r-1)(c-1)$ |
+| Permutation p-value | $\frac{\#\{T^* \ge T_{obs}\}+1}{R+1}$ |
+| Family-wise error | $1-(1-\alpha)^m$, Bonferroni $\alpha/m$ |
+| Sample size (two proportions, approx.) | $n \approx \frac{(z_{1-\alpha/2}+z_{1-\beta})^2\,[p_1(1-p_1)+p_2(1-p_2)]}{(p_1-p_2)^2}$ per group |
+
+## Regression (Ch 4)
+
+| Quantity | Formula |
+|----------|---------|
+| OLS | $\hat\beta=(X^\top X)^{-1}X^\top y$ |
+| Slope (simple) | $\hat b_1 = r\,s_y/s_x$ |
+| RMSE | $\sqrt{\frac{1}{n}\sum (y_i-\hat y_i)^2}$ |
+| $R^2$ / adjusted $R^2$ | $1-\frac{SS_{res}}{SS_{tot}}$, $\ 1-(1-R^2)\frac{n-1}{n-p-1}$ |
+| AIC | $2P + n\log(RSS/n)$ |
+| VIF | $1/(1-R_j^2)$ |
+| Leverage cutoff | $h_{ii} > 2(p+1)/n$ |
+| Cook's distance cutoff | $D_i > 4/(n-p-1)$ |
+
+## Classification (Ch 5)
+
+| Quantity | Formula |
+|----------|---------|
+| Logistic | $p = 1/(1+e^{-(b_0+b^\top x)})$, $\log\frac{p}{1-p} = b_0+b^\top x$ |
+| Odds ratio | $e^{b_j}$ |
+| Precision / Recall | $\frac{TP}{TP+FP}$ / $\frac{TP}{TP+FN}$ |
+| Specificity | $\frac{TN}{TN+FP}$ |
+| F1 | $2\cdot\frac{\text{precision}\cdot\text{recall}}{\text{precision}+\text{recall}}$ |
+| Lift (top decile) | (rate of 1s in the top decile) / (overall rate of 1s) |
+
+## ML & Unsupervised (Ch 6–7)
+
+| Quantity | Formula |
+|----------|---------|
+| Euclidean / Manhattan | $\sqrt{\sum (x_i-u_i)^2}$ / $\sum \lvert x_i-u_i \rvert$ |
+| Gini impurity | $\sum_k p_k(1-p_k)$ |
+| Entropy | $-\sum_k p_k \log_2 p_k$ |
+| K-means objective | $\sum_k \sum_{i\in C_k}\lVert x_i-\mu_k\rVert^2$ |
+| PCA | Eigenvectors of the covariance matrix. The variance explained by PC $j$ is $\lambda_j/\sum\lambda$ |
+| BIC | $P\ln n - 2\ln \hat L$ |
+
+*Formulas in the sections above added from Practical Statistics for Data Scientists, 2nd ed. See the [chapter notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md).*
+
+## Round 2 Additions (Krish Naik notes, Nrish_Karik_SataDience)
+
+| Quantity | Formula |
+|----------|---------|
+| Percentile position ($n+1$ rule) | $\frac{p}{100}(n+1)$ in the sorted data |
+| Population vs sample variance | $\sigma^2=\frac1N\sum(x_i-\mu)^2$, $\ s^2=\frac{1}{n-1}\sum(x_i-\bar x)^2$ |
+| Covariance | $\operatorname{Cov}(X,Y)=\frac{1}{n-1}\sum(x_i-\bar x)(y_i-\bar y)$ |
+| Uniform $U(a,b)$ | mean $\frac{a+b}{2}$, variance $\frac{(b-a)^2}{12}$ |
+| Discrete uniform ($n$ values) | variance $\frac{n^2-1}{12}$ |
+| Pareto survival | $P(X>x)=(x_m/x)^{\alpha}$ |
+| Box-Cox | $\frac{x^\lambda-1}{\lambda}$ ($\lambda\ne0$), $\ln x$ ($\lambda=0$) |
+| PDF from CDF | $f(x)=F'(x)$ |
+| MAE / MSE / RMSE | $\frac1n\sum\lvert e_i\rvert$, $\ \frac1n\sum e_i^2$, $\ \sqrt{\text{MSE}}$ |
+| F-beta | $(1+\beta^2)\frac{PR}{\beta^2P+R}$ |
+| Ridge / Lasso penalty | $\lambda\sum\beta_j^2$ / $\lambda\sum\lvert\beta_j\rvert$ |
+| Bias-variance | $E[(y-\hat f)^2]=\text{Bias}^2+\text{Var}+\sigma^2$ |
+| Silhouette | $s(i)=\frac{b(i)-a(i)}{\max\{a(i),b(i)\}}$ |
+| Isolation Forest score | $s(x,m)=2^{-E[h(x)]/c(m)}$ |
+| Gradient descent | $\theta_j:=\theta_j-\alpha\,\partial J/\partial\theta_j$ |
+| Eigen equation | $A\mathbf u=\lambda\mathbf u$ |
+
+## Round 3 Additions (Krish Naik "Complete Statistics" + PSDS deep dives)
+
+| Quantity | Formula |
+|----------|---------|
+| Coefficient of variation | $\text{CV}=s/\bar x$ (ratio-scale data only) |
+| Excess kurtosis | $\frac{1}{n}\sum\left(\frac{x_i-\bar x}{s}\right)^4-3$ (0 for the normal) |
+| Modified z-score | $M_i=0.6745\,(x_i-\tilde x)/\text{MAD}$; flag $\lvert M_i\rvert>3.5$ |
+| Chebyshev | $P(\lvert X-\mu\rvert\ge k\sigma)\le 1/k^2$ |
+| z-interval / t-interval | $\bar x\pm z_{\alpha/2}\,\sigma/\sqrt n$ and $\bar x\pm t_{\alpha/2,n-1}\,s/\sqrt n$ |
+| One-proportion z | $z=(\hat p-p_0)/\sqrt{p_0(1-p_0)/n}$ |
+| Two-tailed p from z | $p=2\,(1-\Phi(\lvert z\rvert))$ |
+| Chi-square GOF / independence | $\chi^2=\sum (O-E)^2/E$; $df=k-1$ or $(r-1)(c-1)$; $E_{ij}=R_iC_j/N$ |
+| Yates correction (2×2) | $\chi^2_Y=\sum(\lvert O-E\rvert-0.5)^2/E$ |
+| One-way ANOVA | $SS_T=SS_B+SS_W$, $F=\dfrac{SS_B/(k-1)}{SS_W/(N-k)}$, $\eta^2=SS_B/SS_T$ |
+| Two-way ANOVA model | $y_{ijk}=\mu+\alpha_i+\beta_j+(\alpha\beta)_{ij}+\varepsilon_{ijk}$ |
+| Spearman (no ties) | $r_s=1-\dfrac{6\sum d_i^2}{n(n^2-1)}$ |
+| Regression to the mean | $E[X_2\mid X_1]\approx\mu+\rho\,(X_1-\mu)$ |
+| Poisson rate exact CI | $\left[\chi^2_{0.025}(2k)/2T,\ \chi^2_{0.975}(2k+2)/2T\right]$; 0 events: upper bound $\approx 3/T$ |
+
+Details: [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md), [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md).
+
+Details: [descriptive_statistics_extras.md](descriptive_statistics_extras.md), [distributions.md](distributions.md), [model_evaluation_metrics.md](model_evaluation_metrics.md), [clustering_anomaly_detection.md](clustering_anomaly_detection.md), [math_foundations.md](math_foundations.md). Learning path: [ROADMAP.md](ROADMAP.md).

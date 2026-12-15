@@ -6,9 +6,20 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 
 | File | Description |
 |------|-------------|
-| [formulas_cheatsheet.md](formulas_cheatsheet.md) | Quick-reference formulas |
+| [ROADMAP.md](ROADMAP.md) | **Phased learning path (Phase 0–13), with a Mermaid roadmap linking every file, book chapter, Krish Naik PDF and script** |
+| [MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md) | 72 must-know concepts in one or two lines each, with a concept mind map |
+| [descriptive_statistics_extras.md](descriptive_statistics_extras.md) | Descriptive vs inferential, choosing a center, five-number summary and fences, skewness, covariance (worked examples) |
+| [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) | Point vs interval estimates, z vs t decision tree, worked z, t and paired tests, Type I/II errors |
+| [model_evaluation_metrics.md](model_evaluation_metrics.md) | MAE/MSE/RMSE/R²/adjusted R², precision/recall/F-beta, cross-validation types, bias-variance, ridge/lasso/elastic net |
+| [clustering_anomaly_detection.md](clustering_anomaly_detection.md) | K-means vs hierarchical vs DBSCAN vs GMM, silhouette formula, Isolation Forest |
+| [math_foundations.md](math_foundations.md) | Vectors, projections, matrices, eigenvectors, PCA geometry, derivatives, chain rule, OLS derivation, gradient descent |
+| [interview_qa_extended.md](interview_qa_extended.md) | 45 more interview Q&As on the round-2 topics |
+| [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md) | **Round 3:** worked problems with checked answers: descriptive cases, outlier masking, z and t CIs, z/proportion/t tests, chi-square (GOF, independence, Yates), ANOVA by hand plus Tukey, regression, an end-to-end A/B case, Simpson's paradox, corrections to the source |
+| [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) | **Round 3:** variable types, NOIR measurement scales, sampling techniques with simulated SEs, MCAR/MAR/MNAR and imputation, parametric vs non-parametric, CV vs bootstrap, Spearman |
+| [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) | **Round 3:** 38 new interview Q&As (no repeats of the other banks) |
+| [formulas_cheatsheet.md](formulas_cheatsheet.md) | Quick-reference formulas (now including the book's regression, classification, ML and clustering formulas) |
 | [descriptive_statistics_outliers.md](descriptive_statistics_outliers.md) | Center, spread, normal distribution, outlier detection |
-| [probability_theory.md](probability_theory.md) | Probability basics, addition/multiplication rules, conditional probability, Bayes’ theorem |
+| [probability_theory.md](probability_theory.md) | Probability basics, addition/multiplication rules, conditional probability, Bayes’ theorem, total probability, expected value and variance, counting |
 | [inferential_statistics.md](inferential_statistics.md) | CLT, confidence intervals, hypothesis testing, multicollinearity, A/B tests, bias |
 | [ab_testing.md](ab_testing.md) | Dedicated A/B testing guide (design, production model versions, network effects, trustworthiness) |
 | [concepts_notes.md](concepts_notes.md) | Short notes on bucketing, Bayes rare events, dice-game EV, RDD, exact binomial test, Poisson rates, recommendation systems, MapReduce |
@@ -32,9 +43,18 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [statistics_interview_answers.md](statistics_interview_answers.md) | Concise answers to the conceptual questions |
 | [practical_interview_questions.md](practical_interview_questions.md) | Coding-style questions |
 | [practical_interview_solutions.md](practical_interview_solutions.md) | Working Python solutions with notes |
+| [distributions.md](distributions.md) | Probability distributions: binomial, Poisson, normal, t, chi-square, F, exponential, Weibull (PSDS Ch 2) |
+| [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md) | Sampling and bias, sampling distributions, CLT, standard error, bootstrap, confidence intervals (PSDS Ch 2) |
+| [anova_chi_square_nonparametric.md](anova_chi_square_nonparametric.md) | ANOVA, chi-square, Fisher's exact, permutation and rank-based tests, multiple testing (PSDS Ch 3) |
+| [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, CI vs prediction intervals, splines (PSDS Ch 4) |
+| [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial A/B tests, Thompson sampling, naive Bayes (PSDS Ch 3 and 5) |
+| [docs/pdf_notes/practical_statistics_for_data_scientists/](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | **Chapter notes for *Practical Statistics for Data Scientists*, 2nd ed. (all 7 chapters), 50 interview Q&As, a 196-term [glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md) and [deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md)** |
+| [code/](code/README.md) | 19 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives (see [requirements.txt](requirements.txt)) |
 | [statistics_materials_index.md](statistics_materials_index.md) | Index of notes and topics |
 
 ## Suggested Learning Path
+
+> **New:** follow the phased **[ROADMAP](ROADMAP.md)** (Phase 0 math → Phase 13 interview prep). For quick revision, use **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**. The numbered list below is the original order.
 
 1. [Codebasics Key Takeaways](codebasics_key_takeaways.md) — foundations
 2. [Descriptive Statistics & Outliers](descriptive_statistics_outliers.md) + [Formulas Cheatsheet](formulas_cheatsheet.md)
@@ -57,6 +77,39 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 19. [Codebasics Statistics Interview Questions](codebasics_statistics_interview_questions.md) → [Answers](codebasics_statistics_interview_answers.md)
 20. [Practical / Coding Interview Questions](practical_interview_questions.md) → [Solutions](practical_interview_solutions.md)
 
+### Practical Statistics for Data Scientists track (book: 2nd ed., O'Reilly 2020)
+
+21. [Book chapter index](docs/pdf_notes/practical_statistics_for_data_scientists/README.md): start here
+22. [Ch 1 EDA](docs/pdf_notes/practical_statistics_for_data_scientists/ch01_exploratory_data_analysis.md) → [Ch 2 Sampling](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md) + [Distributions](distributions.md) + [Sampling, Bootstrap and CLT](sampling_bootstrap_clt.md)
+23. [Ch 3 Experiments and Significance Testing](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md) + [ANOVA, Chi-square and Non-parametric](anova_chi_square_nonparametric.md) + [Bayesian Methods](bayesian_methods.md)
+24. [Ch 4 Regression](docs/pdf_notes/practical_statistics_for_data_scientists/ch04_regression_and_prediction.md) + [Correlation and Regression](regression_correlation.md)
+25. [Ch 5 Classification](docs/pdf_notes/practical_statistics_for_data_scientists/ch05_classification.md) → [Ch 6 Statistical ML](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md) → [Ch 7 Unsupervised](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md)
+26. [Book interview Q&A (50)](docs/pdf_notes/practical_statistics_for_data_scientists/interview_questions.md), and run the [code/](code/README.md) scripts
+
+### Round 2 additions (from the Krish Naik notes in Nrish_Karik_SataDience)
+
+27. [Math foundations](math_foundations.md) → [Descriptive extras](descriptive_statistics_extras.md) → [Hypothesis testing worked examples](hypothesis_testing_worked_examples.md)
+28. [Model evaluation and regularization](model_evaluation_metrics.md) → [Clustering and anomaly detection](clustering_anomaly_detection.md)
+29. [Extended interview Q&A (45)](interview_qa_extended.md) and [Must-know concepts](MUST_KNOW_CONCEPTS.md)
+
+### Round 3 additions (Krish Naik "Complete Statistics" folder + book deep dives)
+
+30. [Data types, scales, sampling and missing data](data_types_sampling_missing_data.md)
+31. [Statistics casebook: worked problems with checked answers](stats_casebook_worked_problems.md) (code [17](code/17_casebook_inferential_tests.py), [18](code/18_descriptive_casebook_outliers.py))
+32. [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md) (code [19](code/19_book_gap_simulations.py)) and the [PSDS glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md)
+33. [Interview Q&A: Complete Statistics (38)](interview_qa_complete_statistics.md)
+
+```mermaid
+flowchart LR
+    A[Descriptive + Probability] --> B[Distributions + Sampling / Bootstrap / CLT]
+    B --> C[Hypothesis tests, A/B, ANOVA, Chi-square]
+    C --> D[Regression + Correlation]
+    D --> E[Classification]
+    E --> F[Statistical ML: KNN, trees, RF, boosting]
+    F --> G[Unsupervised: PCA, clustering]
+    C --> H[Bayesian methods + bandits]
+```
+
 ## High-Priority Topics Covered
 
 - Central Limit Theorem
@@ -75,6 +128,24 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 - MapReduce join + top-N
 - Numerically stable online statistics (Welford)
 - Weighted least squares, ridge regression, OLS with standard errors
+- Bootstrap, permutation tests, rank-based (non-parametric) tests
+- Probability distributions (binomial, Poisson, exponential, Weibull, t, chi-square, F)
+- ANOVA (one-way, two-way, permutation), Fisher's exact test, multiple-testing corrections (Bonferroni, Holm, FDR)
+- Power and sample size, multi-arm bandits (epsilon-greedy, Thompson sampling)
+- Regression diagnostics (leverage, Cook's distance, heteroskedasticity), CI vs prediction intervals, splines and GAMs
+- Classification: naive Bayes, LDA, logistic regression, ROC/AUC, lift, imbalanced data (SMOTE, weighting)
+- Statistical ML: KNN, decision trees, bagging, random forests, boosting
+- Unsupervised learning: PCA, K-means, hierarchical clustering, Gaussian mixtures, Gower's distance
+- Uniform, log-normal, power-law and Pareto distributions; Box-Cox and Yeo-Johnson transformations; PMF/PDF/CDF
+- Five-number summary and fences, skewness rules, covariance vs correlation
+- Worked z, t and paired tests; point vs interval estimates
+- MAE/MSE/RMSE, adjusted R², F-beta, cross-validation types, bias-variance, ridge/lasso/elastic net
+- DBSCAN, silhouette score, Isolation Forest
+- Linear algebra and calculus for ML: eigenvectors/PCA, OLS derivation, gradient descent
+- NOIR measurement scales, sampling designs (SRS, stratified, systematic, cluster) and missing-data mechanisms (MCAR/MAR/MNAR)
+- One-proportion z-test, chi-square goodness of fit, Yates correction vs Fisher's exact test, ANOVA table by hand and Tukey HSD, two-way ANOVA interactions
+- Outlier masking (z-score vs IQR vs modified z), coefficient of variation, kurtosis, Chebyshev's inequality, Simpson's paradox
+- Vast search effect and target shuffling, regression to the mean, weighted median, failure-rate estimation (rule of three)
 
 ## Sources
 
@@ -82,9 +153,19 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 - Codebasics Math & Stats takeaway PDFs
 - Krish Naik / related stats lecture notes (see index + extracted notes)
 - Practical coding-style statistics interview questions
+- *Practical Statistics for Data Scientists*, 2nd ed., by Peter Bruce, Andrew Bruce and Peter Gedeck (O'Reilly, 2020): summarized in my own words
+- [yash9614/Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Krish Naik lecture notes, Stats and ML folders): round-2 topics re-explained in my own words
+- [krishnaik06/The-Grand-Complete-Data-Science-Materials, "Complete Statistics"](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (interview Q&A PDF, live-session notes stats1–5, two notebooks): round-3 problems rewritten in my own words and recomputed
+
+## Setup for the code
+
+```bash
+pip install -r requirements.txt
+python code/03_bootstrap_ci_clt.py
+```
 
 Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
 
 ---
 
-**Last updated**: November 2026
+**Last updated**: December 2026
