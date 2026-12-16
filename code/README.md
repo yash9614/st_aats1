@@ -1,6 +1,6 @@
 # Code — Practical Statistics for Data Scientists (Python)
 
-Runnable Python scripts. 01–10 follow the chapters of *Practical Statistics for Data Scientists*, 2nd ed. 11–16 cover the round-2 topics from the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience). 17–18 reproduce the round-3 [casebook](../stats_casebook_worked_problems.md), adapted from the Krish Naik "Complete Statistics" folder, and 19 simulates the [PSDS deep dives](../docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md). They use synthetic data (fixed random seeds), so no downloads are needed.
+Runnable Python scripts. 01–10 follow the chapters of *Practical Statistics for Data Scientists*, 2nd ed. 11–16 cover the round-2 topics from the Krish Naik notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience). 17–18 reproduce the round-3 [casebook](../stats_casebook_worked_problems.md), adapted from the Krish Naik "Complete Statistics" folder, and 19 simulates the [PSDS deep dives](../docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md). 20–22 reproduce the round-4 [worked examples](../worked_examples_book_round4.md) from *Practical Statistics for Data Scientists*. They use synthetic data (fixed random seeds), so no downloads are needed.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
@@ -29,6 +29,9 @@ python code/01_eda_location_variability.py
 | [17_casebook_inferential_tests.py](17_casebook_inferential_tests.py) | KN Complete Statistics | Two-tailed z-test, z vs t CIs, one-proportion z, chi-square GOF, tips chi-square by hand vs scipy (Yates), ANOVA table by hand + Tukey HSD, paired t, OLS slope test, A/B (Welch t, chi-square, Fisher) |
 | [18_descriptive_casebook_outliers.py](18_descriptive_casebook_outliers.py) | KN Complete Statistics | Population vs sample variance and CV, quartile methods, page-load outlier and log, z-score masking vs IQR vs MAD, kurtosis, Simpson's paradox |
 | [19_book_gap_simulations.py](19_book_gap_simulations.py) | 1–4 | Vast search effect and target shuffling, regression to the mean, SRS vs stratified vs cluster vs systematic SEs, weighted median, failure-rate CI and rule of three, two-way ANOVA with interaction |
+| [20_worked_examples_descriptive.py](20_worked_examples_descriptive.py) | 1–2 | Location and weighted estimates, SD vs robust spread, bin width, correlation caveats, expected value, contingency table and Cramér's V, bootstrap median CI, SE vs n, binomial/Poisson/exponential/Weibull, long tails, non-response bias, CLT |
+| [21_worked_examples_inference.py](21_worked_examples_inference.py) | 3–4 | A/B two-proportion test and CI, sample size, exhaustive vs random permutation, Bonferroni/Holm/BH, ANOVA with eta-squared and Tukey, chi-square by resampling, degrees of freedom, regression CI vs PI, sign flip, confounding, WLS, robust SEs |
+| [22_worked_examples_ml_unsupervised.py](22_worked_examples_ml_unsupervised.py) | 5–7 | Confusion metrics, naive Bayes by hand, LDA vs logistic, odds ratios, AUC by pairs, gains and lift, cutoffs and costs, KNN scaling and distances, impurity, tree depth, forest importance, PCA scaling, K-means and linkage, Gower, correspondence residuals |
 
 Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
 

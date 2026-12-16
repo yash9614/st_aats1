@@ -1,6 +1,6 @@
 # Statistics for Data Science — Roadmap
 
-A phased learning path through this repo. Each phase lists what to learn, which repo files to read, the matching chapter of *Practical Statistics for Data Scientists* (2nd ed., abbreviated **PSDS**), the related Krish Naik lecture PDFs in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) or [/ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML), runnable code, and a checkpoint for testing yourself. Round 3 adds worked problems from the [Krish Naik "Complete Statistics" folder](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (marked **KN-CS**) and PSDS deep dives.
+A phased learning path through this repo. Each phase lists what to learn, which repo files to read, the matching chapter of *Practical Statistics for Data Scientists* (2nd ed., abbreviated **PSDS**), the related Krish Naik lecture PDFs in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) or [/ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML), runnable code, and a checkpoint for testing yourself. Round 3 adds worked problems from the [Krish Naik "Complete Statistics" folder](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (marked **KN-CS**) and PSDS deep dives. Round 4 adds more from the book: [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md), [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md), [worked examples](worked_examples_book_round4.md), the [decision guide](which_test_or_method.md) and [pitfalls](statistics_pitfalls.md).
 
 > Time estimates assume about 1 hour a day. Short on time? Do the **Must-know** items first ([MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)).
 
@@ -65,7 +65,8 @@ flowchart TD
   - [codebasics_pandas_exercise_solutions.md](codebasics_pandas_exercise_solutions.md)
 - **Krish Naik PDFs:** `1-6-Stats`, `1-Measure Of Central Tendency`, `2-Measure Of Dispersion`, `5-Percentiles And Quartiles`, `6-5 number summary`, `7-Histogram And skewness`, `8-Correlation And Coefficient`
 - **KN-CS:** `stats1.pdf` (data and variable types, mean vs median with an outlier), `Stats_Practicals.ipynb` (z-score vs IQR outliers), the descriptive section of `Final Stats Intrerview Q&A.pdf`
-- **Code:** [01](code/01_eda_location_variability.py), [11](code/11_descriptive_five_number_skew.py), [18](code/18_descriptive_casebook_outliers.py)
+- **Round 4:** [book sections §1: exploratory graphics](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md#1-exploratory-graphics); [worked examples](worked_examples_book_round4.md) 1–6 (location, variability, bins, correlation, expected value, contingency tables)
+- **Code:** [01](code/01_eda_location_variability.py), [11](code/11_descriptive_five_number_skew.py), [18](code/18_descriptive_casebook_outliers.py), [20](code/20_worked_examples_descriptive.py)
 - **Checkpoint:** given a skewed dataset, choose and justify a center and spread, and find its outliers with the IQR fences.
 
 ## Phase 2 — Probability
@@ -79,7 +80,8 @@ flowchart TD
 - **Read:** [distributions.md](distributions.md), [krish_naik_stats_extracted_notes.md](krish_naik_stats_extracted_notes.md), [codebasics_distributions_outliers_zscore.md](codebasics_distributions_outliers_zscore.md)
 - **PSDS:** [Ch 2](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md) (section 6)
 - **Krish Naik PDFs:** `2-finalpdf,pmf,cdf`, `3-Bernoulli`, `4-Binomial`, `5-Poisson`, `6-Normal`, `7-Standard Normal And Z score`, `8-Uniform`, `9-Log Normal`, `10-Power Law`, `11-Pareto`
-- **Code:** [02](code/02_distributions.py), [13](code/13_distributions_transformations.py)
+- **Round 4:** [worked examples](worked_examples_book_round4.md) 9–10 and 12 (binomial, Poisson, exponential, Weibull, long tails, CLT)
+- **Code:** [02](code/02_distributions.py), [13](code/13_distributions_transformations.py), [20](code/20_worked_examples_descriptive.py)
 - **Checkpoint:** pick the right distribution for five real scenarios, and explain why the PDF is the slope of the CDF.
 
 ## Phase 4 — Sampling, CLT and bootstrap
@@ -87,14 +89,16 @@ flowchart TD
 - **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [inferential_statistics.md](inferential_statistics.md) (CLT, bias), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) (section 4), [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md)
 - **PSDS:** [Ch 2](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md)
 - **Krish Naik PDFs:** `12-Central Limit Theorem`
-- **Code:** [03](code/03_bootstrap_ci_clt.py), [19](code/19_book_gap_simulations.py)
+- **Round 4:** [worked examples](worked_examples_book_round4.md) 7–8 and 11 (bootstrap median CI, SE vs sample size, non-response bias)
+- **Code:** [03](code/03_bootstrap_ci_clt.py), [19](code/19_book_gap_simulations.py), [20](code/20_worked_examples_descriptive.py)
 - **Checkpoint:** explain the difference between SD and SE, and bootstrap a CI for a median.
 
 ## Phase 5 — Estimation and confidence intervals
 - **Learn:** point vs interval estimates, z and t intervals, intervals for proportions, how sample size changes the margin of error, interpreting a CI correctly.
 - **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) (estimates), [codebasics_confidence_interval_exercise.md](codebasics_confidence_interval_exercise.md), [casebook CIs](stats_casebook_worked_problems.md#confidence-intervals-z-and-t)
 - **Krish Naik PDFs:** `13-Estimates`; **KN-CS:** `stats4.pdf` and `stats5.pdf` (z and t intervals for the exam-score example)
-- **Code:** [17](code/17_casebook_inferential_tests.py) (section 2)
+- **Round 4:** [worked examples](worked_examples_book_round4.md) 7 (bootstrap CI)
+- **Code:** [17](code/17_casebook_inferential_tests.py) (section 2), [20](code/20_worked_examples_descriptive.py)
 - **Checkpoint:** compute 90%, 95% and 99% CIs by hand and explain why they get wider.
 
 ## Phase 6 — Hypothesis testing
@@ -111,7 +115,8 @@ flowchart TD
 - **PSDS:** [Ch 3](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md)
 - **Krish Naik PDFs:** `1.0-Hypothesis Testing And Mechanism`, `2.0-P value`, `3-Z test`, `4.0-student t distribution`, `6.0-ztestvsttest`, `7.0-type1 and type 2 error`
 - **KN-CS:** `stats2.pdf`–`stats5.pdf` (testing recipe, court analogy, z/proportion tests, chi-square GOF, ANOVA types), `Hypothesis_Testing.ipynb` (tips chi-square, t-tests, iris ANOVA)
-- **Code:** [04](code/04_permutation_test.py), [05](code/05_anova_chisquare_multiple_testing.py), [12](code/12_z_t_tests_worked_examples.py), [17](code/17_casebook_inferential_tests.py)
+- **Round 4:** [exhaustive permutation tests](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md#11-exhaustive-permutation-tests); [worked examples](worked_examples_book_round4.md) 15–19; [decision guide §4](which_test_or_method.md#4-comparing-groups-and-testing-claims-psds-ch-3)
+- **Code:** [04](code/04_permutation_test.py), [05](code/05_anova_chisquare_multiple_testing.py), [12](code/12_z_t_tests_worked_examples.py), [17](code/17_casebook_inferential_tests.py), [21](code/21_worked_examples_inference.py)
 - **Checkpoint:** pick and run the right test for six scenarios, and explain a p-value without the common mistakes.
 
 ## Phase 7 — A/B testing and experiments
@@ -119,7 +124,8 @@ flowchart TD
 - **Read:** [ab_testing.md](ab_testing.md), [codebasics_ab_design_comparison.md](codebasics_ab_design_comparison.md), [concepts_notes.md](concepts_notes.md) (bucketing, Poisson rates)
 - **PSDS:** [Ch 3](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md) (sections 1, 10, 11)
 - **Practice:** [the end-to-end A/B case](stats_casebook_worked_problems.md#an-end-to-end-ab-case) (Welch t on engagement, Fisher on conversions)
-- **Code:** [06](code/06_power_sample_size_bandit.py), [17](code/17_casebook_inferential_tests.py) (section 11)
+- **Round 4:** [worked examples](worked_examples_book_round4.md) 13–14 (A/B proportions, sample size)
+- **Code:** [06](code/06_power_sample_size_bandit.py), [17](code/17_casebook_inferential_tests.py) (section 11), [21](code/21_worked_examples_inference.py)
 - **Checkpoint:** design an A/B test end to end: hypothesis, metric, sample size, analysis plan, pitfalls.
 
 ## Phase 8 — Regression and correlation
@@ -133,7 +139,8 @@ flowchart TD
 - **Read:** [regression_correlation.md](regression_correlation.md), [model_evaluation_metrics.md](model_evaluation_metrics.md) (regression metrics)
 - **PSDS:** [Ch 4](docs/pdf_notes/practical_statistics_for_data_scientists/ch04_regression_and_prediction.md)
 - **Krish Naik PDFs:** `6-Multiple Linear Regression`, plus [ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML) `1-Simple Linear Regression`, `linearregressionOLS`, `Ridge,Lasso And Elasticnet`, `9-Polynomialregression`
-- **Code:** [07](code/07_regression_diagnostics.py), [14](code/14_model_evaluation_cv_regularization.py), [16](code/16_ols_gradient_descent_pca_math.py)
+- **Round 4:** [prediction vs explanation, stepwise, weighted regression, factors with many levels](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md#2-prediction-versus-explanation); [worked examples](worked_examples_book_round4.md) 20–24
+- **Code:** [07](code/07_regression_diagnostics.py), [14](code/14_model_evaluation_cv_regularization.py), [16](code/16_ols_gradient_descent_pca_math.py), [21](code/21_worked_examples_inference.py)
 - **Checkpoint:** interpret a coefficient whose sign looks wrong, and choose between ridge and lasso.
 
 ## Phase 9 — Bayesian methods
@@ -148,14 +155,16 @@ flowchart TD
 - **Read:** [model_evaluation_metrics.md](model_evaluation_metrics.md)
 - **PSDS:** [Ch 5](docs/pdf_notes/practical_statistics_for_data_scientists/ch05_classification.md)
 - **Krish Naik PDFs:** `7-Performance Metrics`, `8-Overfitting And Underfitting`, plus ML `5-Logistic Regression`, `5.3-Performance Metrics`, `Types Of Cross Validation`
-- **Code:** [08](code/08_classification_metrics.py), [14](code/14_model_evaluation_cv_regularization.py)
+- **Round 4:** [logistic regression as a GLM; lift, gains and uplift](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md#6-logistic-regression-as-a-glm); [worked examples](worked_examples_book_round4.md) 25–29
+- **Code:** [08](code/08_classification_metrics.py), [14](code/14_model_evaluation_cv_regularization.py), [22](code/22_worked_examples_ml_unsupervised.py)
 - **Checkpoint:** choose a metric and a cutoff for fraud detection vs spam filtering.
 
 ## Phase 11 — Statistical ML
 - **Learn:** KNN and scaling, decision trees (Gini and entropy, pruning), bagging and random forests (OOB, importance), boosting (AdaBoost, gradient boosting, XGBoost).
 - **PSDS:** [Ch 6](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md)
 - **Krish Naik:** ML notebooks for KNN, decision trees, random forest, AdaBoost, gradient boosting and XGBoost
-- **Code:** [09](code/09_knn_trees_ensembles.py)
+- **Round 4:** [distance metrics; variable importance](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md#8-distance-metrics); [worked examples](worked_examples_book_round4.md) 30–31
+- **Code:** [09](code/09_knn_trees_ensembles.py), [22](code/22_worked_examples_ml_unsupervised.py)
 - **Checkpoint:** explain why random forests reduce variance and boosting reduces bias.
 
 ## Phase 12 — Unsupervised learning and anomaly detection
@@ -163,7 +172,8 @@ flowchart TD
 - **Read:** [clustering_anomaly_detection.md](clustering_anomaly_detection.md)
 - **PSDS:** [Ch 7](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md)
 - **Krish Naik PDFs:** `PCA`, plus ML `Kmeans clustering`, `Hierarichal Clustering`, `DBCAN`, `silhoutteclustering`, `1.0-Anomaly Detection Isolation Forest`
-- **Code:** [10](code/10_pca_clustering.py), [15](code/15_clustering_anomaly_detection.py)
+- **Round 4:** [correspondence analysis](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md#10-correspondence-analysis); [worked examples](worked_examples_book_round4.md) 32–35
+- **Code:** [10](code/10_pca_clustering.py), [15](code/15_clustering_anomaly_detection.py), [22](code/22_worked_examples_ml_unsupervised.py)
 - **Checkpoint:** say when DBSCAN beats K-means, and compute a silhouette value by hand.
 
 ## Phase 13 — Interview prep
@@ -176,9 +186,11 @@ flowchart TD
    - [interview_qa_extended.md](interview_qa_extended.md) (45 more)
    - [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) (38 more, round 3)
    - [PSDS glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md): synonyms across statistics and ML vocabulary
+   - [interview_qa_book_round4.md](interview_qa_book_round4.md) (80 more from the book, round 4, plus 92 flashcards)
+6. Revise with the [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md), check yourself against the [pitfalls list](statistics_pitfalls.md), and use the [decision guide](which_test_or_method.md) to practise choosing methods.
 4. Coding: [practical_interview_questions.md](practical_interview_questions.md) → [solutions](practical_interview_solutions.md).
 5. Run every script in [code/](code/README.md) and change the inputs to predict the outputs before you run them.
 
 ---
 
-**See also:** [README](README.md) · [Materials index](statistics_materials_index.md) · [Book chapter notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) · [Krish Naik notes index](krish_naik_stats_notes_index.md)
+**See also:** [README](README.md) · [Materials index](statistics_materials_index.md) · [Book chapter notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) · [Krish Naik notes index](krish_naik_stats_notes_index.md) · [Decision guide](which_test_or_method.md) · [Pitfalls](statistics_pitfalls.md)
