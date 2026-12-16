@@ -22,6 +22,7 @@ These are my own condensed study notes, not a copy of the book. The Python examp
 | 1–7 | Book sections in depth (round 4): prediction vs explanation, stepwise, weighted regression, factors, GLM, lift, distances, variable importance, correspondence analysis, exhaustive permutation | [book_sections_round4.md](book_sections_round4.md) | [21](../../../code/21_worked_examples_inference.py), [22](../../../code/22_worked_examples_ml_unsupervised.py) | [worked examples](../../../worked_examples_book_round4.md) |
 | 1–7 | Revision points: key ideas per chapter | [revision_points.md](revision_points.md) | — | [MUST_KNOW_CONCEPTS.md](../../../MUST_KNOW_CONCEPTS.md) |
 | — | Round-4 interview Q&A (80) and flashcards (92) | [interview_qa_book_round4.md](../../../interview_qa_book_round4.md) | — | [interview_questions.md](interview_questions.md) |
+| — | Round-5 statistics interview Q&A (123) and flashcards (70) | [interview_qa_round5.md](../../../interview_qa_round5.md) | [23](../../../code/23_round5_answer_checks.py) | [interview_qa_book_round4.md](../../../interview_qa_book_round4.md) |
 | 1–4 | Deep dives: vast search effect, regression to the mean, weighted median, failure rates, sampling designs, two-way ANOVA | [book_deep_dives.md](book_deep_dives.md) | [19](../../../code/19_book_gap_simulations.py) | [data_types_sampling_missing_data.md](../../../data_types_sampling_missing_data.md), [stats_casebook_worked_problems.md](../../../stats_casebook_worked_problems.md) |
 
 ## How the book fits together
