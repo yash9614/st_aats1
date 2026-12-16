@@ -23,6 +23,7 @@ These are my own condensed study notes, not a copy of the book. The Python examp
 | 1–7 | Revision points: key ideas per chapter | [revision_points.md](revision_points.md) | — | [MUST_KNOW_CONCEPTS.md](../../../MUST_KNOW_CONCEPTS.md) |
 | — | Round-4 interview Q&A (80) and flashcards (92) | [interview_qa_book_round4.md](../../../interview_qa_book_round4.md) | — | [interview_questions.md](interview_questions.md) |
 | — | Round-5 statistics interview Q&A (123) and flashcards (70) | [interview_qa_round5.md](../../../interview_qa_round5.md) | [23](../../../code/23_round5_answer_checks.py) | [interview_qa_book_round4.md](../../../interview_qa_book_round4.md) |
+| — | Round-6 practical statistics Q&A (104), flashcards (58) and practical concepts with worked numbers | [interview_qa_round6_practical.md](../../../interview_qa_round6_practical.md), [practical_concepts_and_numbers_round6.md](../../../practical_concepts_and_numbers_round6.md) | [24](../../../code/24_round6_answer_checks.py) | [interview_qa_round5.md](../../../interview_qa_round5.md) |
 | 1–4 | Deep dives: vast search effect, regression to the mean, weighted median, failure rates, sampling designs, two-way ANOVA | [book_deep_dives.md](book_deep_dives.md) | [19](../../../code/19_book_gap_simulations.py) | [data_types_sampling_missing_data.md](../../../data_types_sampling_missing_data.md), [stats_casebook_worked_problems.md](../../../stats_casebook_worked_problems.md) |
 
 ## How the book fits together
