@@ -37,6 +37,7 @@
 | [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) | Variable types, NOIR scales, sampling techniques, missing data, parametric vs non-parametric |
 | [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) | 38 round-3 interview Q&As |
 | [interview_qa_book_round4.md](interview_qa_book_round4.md) | 80 round-4 interview Q&As (conceptual, scenario, interpret, calculation) + 92 flashcards |
+| [interview_qa_round5.md](interview_qa_round5.md) | 123 round-5 statistics interview Q&As by topic and difficulty + 70 flashcards |
 | [worked_examples_book_round4.md](worked_examples_book_round4.md) | 35 worked numerical examples from book chapters 1–7 |
 | [which_test_or_method.md](which_test_or_method.md) | Decision guide: descriptive, estimation, tests, prediction, unsupervised |
 | [statistics_pitfalls.md](statistics_pitfalls.md) | 55 pitfalls with symptom, cause and fix |
@@ -58,7 +59,7 @@
 | [Deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md) | Vast search effect, target shuffling, regression to the mean, weighted median, failure rates, sampling designs, two-way ANOVA, Chebyshev |
 | [Book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md) | Prediction vs explanation, stepwise, weighted regression, high-cardinality factors, GLM, lift/uplift, Mahalanobis, variable importance, correspondence analysis, exhaustive permutation |
 | [Revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md) | Key ideas of each chapter, condensed |
-| [code/](code/README.md) | 22 runnable Python scripts + [requirements.txt](requirements.txt) |
+| [code/](code/README.md) | 23 runnable Python scripts + [requirements.txt](requirements.txt) |
 
 ## Topics Covered (aligned with common StrataScratch / FAANG questions)
 

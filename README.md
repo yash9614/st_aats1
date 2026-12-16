@@ -18,6 +18,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) | **Round 3:** variable types, NOIR measurement scales, sampling techniques with simulated SEs, MCAR/MAR/MNAR and imputation, parametric vs non-parametric, CV vs bootstrap, Spearman |
 | [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) | **Round 3:** 38 new interview Q&As (no repeats of the other banks) |
 | [interview_qa_book_round4.md](interview_qa_book_round4.md) | **Round 4:** 80 book-based interview Q&As (30 conceptual, 20 scenario, 15 interpret-this-result, 15 short calculation) plus 92 flashcards |
+| [interview_qa_round5.md](interview_qa_round5.md) | **Round 5:** 123 more statistics interview Q&As by topic and difficulty (conceptual, compare, scenario, interpret, numerical, true/false, coding) plus 70 new flashcards |
 | [worked_examples_book_round4.md](worked_examples_book_round4.md) | **Round 4:** 35 worked numerical examples across book chapters 1–7, with steps shown |
 | [which_test_or_method.md](which_test_or_method.md) | **Round 4:** decision guide: which test, model or clustering method to use, with tables and flowcharts |
 | [statistics_pitfalls.md](statistics_pitfalls.md) | **Round 4:** 55 common statistical pitfalls, each with symptom, cause, fix and link |
@@ -53,7 +54,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, CI vs prediction intervals, splines (PSDS Ch 4) |
 | [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial A/B tests, Thompson sampling, naive Bayes (PSDS Ch 3 and 5) |
 | [docs/pdf_notes/practical_statistics_for_data_scientists/](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | **Chapter notes for *Practical Statistics for Data Scientists*, 2nd ed. (all 7 chapters), 50 interview Q&As, a 196-term [glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md) and [deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md), plus round-4 [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md) and [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md)** |
-| [code/](code/README.md) | 19 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples (see [requirements.txt](requirements.txt)) |
+| [code/](code/README.md) | 23 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, and 23 checks the round-5 numerical answers (see [requirements.txt](requirements.txt)) |
 | [statistics_materials_index.md](statistics_materials_index.md) | Index of notes and topics |
 
 ## Suggested Learning Path
@@ -109,6 +110,10 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 35. [Worked numerical examples (35)](worked_examples_book_round4.md) (code [20](code/20_worked_examples_descriptive.py), [21](code/21_worked_examples_inference.py), [22](code/22_worked_examples_ml_unsupervised.py))
 36. [Which test or method do I use?](which_test_or_method.md) → [Statistical pitfalls (55)](statistics_pitfalls.md)
 37. [Interview Q&A from the book, round 4 (80) and flashcards (92)](interview_qa_book_round4.md)
+
+### Round 5 additions (more statistics questions)
+
+38. [Statistics interview questions, round 5 (123) and flashcards (70)](interview_qa_round5.md) (answer checks: code [23](code/23_round5_answer_checks.py))
 
 ```mermaid
 flowchart LR

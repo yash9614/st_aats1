@@ -187,6 +187,7 @@ flowchart TD
    - [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md) (38 more, round 3)
    - [PSDS glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md): synonyms across statistics and ML vocabulary
    - [interview_qa_book_round4.md](interview_qa_book_round4.md) (80 more from the book, round 4, plus 92 flashcards)
+   - [interview_qa_round5.md](interview_qa_round5.md) (123 more statistics questions by topic and difficulty, round 5, plus 70 flashcards)
 6. Revise with the [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md), check yourself against the [pitfalls list](statistics_pitfalls.md), and use the [decision guide](which_test_or_method.md) to practise choosing methods.
 4. Coding: [practical_interview_questions.md](practical_interview_questions.md) → [solutions](practical_interview_solutions.md).
 5. Run every script in [code/](code/README.md) and change the inputs to predict the outputs before you run them.
