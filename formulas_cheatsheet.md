@@ -169,3 +169,26 @@ Details: [distributions.md](distributions.md)
 Details: [stats_casebook_worked_problems.md](stats_casebook_worked_problems.md), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md), [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md).
 
 Details: [descriptive_statistics_extras.md](descriptive_statistics_extras.md), [distributions.md](distributions.md), [model_evaluation_metrics.md](model_evaluation_metrics.md), [clustering_anomaly_detection.md](clustering_anomaly_detection.md), [math_foundations.md](math_foundations.md). Learning path: [ROADMAP.md](ROADMAP.md).
+
+## Round 4 Additions (Practical Statistics for Data Scientists)
+
+| Quantity | Formula |
+|----------|---------|
+| Trimmed mean (trim $k$ from each end) | $\bar x_{t}=\frac{1}{n-2k}\sum_{i=k+1}^{n-k}x_{(i)}$ |
+| Mean absolute deviation | $\frac{1}{n}\sum_i \lvert x_i-\bar x\rvert$ |
+| Cramér's V | $V=\sqrt{\chi^2/(n\cdot\min(r-1,c-1))}$ |
+| Exponential survival / memoryless | $P(T>t)=e^{-\lambda t}$; $P(T>s+t\mid T>s)=P(T>t)$ |
+| Weibull survival | $P(T>t)=\exp\!\big(-(t/\eta)^{\beta}\big)$ |
+| Two-proportion z | $z=(\hat p_B-\hat p_A)/\sqrt{\hat p(1-\hat p)(1/n_A+1/n_B)}$, pooled $\hat p$ |
+| Family-wise error (m independent tests) | $1-(1-\alpha)^m$ |
+| Exhaustive permutation p | share of the $\binom{n_1+n_2}{n_1}$ splits at least as extreme as observed |
+| Eta-squared | $\eta^2=SS_B/SS_T$ |
+| Weighted least squares | $\hat\beta=(X^\top WX)^{-1}X^\top Wy$ |
+| Gini / entropy | $1-\sum_k p_k^2$ and $-\sum_k p_k\log_2 p_k$ |
+| Lift at depth $d$ | (positive rate in top $d$) / (overall positive rate) |
+| Mahalanobis distance | $\sqrt{(\mathbf x-\mathbf z)^\top S^{-1}(\mathbf x-\mathbf z)}$ |
+| Naive Bayes posterior | $P(C\mid x)\propto P(C)\prod_j P(x_j\mid C)$ |
+| Standardized residual (contingency table) | $(O_{ij}-E_{ij})/\sqrt{E_{ij}}$ |
+| Gower distance | average over variables of per-variable distances scaled to $[0,1]$ |
+
+Details: [worked_examples_book_round4.md](worked_examples_book_round4.md), [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md).
