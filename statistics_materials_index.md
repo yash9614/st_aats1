@@ -151,3 +151,11 @@ Practical NLP notes and solved notebooks: [yash9614/grnd_a](https://github.com/y
 ---
 
 **Last updated**: December 2026
+
+### Extended in round 8 (deeper pass over Nrish_Karik_SataDience/Stats)
+- Distributions: Bernoulli, standardization and z-scores, uniform, log-normal, power law and Pareto, QQ-plots, comparison table and decision flow
+- CLT simulation; point and interval estimates; confidence-interval walk-through
+- p-value coin example; Type I/II error numbers; z vs t vs chi-square vs ANOVA decision table
+- Conditional probability and Bayes worked problems
+- Spearman rank correlation worked; PCA computed by hand; multiple linear regression worked; train/validation/test split
+- See [round 8 review](krish_naik_stats_notes_index.md#round-8-review-of-the-stats-folder), [code/26](code/26_round8_distributions_inference.py) and [code/27](code/27_round8_bayes_tests_pca.py)

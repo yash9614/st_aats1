@@ -87,3 +87,58 @@ $$
 ---
 
 [ROADMAP](ROADMAP.md) · [Must-know](MUST_KNOW_CONCEPTS.md) · [PSDS Ch 1](docs/pdf_notes/practical_statistics_for_data_scientists/ch01_exploratory_data_analysis.md)
+
+
+## Round 8: range, Spearman rank correlation worked, and common mistakes
+
+> **Round 8 addition.** From a closer reading of `2-Measure Of Dispersion` and `8-Correlation And Coefficient` in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats), rewritten in my own words. Numbers are checked by [code/27_round8_bayes_tests_pca.py](code/27_round8_bayes_tests_pca.py).
+
+### Range is fragile: a small example
+
+For the ages 12, 13, 14, 15 and 16, the range is $16-12=4$. Add one person aged 60: the range becomes $60-12=48$, even though the other four values did not change. The IQR barely moves, which is why robust summaries are preferred when outliers exist.
+
+### Spearman rank correlation, worked
+
+Spearman correlation is the Pearson correlation computed on **ranks**:
+
+$$
+r_s=\frac{\operatorname{Cov}(R(x),R(y))}{\sigma_{R(x)}\,\sigma_{R(y)}}=1-\frac{6\sum d_i^2}{n(n^2-1)}\quad(\text{no ties}).
+$$
+
+The notes give this table:
+
+| $x$ | $y$ | rank $R(x)$ | rank $R(y)$ | $d=R(x)-R(y)$ | $d^2$ |
+|---|---|---|---|---|---|
+| 1 | 2 | 2 | 1 | 1 | 1 |
+| 3 | 4 | 3 | 2 | 1 | 1 |
+| 5 | 6 | 4 | 3 | 1 | 1 |
+| 7 | 8 | 5 | 5 | 0 | 0 |
+| 0 | 7 | 1 | 4 | $-3$ | 9 |
+
+$$
+\sum d_i^2=12,\qquad r_s=1-\frac{6\times12}{5\times24}=1-0.6=0.4 .
+$$
+
+The Pearson correlation on the raw values is about 0.493. The ranks differ because the pair $(0,7)$ breaks the otherwise perfect ordering: as $x$ rises from 0 to 7, $y$ rises, except that $x=0$ has $y=7$. Spearman is designed for monotonic relationships, including curved ones, and is less affected by outliers.
+
+### Feature selection with correlation
+
+The notes use a house-price dataset: size and number of rooms rise together with price (positive correlation). A feature whose correlation with the target is near 0, such as a count of people staying in the house in their sketch, is a candidate to drop. Two input features that are highly correlated with each other carry overlapping information, so one may be dropped. Correlation only detects linear or monotonic association, so check scatter plots before dropping a feature.
+
+### Common mistakes
+
+- Using the mean for skewed data with outliers; use the median.
+- Reporting the range as a measure of spread when outliers exist.
+- Dividing the population variance by $n-1$ or the sample variance by $n$ without thinking about which one is meant. `numpy.var` uses $n$ by default and `pandas` uses $n-1$.
+- Interpreting a Pearson correlation near 0 as "no relationship"; a curved relationship can have $r\approx0$.
+- Treating correlation as causation.
+- Comparing covariance values across variables with different units; use correlation.
+
+### Interview-style Q&A
+
+1. **Mean vs median?** The mean uses every value and is pulled by outliers; the median is the middle value and is robust.
+2. **Why divide by $n-1$ for sample variance?** The deviations are taken from the sample mean, which uses up one degree of freedom; $n-1$ makes the estimator unbiased.
+3. **What is the IQR?** $Q_3-Q_1$, the spread of the middle 50%.
+4. **Pearson vs Spearman?** Pearson measures linear association on values; Spearman measures monotonic association on ranks.
+5. **Can covariance be larger than 1?** Yes. It has no fixed bounds; correlation is scaled to $[-1,1]$.
+

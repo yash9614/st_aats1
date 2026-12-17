@@ -88,3 +88,53 @@ flowchart TD
 ---
 
 **See also (round 2):** [model_evaluation_metrics.md](model_evaluation_metrics.md) for MAE/MSE/RMSE, adjusted R², cross-validation and ridge/lasso/elastic net, and [math_foundations.md](math_foundations.md) for the OLS derivation and gradient descent. Both draw on the Krish Naik ML notes in [Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML).
+
+
+## Round 8: multiple linear regression, worked
+
+> **Round 8 addition.** From a closer reading of `6-Multiple Linear Regression` in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats), rewritten in my own words. The notes write the house-price model $h_\theta(x)=\theta_0+\theta_1x_1+\theta_2x_2+\theta_3x_3$ with rooms, size and location as inputs, and show the bowl-shaped cost $J(\theta_0,\theta_1)$. This section fits a small numeric example. Numbers are checked by [code/27_round8_bayes_tests_pca.py](code/27_round8_bayes_tests_pca.py).
+
+Simple regression has one input: $h_\theta(x)=\theta_0+\theta_1x$, where $\theta_0$ is the intercept and $\theta_1$ the slope. Multiple regression adds inputs:
+
+$$
+\hat y=\theta_0+\theta_1x_1+\theta_2x_2+\dots+\theta_px_p .
+$$
+
+**Worked example.** Eight houses, with size in thousands of square units and the number of rooms:
+
+| Size ($x_1$, thousands) | Rooms ($x_2$) | Price ($y$) |
+|---|---|---|
+| 0.8 | 2 | 95 |
+| 1.0 | 3 | 120 |
+| 1.2 | 3 | 135 |
+| 1.5 | 3 | 160 |
+| 1.8 | 4 | 190 |
+| 2.0 | 4 | 205 |
+| 2.4 | 5 | 240 |
+| 3.0 | 5 | 290 |
+
+Least squares, $\hat{\boldsymbol\theta}=(X^\top X)^{-1}X^\top y$, gives
+
+$$
+\hat y\approx 21.55+79.26\,x_1+6.09\,x_2,\qquad R^2\approx0.9995 .
+$$
+
+- $\theta_1\approx79.26$: one extra thousand units of size is associated with about 79 more price units, **holding rooms fixed**.
+- $\theta_2\approx6.09$: one extra room is associated with about 6 more price units, holding size fixed.
+- Size alone gives a slope of about 87.51. It is larger than 79.26 because size and rooms are correlated ($r\approx0.949$), so the size-only slope also absorbs part of the room effect.
+
+This is the key intuition of "holding other variables constant": coefficients in a multiple regression are partial effects, and correlated predictors share credit.
+
+### Common mistakes
+
+- Reading a multiple-regression coefficient as the simple relationship between that input and the output.
+- Comparing coefficient sizes across inputs measured on different scales.
+- Adding predictors only to raise $R^2$; use adjusted $R^2$ or cross-validation.
+- Ignoring multicollinearity, which makes individual coefficients unstable.
+
+### Interview-style Q&A
+
+1. **What changes from simple to multiple regression?** More than one input, so each coefficient is interpreted with the other inputs held constant.
+2. **Why can a coefficient change sign when another predictor is added?** Correlated predictors and confounders change what is being held constant.
+3. **How are the coefficients found?** By minimizing the sum of squared residuals, with the closed form $(X^\top X)^{-1}X^\top y$ or with gradient descent.
+

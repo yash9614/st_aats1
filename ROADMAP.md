@@ -198,3 +198,15 @@ flowchart TD
 ---
 
 **See also:** [README](README.md) · [Materials index](statistics_materials_index.md) · [Book chapter notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) · [Krish Naik notes index](krish_naik_stats_notes_index.md) · [Decision guide](which_test_or_method.md) · [Pitfalls](statistics_pitfalls.md)
+
+## Round 8 additions (deeper pass over Nrish_Karik_SataDience/Stats)
+
+- [Distributions in depth](distributions.md#round-8-fuller-treatment-of-each-distribution-nrish_karik_satadiencestats): Bernoulli, standardization, uniform, log-normal, power law and Pareto, QQ-plots (code [26](code/26_round8_distributions_inference.py))
+- [CLT simulation and confidence-interval walk-through](sampling_bootstrap_clt.md#round-8-clt-simulation-and-a-confidence-interval-walk-through)
+- [p-value coin example, Type II error numbers, test decision table](hypothesis_testing_worked_examples.md#round-8-p-value-with-a-coin-type-ii-error-numbers-and-a-test-decision-table)
+- [Bayes worked problems](probability_theory.md#round-8-conditional-probability-and-bayes-worked-problems) (code [27](code/27_round8_bayes_tests_pca.py))
+- [Spearman rank correlation worked](descriptive_statistics_extras.md#round-8-range-spearman-rank-correlation-worked-and-common-mistakes)
+- [PCA computed by hand](math_foundations.md#round-8-pca-computed-by-hand-on-a-tiny-dataset)
+- [Multiple linear regression worked](regression_correlation.md#round-8-multiple-linear-regression-worked)
+- [Train/validation/test split and diagnosing fit](model_evaluation_metrics.md#round-8-train-validation-and-test-split-and-diagnosing-fit-from-train-vs-test-scores)
+- Coverage map: [round 8 review](krish_naik_stats_notes_index.md#round-8-review-of-the-stats-folder)

@@ -212,3 +212,117 @@ Each update is $\theta:=\theta-\alpha\,dJ/d\theta$. The negative gradient at the
 ---
 
 [ROADMAP](ROADMAP.md) · [Must-know](MUST_KNOW_CONCEPTS.md) · [regression_correlation.md](regression_correlation.md)
+
+
+## Round 8: PCA computed by hand on a tiny dataset
+
+> **Round 8 addition.** From a closer reading of `PCA` in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats), rewritten in my own words. The notes explain the curse of dimensionality, feature selection vs feature extraction, the geometric projection idea and the eigen-decomposition steps, but do not compute a numeric example. This section does. Numbers are checked by [code/27_round8_bayes_tests_pca.py](code/27_round8_bayes_tests_pca.py).
+
+### Why reduce dimensions?
+
+The notes picture the **curse of dimensionality**: as features are added, models can first improve and then degrade, because data become sparse and models overfit. The example is predicting house price from the house (size, bedrooms, bathrooms) and from the neighbourhood (schools, hospitals, groceries). Two ways to cut dimensions:
+
+| | Feature selection | Feature extraction (PCA) |
+|---|---|---|
+| What it keeps | A subset of the original columns | New columns that are combinations of the originals |
+| Interpretability | Original units and names | Components mix features |
+| Example | Drop "distance" if correlation with price is about 0 | Replace size and rooms by one "house size" component |
+
+### The five points
+
+| Point | $x$ | $y$ |
+|---|---|---|
+| 1 | 2 | 1 |
+| 2 | 3 | 4 |
+| 3 | 5 | 3 |
+| 4 | 6 | 6 |
+| 5 | 8 | 6 |
+
+**Step 1: centre.** Means are $\bar x=4.8$ and $\bar y=4.0$. Centred values:
+
+| Point | $x-\bar x$ | $y-\bar y$ |
+|---|---|---|
+| 1 | $-2.8$ | $-3.0$ |
+| 2 | $-1.8$ | $0.0$ |
+| 3 | $0.2$ | $-1.0$ |
+| 4 | $1.2$ | $2.0$ |
+| 5 | $3.2$ | $2.0$ |
+
+**Step 2: covariance matrix** (divide by $n-1=4$).
+
+$$
+\operatorname{Var}(x)=\frac{7.84+3.24+0.04+1.44+10.24}{4}=5.70,\qquad
+\operatorname{Var}(y)=\frac{9+0+1+4+4}{4}=4.50,
+$$
+
+$$
+\operatorname{Cov}(x,y)=\frac{8.4+0-0.2+2.4+6.4}{4}=4.25,\qquad
+\Sigma=\begin{pmatrix}5.70 & 4.25\\ 4.25 & 4.50\end{pmatrix}.
+$$
+
+**Step 3: eigenvalues** from $\det(\Sigma-\lambda I)=0$:
+
+$$
+\lambda^2-10.2\lambda+7.5875=0,\qquad
+\lambda=\frac{10.2\pm\sqrt{10.2^2-4\times7.5875}}{2}=\frac{10.2\pm8.584}{2}.
+$$
+
+So $\lambda_1\approx9.392$ and $\lambda_2\approx0.808$. Check: $\lambda_1+\lambda_2=10.2$, the total variance.
+
+**Step 4: eigenvector for $\lambda_1$.** Solve $(\Sigma-\lambda_1 I)\mathbf v=0$: $(5.70-9.392)v_1+4.25v_2=0$, so $v_2/v_1\approx0.869$. Normalizing gives
+
+$$
+\mathbf u_1\approx(0.755,\ 0.656),\qquad \mathbf u_2\approx(-0.656,\ 0.755).
+$$
+
+**Step 5: explained variance.**
+
+$$
+\frac{9.392}{10.2}\approx92.1\%,\qquad \frac{0.808}{10.2}\approx7.9\%.
+$$
+
+**Step 6: scores and reconstruction.** The PC1 score of a centred point is its projection $\mathbf x_c\cdot\mathbf u_1$. Going back to the original space with only PC1 puts each point on the PC1 line:
+
+| Point | PC1 score | PC2 score | Reconstruction from PC1 only |
+|---|---|---|---|
+| 1 | $-4.081$ | $-0.428$ | (1.719, 1.323) |
+| 2 | $-1.359$ | $1.180$ | (3.774, 3.109) |
+| 3 | $-0.505$ | $-0.886$ | (4.419, 3.669) |
+| 4 | $2.218$ | $0.723$ | (6.474, 5.454) |
+| 5 | $3.727$ | $-0.589$ | (7.614, 6.444) |
+
+The total squared reconstruction error is about 3.23, which equals $(n-1)\lambda_2=4\times0.808$. Dropping PC2 loses only the small variance along $\mathbf u_2$.
+
+### Standardized version
+
+PCA on the correlation matrix (each feature standardized) gives eigenvalues $1.839$ and $0.161$, so PC1 explains about 92.0%. The components are $(0.707,0.707)$ and $(-0.707,0.707)$, because after scaling both features equally, the main direction is the diagonal. Standardize when features have different units or scales; otherwise the feature with the largest variance dominates.
+
+```mermaid
+flowchart TD
+    A[Data matrix with p features] --> B{Features on different scales?}
+    B -->|yes| C[Standardize each feature]
+    B -->|no| D[Centre each feature]
+    C --> E[Compute covariance or correlation matrix]
+    D --> E
+    E --> F[Eigen-decomposition: eigenvalues and eigenvectors]
+    F --> G[Sort eigenvalues from largest to smallest]
+    G --> H[Choose k components by explained variance or scree plot]
+    H --> I[Project data onto the first k eigenvectors]
+```
+
+### Common mistakes
+
+- Running PCA without standardizing features that have very different units.
+- Forgetting to centre the data.
+- Reading components as original features; each component is a weighted mix.
+- Using PCA when the goal is prediction of a target and the useful directions are not the high-variance ones; PCA ignores the target.
+- Keeping too few components and losing signal, or too many and keeping noise.
+
+### Interview-style Q&A
+
+1. **What is PCA?** A linear transformation that finds orthogonal directions of maximum variance and projects the data onto the top few.
+2. **What do eigenvalues and eigenvectors mean in PCA?** Eigenvectors are the principal directions; each eigenvalue is the variance along its direction.
+3. **Why standardize before PCA?** So that a feature measured on a large scale does not dominate the variance.
+4. **Feature selection vs feature extraction?** Selection keeps original features; extraction builds new features from combinations of them.
+5. **How many components should be kept?** Enough to reach a chosen share of explained variance, often checked with a scree plot or cross-validation.
+

@@ -94,3 +94,49 @@ $$
 ---
 
 [ROADMAP](ROADMAP.md) · [Must-know](MUST_KNOW_CONCEPTS.md) · [regression_correlation.md](regression_correlation.md) · [PSDS Ch 4](docs/pdf_notes/practical_statistics_for_data_scientists/ch04_regression_and_prediction.md)
+
+
+## Round 8: train, validation and test split, and diagnosing fit from train vs test scores
+
+> **Round 8 addition.** From a closer reading of `8-Overfitting And Underfitting` in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats), rewritten in my own words. Numbers are checked by [code/27_round8_bayes_tests_pca.py](code/27_round8_bayes_tests_pca.py).
+
+The notes split 1000 data points 70/30 into 700 training rows and 300 test rows, then split the training part again into a training set and a **validation** set. The validation set is used to tune hyperparameters; the test set is touched once, at the end.
+
+```mermaid
+flowchart TD
+    D[1000 data points] --> S[Split 70 / 30]
+    S --> TR[Training part: 700 rows]
+    S --> TE[Test set: 300 rows, held back]
+    TR --> T2[Train split: fit model parameters]
+    TR --> V[Validation split: tune hyperparameters]
+    T2 --> M[Choose the best model]
+    V --> M
+    M --> F[Final evaluation on the test set]
+```
+
+### Reading train and test accuracy together
+
+The notes give these patterns (accuracy figures as written in the notes):
+
+| Pattern | Train accuracy | Test accuracy | Diagnosis | Bias / variance |
+|---|---|---|---|---|
+| Generalized model | about 90% | about 85% | Good fit | Low bias, low variance |
+| Overfitting | about 90% | about 50% | Memorizes training data | Low bias, high variance |
+| Underfitting | low | low | Too simple | High bias |
+
+The gap between train and test scores is the practical signal: a small gap with good scores means the model generalizes; a large gap means overfitting; poor scores on both means underfitting.
+
+### Common mistakes
+
+- Tuning hyperparameters on the test set, which makes the test score optimistic.
+- Judging a model only by training accuracy.
+- Fixing overfitting by making the model more complex, or underfitting by adding regularization.
+- Using a random split for time-ordered data.
+
+### Interview-style Q&A
+
+1. **Why a validation set?** To choose hyperparameters without using the test set, which should stay unseen until the final evaluation.
+2. **How do you detect overfitting?** Training performance is much better than validation or test performance.
+3. **How do you detect underfitting?** Both training and test performance are poor.
+4. **Name fixes for overfitting.** More data, regularization, a simpler model, cross-validation, early stopping, ensembles.
+

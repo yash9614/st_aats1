@@ -142,3 +142,23 @@ Round 7 re-read every file in [Nrish_Karik_SataDience/Stats](https://github.com/
 | Deep learning notes (`1-4 Deep learnng`, `5-8 Deep LEarning`) | Not added here: neural networks belong to the deep learning repo, not the statistics notes |
 
 All round 7 numbers are checked by [code/25_stats_math_worked_examples.py](code/25_stats_math_worked_examples.py).
+
+## Round 8 review of the Stats folder
+
+Round 8 went through the same [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) folder again, one PDF at a time, re-reading the scanned pages as images, and asked what each matching note still lacked: worked numbers, intuition, when-to-use and common-mistake lists, comparison tables, decision flows and interview Q&A. All added content is rewritten in my own words; no source files or extracted text were committed, and no existing content was removed.
+
+| Stats folder material | Round 8 result |
+|---|---|
+| `3-Bernoulli`, `6-Normal Guassian`, `7-Standard Normal Distribution And Z score`, `8-Uniform`, `9-Log Normal`, `10-Power Law`, `11-Pareto` | [distributions.md](distributions.md#round-8-fuller-treatment-of-each-distribution-nrish_karik_satadiencestats): worked Bernoulli, z-score table (correcting the note's divisor), uniform example completed, log-normal and Pareto formulas and numbers, QQ-plot reading, comparison table, decision flow, Q&A |
+| `12-Central Limit Theorem`, `13-Estimates` | [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md#round-8-clt-simulation-and-a-confidence-interval-walk-through): CLT simulation table, point vs interval estimates, CI walk-through, decision flow, Q&A |
+| `2.0-P value`, `4.0-sstudent t distribution`, `6.0-ztestvsttest`, `7.0-type1 and type 2 error` | [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md#round-8-p-value-with-a-coin-type-ii-error-numbers-and-a-test-decision-table): coin p-value numbers, Type II error table, degrees of freedom intuition, z/t/chi-square/ANOVA decision table and flow |
+| `8.0-Bayes theorem` | [probability_theory.md](probability_theory.md#round-8-conditional-probability-and-bayes-worked-problems): bag example completed, machine and medical-test problems, Bayes decision flow, Q&A |
+| `2-Measure Of Dispersion`, `8-Correlation And Coefficient` | [descriptive_statistics_extras.md](descriptive_statistics_extras.md#round-8-range-spearman-rank-correlation-worked-and-common-mistakes): range fragility, Spearman table computed, mistakes, Q&A |
+| `PCA` | [math_foundations.md](math_foundations.md#round-8-pca-computed-by-hand-on-a-tiny-dataset): PCA by hand on five points, standardized version, decision flow, Q&A |
+| `6-Multiple Linear Regression` | [regression_correlation.md](regression_correlation.md#round-8-multiple-linear-regression-worked): fitted house example and coefficient interpretation |
+| `8-Overfitting And Underfitting` | [model_evaluation_metrics.md](model_evaluation_metrics.md#round-8-train-validation-and-test-split-and-diagnosing-fit-from-train-vs-test-scores): split diagram, train vs test diagnosis table, Q&A |
+| Overview (`1-6-Stats`, `0-What We Will Learn`, `main aim`), central tendency, percentiles, five-number summary, histograms, PMF/PDF/CDF, random variables, binomial, Poisson, hypothesis testing mechanism, z-test, performance metrics, probability rules, linear algebra and calculus | Already covered by earlier rounds, including the round 7 worked examples; no new gaps found |
+| Deep learning notes (`1-4 Deep learnng`, `5-8 Deep LEarning`) | Not added: neural networks belong to the deep learning repo |
+| Duplicate PDFs (`6.0-ztestvsttest (1)`, `8to9-Matrix+Final (1)`) | Skipped as copies |
+
+Round 8 numbers are checked by [code/26](code/26_round8_distributions_inference.py) and [code/27](code/27_round8_bayes_tests_pca.py).
