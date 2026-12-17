@@ -47,6 +47,7 @@ flowchart TD
 - **Read:** [math_foundations.md](math_foundations.md)
 - **Krish Naik PDFs:** `1-Introduction To Linear algebra`, `3-Vectors`, `15-Vector Length`, `15.1-Projection`, `8to9-Matrix`, `19-eigen Vector`, `1-4 derivatives`, `10-12 Chain rule`
 - **Code:** [code/16_ols_gradient_descent_pca_math.py](code/16_ols_gradient_descent_pca_math.py)
+- **Worked numbers (round 7):** [worked examples from the Stats notes](math_foundations.md#worked-examples-from-the-stats-notes-round-7) (code [25](code/25_stats_math_worked_examples.py))
 - **Checkpoint:** derive $\hat b_1$ for simple regression, and explain why PCA uses the eigenvectors of the covariance matrix.
 
 ## Phase 1 — Descriptive statistics and EDA

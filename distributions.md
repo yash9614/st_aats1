@@ -117,3 +117,23 @@ $$
 | Yeo-Johnson | Box-Cox extended to zero and negative values | Any real data |
 
 Why transform? Many models and tests (linear regression residuals, z and t procedures, LDA) work better with roughly normal, symmetric inputs. Check the result with a **QQ-plot**.
+
+### Worked Poisson and binomial examples (round 7)
+
+> **Round 7 addition.** Completed examples in the style of the Stats notes (4-Binomial, 5-Poisson), in my own words. Numbers are checked by [code/25_stats_math_worked_examples.py](code/25_stats_math_worked_examples.py).
+
+**Binomial coin tosses.** A fair coin is tossed $n=5$ times. The probability of exactly 3 heads:
+
+$$
+P(X=3)=\binom{5}{3}(0.5)^3(0.5)^2=10\times0.03125=0.3125 .
+$$
+
+**Poisson counts.** A bank averages $\lambda=3$ customers arriving per hour.
+
+| Quantity | Calculation | Result |
+|---|---|---|
+| $P(X=5)$ | $e^{-3}3^5/5!$ | 0.1008 |
+| $P(X\le3)$ | sum of $P(X=k)$ for $k=0$ to 3 | 0.6472 |
+| $P(X\ge5)$ | $1-P(X\le4)$ | 0.1847 |
+
+The mean and variance are both 3. If the interval doubles to two hours, the rate becomes $\lambda t=6$, so the mean count doubles too.

@@ -34,6 +34,7 @@ python code/01_eda_location_variability.py
 | [22_worked_examples_ml_unsupervised.py](22_worked_examples_ml_unsupervised.py) | 5–7 | Confusion metrics, naive Bayes by hand, LDA vs logistic, odds ratios, AUC by pairs, gains and lift, cutoffs and costs, KNN scaling and distances, impurity, tree depth, forest importance, PCA scaling, K-means and linkage, Gower, correspondence residuals |
 | [23_round5_answer_checks.py](23_round5_answer_checks.py) | Round 5 | Checks the numerical answers in the round-5 question bank (probability, descriptive, distributions, CIs, tests, odds ratios, Bayesian update) |
 | [24_round6_answer_checks.py](24_round6_answer_checks.py) | Round 6 | Checks the numerical answers in the round-6 practical question bank and concepts page (business metrics, surveys, estimation, experiments, rank tests, model evaluation, forecasting, decisions); deterministic, fixed seeds |
+| [25_stats_math_worked_examples.py](25_stats_math_worked_examples.py) | Round 7 | Checks the worked numbers added from the Nrish_Karik_SataDience/Stats notes: vectors, cosine similarity, projection, matrices, transformations, inverse, eigenvalues, gradient descent steps, card probability, binomial, Poisson and adjusted R²; deterministic |
 
 Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
 

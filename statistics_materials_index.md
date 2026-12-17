@@ -122,6 +122,11 @@
 - Logistic regression as a GLM, lift/gains/uplift, distance metrics and Mahalanobis, variable importance types
 - Correspondence analysis, Gower worked example, PCA and clustering scaling effects
 
+### Extended in round 7 (Nrish_Karik_SataDience/Stats review)
+- Worked numbers for vectors, unit vectors, cosine similarity, projection, matrix multiplication, linear transformations, inverses, eigenvalues, derivative rules and gradient descent steps
+- Completed card examples for the addition and multiplication rules; worked binomial and Poisson probabilities; adjusted R² by hand
+- See [round 7 review](krish_naik_stats_notes_index.md#round-7-review-of-the-stats-folder) and [code/25](code/25_stats_math_worked_examples.py)
+
 ### Modeling / Systems
 - Ordinary least squares with standard errors
 - Weighted least squares

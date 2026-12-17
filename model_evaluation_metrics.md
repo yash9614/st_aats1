@@ -13,6 +13,14 @@
 | Adjusted $R^2$ | $1-\frac{(1-R^2)(N-1)}{N-p-1}$ | Penalizes extra predictors | Still only a guide, so prefer cross-validated error |
 
 **One big miss:** in the script, changing a single prediction from 4 to 14 moves MAE from 0.40 to 2.40, but MSE from 0.30 to 20.3.
+**Adjusted $R^2$ worked example (round 7, from the Stats notes 7-Performance Metrics).** A model has $R^2=0.85$ with $N=50$ observations and $p=5$ predictors:
+
+$$
+\text{adjusted }R^2=1-\frac{(1-0.85)(50-1)}{50-5-1}=1-\frac{0.15\times49}{44}=1-0.1670\approx0.833 .
+$$
+
+The adjustment lowers $R^2$ to account for the five predictors. If the same $R^2$ came from 20 predictors, the adjusted value would be lower still.
+
 
 ## Classification metrics
 

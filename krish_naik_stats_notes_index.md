@@ -124,3 +124,21 @@ Source: [Complete Statistics](https://github.com/krishnaik06/The-Grand-Complete-
 | `stats4.pdf`, `stats5.pdf` | Hypothesis-testing recipe, z and t CIs, one/two-tailed tests, z-tests, proportion test, chi-square GOF, ANOVA types and the ANOVA table | [casebook](stats_casebook_worked_problems.md), [code/17](code/17_casebook_inferential_tests.py) |
 | `Stats_Practicals.ipynb` | z-score and IQR outlier detection with a boxplot | [casebook: outlier masking](stats_casebook_worked_problems.md#outlier-detection-z-score-masking-vs-iqr-vs-robust-z), [code/18](code/18_descriptive_casebook_outliers.py) |
 | `T-test-an-Correlation-using-python-master.zip` (`Hypothesis_Testing.ipynb`) | Chi-square on tips (by hand vs scipy), one-sample, two-sample and paired t-tests, correlation, iris ANOVA | [casebook C2](stats_casebook_worked_problems.md#chi-square-goodness-of-fit-and-independence), [code/17](code/17_casebook_inferential_tests.py) |
+
+## Round 7 review of the Stats folder
+
+Round 7 re-read every file in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats): 53 scanned PDFs and one PNG, with no notebooks. Two PDFs are exact copies of other files in the folder (`6.0-ztestvsttest (1).pdf` and `8to9-Matrix+Final (1).pdf`). The statistics topics were already covered by the round 2 pages above, so round 7 adds worked numbers where the notes had only sketches or formulas. All added content is rewritten in my own words; no source files or extracted text were committed.
+
+| Stats folder material | Round 7 result |
+|---|---|
+| Linear algebra: scalars, vectors, length, unit vectors, projection, matrices, transformations, inverse, eigenvalues (`2-Scalar and Vectors`, `3-Vectors`, `15-Vector LEngth and Unit Vectors`, `15.1-Projection of vector on a line`, `8to9-Matrix Final`, `10-14 final trnasformation`, `16-18 Inverse function`, `19-eigen Vector And Eigen Value`) | Extended [math_foundations.md](math_foundations.md#worked-examples-from-the-stats-notes-round-7) with nine worked subsections |
+| Calculus: derivatives, power/product/chain rules (`1-4 final derivatives`, `5-8-Power law`, `9-Product Rule`, `10-12 Chain rule`) | Derivative rules and tangent line worked in [math_foundations.md](math_foundations.md#derivatives-worked) |
+| Simple linear regression cost and gradient descent (`5-Final Conclusion`) | Step-by-step gradient descent table in [math_foundations.md](math_foundations.md#gradient-descent-step-by-step) |
+| Addition and multiplication rules (`13-Probability Addition rule`, `14- Probability Multiplication Rule`) | Card examples completed in [probability_theory.md](probability_theory.md#worked-card-examples-for-the-addition-and-multiplication-rules-round-7) |
+| Binomial and Poisson (`4-Binomial Distribution`, `5-Poisson Distribution`) | Worked probabilities in [distributions.md](distributions.md#worked-poisson-and-binomial-examples-round-7) |
+| Regression performance metrics (`7-Performance Metrics`) | Adjusted R² by hand in [model_evaluation_metrics.md](model_evaluation_metrics.md) |
+| Sample variance (`3-Sample Varianhce.png`) | Already covered, including the $n-1$ divisor, in [descriptive_statistics_extras.md](descriptive_statistics_extras.md) |
+| Overview, descriptive statistics, other distributions, CLT, estimates, hypothesis tests, multiple regression, overfitting, PCA | Already covered (round 2 mapping above) |
+| Deep learning notes (`1-4 Deep learnng`, `5-8 Deep LEarning`) | Not added here: neural networks belong to the deep learning repo, not the statistics notes |
+
+All round 7 numbers are checked by [code/25_stats_math_worked_examples.py](code/25_stats_math_worked_examples.py).

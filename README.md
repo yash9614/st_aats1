@@ -56,7 +56,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, CI vs prediction intervals, splines (PSDS Ch 4) |
 | [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial A/B tests, Thompson sampling, naive Bayes (PSDS Ch 3 and 5) |
 | [docs/pdf_notes/practical_statistics_for_data_scientists/](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | **Chapter notes for *Practical Statistics for Data Scientists*, 2nd ed. (all 7 chapters), 50 interview Q&As, a 196-term [glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md) and [deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md), plus round-4 [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md) and [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md)** |
-| [code/](code/README.md) | 24 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, 23 checks the round-5 numerical answers, and 24 checks the round-6 numerical answers (see [requirements.txt](requirements.txt)) |
+| [code/](code/README.md) | 25 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, 23 checks the round-5 numerical answers, 24 checks the round-6 numerical answers, and 25 checks the round-7 worked examples from the Stats notes (see [requirements.txt](requirements.txt)) |
 | [statistics_materials_index.md](statistics_materials_index.md) | Index of notes and topics |
 
 ## Suggested Learning Path
@@ -120,6 +120,10 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 ### Round 6 additions (practical questions, concepts and numbers)
 
 39. [Practical concepts and worked numbers, round 6 (20 topics)](practical_concepts_and_numbers_round6.md) → [Practical statistics questions, round 6 (104) and flashcards (58)](interview_qa_round6_practical.md) (answer checks: code [24](code/24_round6_answer_checks.py))
+
+### Round 7 additions (worked examples from Nrish_Karik_SataDience/Stats)
+
+40. [Math foundations: worked examples from the Stats notes](math_foundations.md#worked-examples-from-the-stats-notes-round-7) → [Probability card examples](probability_theory.md#worked-card-examples-for-the-addition-and-multiplication-rules-round-7) → [Binomial and Poisson examples](distributions.md#worked-poisson-and-binomial-examples-round-7) → [Adjusted R² example](model_evaluation_metrics.md) (number checks: code [25](code/25_stats_math_worked_examples.py); coverage map: [Krish Naik notes index](krish_naik_stats_notes_index.md#round-7-review-of-the-stats-folder))
 
 ```mermaid
 flowchart LR

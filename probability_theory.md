@@ -159,3 +159,29 @@ Binomial probabilities use $\binom{n}{k}$: $P(X=k)=\binom{n}{k}p^k(1-p)^{n-k}$.
 ---
 
 *Sources: Codebasics Probability Theory lectures; Practical Statistics for Data Scientists, 2nd ed.*
+
+## Worked card examples for the addition and multiplication rules (round 7)
+
+> **Round 7 addition.** The Stats notes illustrate the probability rules with coins, dice and a deck of 52 cards, but leave the card calculations unfinished. These are completed here, in my own words. Source: [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) (13-Probability Addition rule, 14- Probability Multiplication Rule). Numbers are checked by [code/25_stats_math_worked_examples.py](code/25_stats_math_worked_examples.py).
+
+A deck has 52 cards, with 4 kings and 13 hearts; one card is the king of hearts.
+
+**Addition, mutually exclusive.** Drawing a king or drawing a queen: $P=4/52+4/52=8/52\approx0.1538$.
+
+**Addition, not mutually exclusive.** Drawing a king or a heart:
+
+$$
+P(K\cup H)=P(K)+P(H)-P(K\cap H)=\frac{4}{52}+\frac{13}{52}-\frac{1}{52}=\frac{16}{52}\approx0.3077 .
+$$
+
+Without subtracting the overlap, the king of hearts would be counted twice.
+
+**Multiplication, independent.** Two coin tosses: $P(\text{heads and then tails})=0.5\times0.5=0.25$.
+
+**Multiplication, dependent.** Draw two cards without replacement. The chance that the first is a king and the second is a queen:
+
+$$
+P(K_1\cap Q_2)=P(K_1)\,P(Q_2\mid K_1)=\frac{4}{52}\times\frac{4}{51}\approx0.00603 .
+$$
+
+The second probability changes because one card has been removed. If the first card were replaced, the draws would be independent and the probability would be $(4/52)^2\approx0.00592$.
