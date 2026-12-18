@@ -210,3 +210,8 @@ flowchart TD
 - [Multiple linear regression worked](regression_correlation.md#round-8-multiple-linear-regression-worked)
 - [Train/validation/test split and diagnosing fit](model_evaluation_metrics.md#round-8-train-validation-and-test-split-and-diagnosing-fit-from-train-vs-test-scores)
 - Coverage map: [round 8 review](krish_naik_stats_notes_index.md#round-8-review-of-the-stats-folder)
+
+## Round 9 additions (practical distribution examples & interview Q&A)
+
+- [Practical examples on probability distributions (14 scenarios)](distributions_practical_examples.md): Normal relief times, Binomial vs Poisson vs Normal factory defects (+ Chi-square GOF), zero sales in 200 clicks, Geometric/Negative Binomial, Hypergeometric vs Binomial, Exponential memorylessness & SciPy pitfall, Gamma, Weibull, Rule of Three, Log-Normal/Box-Cox/Yeo-Johnson transforms, Beta updating, Student's t heavy tails, Chi-square variance CI & Iris ANOVA, and normality testing traps (code [28](code/28_round9_practical_distributions.py))
+- [Statistics interview questions, round 9 (45 Q&As)](interview_qa_distributions_and_applied_round9.md) (answer checks: code [29](code/29_round9_interview_checks.py))

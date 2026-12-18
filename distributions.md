@@ -278,3 +278,7 @@ flowchart TD
 5. **How do you tell Pareto from log-normal?** Pareto gives a straight line on a log-log survival plot; log-normal bends, and $\ln X$ is normal for log-normal data.
 6. **What does a QQ-plot show?** Whether sample quantiles line up with theoretical quantiles; curvature shows skew or heavy tails.
 
+
+## Round 9: 14 practical distribution examples & goodness-of-fit suite
+
+> **Round 9 addition.** For 14 real-world worked scenarios drawn from *Practical Statistics for Data Scientists* (Ch. 2) and [krishnaik06/The-Grand-Complete-Data-Science-Materials — Complete Statistics](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) — covering Normal clinical relief times, Binomial vs Poisson vs Normal factory defects (+ Chi-square GOF), zero sales in 200 clicks, Geometric/Negative Binomial, Hypergeometric vs Binomial, Exponential memorylessness (+ the SciPy `expon(0.2)` pitfall), Gamma, Weibull, Rule of Three for zero failures, Log-Normal/Box-Cox/Yeo-Johnson transforms, Beta-Binomial updating, Student's t heavy tails, Chi-square variance CI & Iris ANOVA, and the large-$n$ normality trap — see [distributions_practical_examples.md](distributions_practical_examples.md) and [code/28_round9_practical_distributions.py](code/28_round9_practical_distributions.py).
