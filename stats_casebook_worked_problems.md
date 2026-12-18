@@ -353,3 +353,10 @@ These are errors found in the reference material while recomputing. They are not
 - [anova_chi_square_nonparametric.md](anova_chi_square_nonparametric.md): ANOVA assumptions, Kruskal–Wallis, Mann–Whitney
 - [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md): variable types, scales, sampling, missing data
 - [interview_qa_complete_statistics.md](interview_qa_complete_statistics.md): interview questions for this material
+
+## Round 9 notes on Complete Statistics & PSDS Ch. 2
+
+- **Iris `petal_width` One-Way ANOVA (*Hypothesis_Testing.ipynb*):** Comparing `petal_width` across setosa ($0.246$), versicolor ($1.326$), and virginica ($2.026$) gives $F = 960.01$ ($p = 4.17 \times 10^{-85}$); Kruskal-Wallis confirms $H = 131.19$ ($p = 3.26 \times 10^{-29}$) without assuming equal variances. See [distributions_practical_examples.md §13](distributions_practical_examples.md#13-chi-square--f-variance-confidence-interval--iris-one-way-anova).
+- **Two extra source-code pitfalls to watch:**
+  1. *Hypothesis_Testing.ipynb* prints `"accept null hypothesis"` when $p \ge 0.05$; always report **"fail to reject $H_0$"**.
+  2. *Practical Statistics for Data Scientists* Ch. 2 prints `stats.expon.rvs(0.2, size=100)` for rate $\lambda=0.2$; in SciPy the first positional argument is `loc`, not rate — pass `scale=1/0.2` instead.

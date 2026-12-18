@@ -37,6 +37,8 @@ python code/01_eda_location_variability.py
 | [25_stats_math_worked_examples.py](25_stats_math_worked_examples.py) | Round 7 | Checks the worked numbers added from the Nrish_Karik_SataDience/Stats notes: vectors, cosine similarity, projection, matrices, transformations, inverse, eigenvalues, gradient descent steps, card probability, binomial, Poisson and adjusted R²; deterministic |
 | [26_round8_distributions_inference.py](26_round8_distributions_inference.py) | Round 8 | Checks Bernoulli, z-scores, uniform, log-normal, Pareto, QQ quantiles, the CLT simulation, the confidence interval, the coin p-value and Type II errors; deterministic |
 | [27_round8_bayes_tests_pca.py](27_round8_bayes_tests_pca.py) | Round 8 | Checks the Bayes problems, Spearman table, PCA by hand, multiple regression and the train/test split; deterministic |
+| [28_round9_practical_distributions.py](28_round9_practical_distributions.py) | Round 9 | Verifies all 14 practical distribution examples (Normal, Binomial/Poisson/Normal GOF, Geometric/NegBin, Hypergeometric, Exponential/SciPy trap, Gamma, Weibull, Rule of Three, Log/Box-Cox/Yeo-Johnson, Beta, Student's t, Chi-square variance CI, Iris ANOVA, large-n normality trap); deterministic |
+| [29_round9_interview_checks.py](29_round9_interview_checks.py) | Round 9 | Verifies numerical answers in the Round 9 interview Q&A bank (log-normal back-transform bias, FWER, SRM, CUPED, Bayes base-rate, Z-score masking vs IQR, 3-region CV); deterministic |
 
 Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
 

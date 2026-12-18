@@ -159,3 +159,7 @@ Practical NLP notes and solved notebooks: [yash9614/grnd_a](https://github.com/y
 - Conditional probability and Bayes worked problems
 - Spearman rank correlation worked; PCA computed by hand; multiple linear regression worked; train/validation/test split
 - See [round 8 review](krish_naik_stats_notes_index.md#round-8-review-of-the-stats-folder), [code/26](code/26_round8_distributions_inference.py) and [code/27](code/27_round8_bayes_tests_pca.py)
+
+### Added in round 9 (practical distribution examples & interview Q&A from Complete Statistics + PSDS)
+- [distributions_practical_examples.md](distributions_practical_examples.md): 14 practical real-world distribution scenarios with parameter estimation, goodness-of-fit/normality checks, transformations, and SciPy pitfalls (code [28](code/28_round9_practical_distributions.py))
+- [interview_qa_distributions_and_applied_round9.md](interview_qa_distributions_and_applied_round9.md): 45 interview questions with formulas, intuition, and common traps across distributions, normality/transformations, CLT/bootstrap, hypothesis testing/power, A/B testing/Bayes, and applied scenarios (code [29](code/29_round9_interview_checks.py))
