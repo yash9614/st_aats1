@@ -71,3 +71,82 @@ flowchart LR
 - Mixing up the SD (of the data) with the SE (of a statistic).
 - Saying "there is a 95% probability that $\mu$ is in *this* interval". Under the frequentist view the parameter is fixed. The 95% is a property of the procedure.
 - Ignoring selection bias. No interval can fix a non-random sample.
+
+
+## Round 8: CLT simulation and a confidence-interval walk-through
+
+> **Round 8 addition.** From a closer reading of the Stats notes `12-Central Limit Theorem` and `13-Estimates` in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats), rewritten in my own words. Numbers are checked by [code/26_round8_distributions_inference.py](code/26_round8_distributions_inference.py).
+
+### CLT simulation: how fast do sample means become normal?
+
+The notes show that repeated samples $S_1,\dots,S_m$ of size $n$ give means $\bar x_1,\dots,\bar x_m$ whose distribution becomes bell-shaped, even when the population is skewed, and that $n\ge30$ is the usual rule of thumb. The simulation below draws 20,000 samples for each $n$ from three populations (seed 8) and reports the SD and skewness of the sample means.
+
+| Population | $n$ | SD of sample means | Skewness of sample means |
+|---|---|---|---|
+| Exponential (skewed) | 1 | 0.980 | 1.901 |
+| Exponential | 2 | 0.698 | 1.393 |
+| Exponential | 5 | 0.449 | 0.889 |
+| Exponential | 30 | 0.184 | 0.374 |
+| Exponential | 100 | 0.100 | 0.213 |
+| Uniform (symmetric) | 1 | 0.287 | 0.016 |
+| Uniform | 30 | 0.053 | $-0.010$ |
+| Bernoulli(0.1) (very skewed) | 1 | 0.299 | 2.687 |
+| Bernoulli(0.1) | 5 | 0.135 | 1.197 |
+| Bernoulli(0.1) | 30 | 0.055 | 0.481 |
+| Bernoulli(0.1) | 100 | 0.030 | 0.279 |
+
+What to notice:
+
+- The SD of the means shrinks like $\sigma/\sqrt n$: for the exponential, $1/\sqrt{100}=0.1$, matching 0.100.
+- Skewness falls as $n$ grows, but the speed depends on the population. The symmetric uniform is already symmetric at $n=1$. The exponential is close to symmetric by $n=30$. The Bernoulli(0.1) is still visibly skewed at $n=30$, so "30" is a guideline, not a law. Rare events and heavy tails need larger samples.
+- If the population is already normal, the mean is exactly normal for every $n$.
+
+### Point and interval estimates
+
+- A **point estimate** is one number, such as $\bar x=60$, used for an unknown parameter $\mu$.
+- An **interval estimate** is a range, such as 55 to 65, that is meant to contain the parameter with a stated confidence.
+
+### Confidence-interval walk-through
+
+A sample of $n=25$ test scores has $\bar x=60$ and $s=10$. Build a 95% confidence interval for the mean.
+
+1. **Standard error:** $SE=s/\sqrt n=10/5=2$.
+2. **Critical value:** $\sigma$ is unknown, so use $t$ with $df=24$: $t_{0.025,24}=2.064$.
+3. **Margin of error:** $2.064\times2=4.128$.
+4. **Interval:** $60\pm4.128=(55.87,\ 64.13)$.
+
+If $\sigma=10$ were known, the critical value would be $z=1.96$ and the interval $(56.08,\ 63.92)$, slightly narrower.
+
+| Change | Effect on the interval |
+|---|---|
+| Larger confidence level (95% to 99%) | Wider |
+| Larger $n$ | Narrower, by $1/\sqrt n$ |
+| Larger $s$ | Wider |
+
+```mermaid
+flowchart TD
+    A[Want an interval for a mean] --> B{Population sigma known?}
+    B -->|yes, and data normal or n large| C[Use z: xbar +/- z SE with SE = sigma / sqrt n]
+    B -->|no| D[Use t with df = n - 1: xbar +/- t SE with SE = s / sqrt n]
+    C --> E[Report estimate, interval and confidence level]
+    D --> E
+    E --> F{Small n and strongly skewed data?}
+    F -->|yes| G[Also check a bootstrap interval]
+    F -->|no| H[Done]
+```
+
+**Common mistakes**
+
+- Confusing the SD of the data with the SE of the mean. The SE is $s/\sqrt n$.
+- Saying "95% probability that $\mu$ lies in this interval". The parameter is fixed; 95% describes the long-run success rate of the procedure.
+- Using $z=1.96$ with a small sample and unknown $\sigma$; use $t$.
+- Assuming the CLT rescues a biased sample. It describes random sampling error, not bias.
+
+### Interview-style Q&A
+
+1. **State the CLT.** The distribution of the sample mean approaches a normal distribution as $n$ grows, whatever the population shape, provided the variance is finite.
+2. **What is the mean and SD of the sampling distribution of the mean?** Mean $\mu$ and SD $\sigma/\sqrt n$.
+3. **Why is $n\ge30$ only a rule of thumb?** Strongly skewed or heavy-tailed populations need larger samples, as the Bernoulli(0.1) simulation shows.
+4. **What happens to a CI if $n$ is quadrupled?** The margin of error is halved.
+5. **Point vs interval estimate?** A point estimate gives one value; an interval estimate gives a range with a confidence level.
+

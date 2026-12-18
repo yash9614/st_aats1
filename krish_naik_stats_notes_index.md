@@ -124,3 +124,41 @@ Source: [Complete Statistics](https://github.com/krishnaik06/The-Grand-Complete-
 | `stats4.pdf`, `stats5.pdf` | Hypothesis-testing recipe, z and t CIs, one/two-tailed tests, z-tests, proportion test, chi-square GOF, ANOVA types and the ANOVA table | [casebook](stats_casebook_worked_problems.md), [code/17](code/17_casebook_inferential_tests.py) |
 | `Stats_Practicals.ipynb` | z-score and IQR outlier detection with a boxplot | [casebook: outlier masking](stats_casebook_worked_problems.md#outlier-detection-z-score-masking-vs-iqr-vs-robust-z), [code/18](code/18_descriptive_casebook_outliers.py) |
 | `T-test-an-Correlation-using-python-master.zip` (`Hypothesis_Testing.ipynb`) | Chi-square on tips (by hand vs scipy), one-sample, two-sample and paired t-tests, correlation, iris ANOVA | [casebook C2](stats_casebook_worked_problems.md#chi-square-goodness-of-fit-and-independence), [code/17](code/17_casebook_inferential_tests.py) |
+
+## Round 7 review of the Stats folder
+
+Round 7 re-read every file in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats): 53 scanned PDFs and one PNG, with no notebooks. Two PDFs are exact copies of other files in the folder (`6.0-ztestvsttest (1).pdf` and `8to9-Matrix+Final (1).pdf`). The statistics topics were already covered by the round 2 pages above, so round 7 adds worked numbers where the notes had only sketches or formulas. All added content is rewritten in my own words; no source files or extracted text were committed.
+
+| Stats folder material | Round 7 result |
+|---|---|
+| Linear algebra: scalars, vectors, length, unit vectors, projection, matrices, transformations, inverse, eigenvalues (`2-Scalar and Vectors`, `3-Vectors`, `15-Vector LEngth and Unit Vectors`, `15.1-Projection of vector on a line`, `8to9-Matrix Final`, `10-14 final trnasformation`, `16-18 Inverse function`, `19-eigen Vector And Eigen Value`) | Extended [math_foundations.md](math_foundations.md#worked-examples-from-the-stats-notes-round-7) with nine worked subsections |
+| Calculus: derivatives, power/product/chain rules (`1-4 final derivatives`, `5-8-Power law`, `9-Product Rule`, `10-12 Chain rule`) | Derivative rules and tangent line worked in [math_foundations.md](math_foundations.md#derivatives-worked) |
+| Simple linear regression cost and gradient descent (`5-Final Conclusion`) | Step-by-step gradient descent table in [math_foundations.md](math_foundations.md#gradient-descent-step-by-step) |
+| Addition and multiplication rules (`13-Probability Addition rule`, `14- Probability Multiplication Rule`) | Card examples completed in [probability_theory.md](probability_theory.md#worked-card-examples-for-the-addition-and-multiplication-rules-round-7) |
+| Binomial and Poisson (`4-Binomial Distribution`, `5-Poisson Distribution`) | Worked probabilities in [distributions.md](distributions.md#worked-poisson-and-binomial-examples-round-7) |
+| Regression performance metrics (`7-Performance Metrics`) | Adjusted R² by hand in [model_evaluation_metrics.md](model_evaluation_metrics.md) |
+| Sample variance (`3-Sample Varianhce.png`) | Already covered, including the $n-1$ divisor, in [descriptive_statistics_extras.md](descriptive_statistics_extras.md) |
+| Overview, descriptive statistics, other distributions, CLT, estimates, hypothesis tests, multiple regression, overfitting, PCA | Already covered (round 2 mapping above) |
+| Deep learning notes (`1-4 Deep learnng`, `5-8 Deep LEarning`) | Not added here: neural networks belong to the deep learning repo, not the statistics notes |
+
+All round 7 numbers are checked by [code/25_stats_math_worked_examples.py](code/25_stats_math_worked_examples.py).
+
+## Round 8 review of the Stats folder
+
+Round 8 went through the same [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) folder again, one PDF at a time, re-reading the scanned pages as images, and asked what each matching note still lacked: worked numbers, intuition, when-to-use and common-mistake lists, comparison tables, decision flows and interview Q&A. All added content is rewritten in my own words; no source files or extracted text were committed, and no existing content was removed.
+
+| Stats folder material | Round 8 result |
+|---|---|
+| `3-Bernoulli`, `6-Normal Guassian`, `7-Standard Normal Distribution And Z score`, `8-Uniform`, `9-Log Normal`, `10-Power Law`, `11-Pareto` | [distributions.md](distributions.md#round-8-fuller-treatment-of-each-distribution-nrish_karik_satadiencestats): worked Bernoulli, z-score table (correcting the note's divisor), uniform example completed, log-normal and Pareto formulas and numbers, QQ-plot reading, comparison table, decision flow, Q&A |
+| `12-Central Limit Theorem`, `13-Estimates` | [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md#round-8-clt-simulation-and-a-confidence-interval-walk-through): CLT simulation table, point vs interval estimates, CI walk-through, decision flow, Q&A |
+| `2.0-P value`, `4.0-sstudent t distribution`, `6.0-ztestvsttest`, `7.0-type1 and type 2 error` | [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md#round-8-p-value-with-a-coin-type-ii-error-numbers-and-a-test-decision-table): coin p-value numbers, Type II error table, degrees of freedom intuition, z/t/chi-square/ANOVA decision table and flow |
+| `8.0-Bayes theorem` | [probability_theory.md](probability_theory.md#round-8-conditional-probability-and-bayes-worked-problems): bag example completed, machine and medical-test problems, Bayes decision flow, Q&A |
+| `2-Measure Of Dispersion`, `8-Correlation And Coefficient` | [descriptive_statistics_extras.md](descriptive_statistics_extras.md#round-8-range-spearman-rank-correlation-worked-and-common-mistakes): range fragility, Spearman table computed, mistakes, Q&A |
+| `PCA` | [math_foundations.md](math_foundations.md#round-8-pca-computed-by-hand-on-a-tiny-dataset): PCA by hand on five points, standardized version, decision flow, Q&A |
+| `6-Multiple Linear Regression` | [regression_correlation.md](regression_correlation.md#round-8-multiple-linear-regression-worked): fitted house example and coefficient interpretation |
+| `8-Overfitting And Underfitting` | [model_evaluation_metrics.md](model_evaluation_metrics.md#round-8-train-validation-and-test-split-and-diagnosing-fit-from-train-vs-test-scores): split diagram, train vs test diagnosis table, Q&A |
+| Overview (`1-6-Stats`, `0-What We Will Learn`, `main aim`), central tendency, percentiles, five-number summary, histograms, PMF/PDF/CDF, random variables, binomial, Poisson, hypothesis testing mechanism, z-test, performance metrics, probability rules, linear algebra and calculus | Already covered by earlier rounds, including the round 7 worked examples; no new gaps found |
+| Deep learning notes (`1-4 Deep learnng`, `5-8 Deep LEarning`) | Not added: neural networks belong to the deep learning repo |
+| Duplicate PDFs (`6.0-ztestvsttest (1)`, `8to9-Matrix+Final (1)`) | Skipped as copies |
+
+Round 8 numbers are checked by [code/26](code/26_round8_distributions_inference.py) and [code/27](code/27_round8_bayes_tests_pca.py).

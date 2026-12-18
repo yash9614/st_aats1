@@ -122,6 +122,11 @@
 - Logistic regression as a GLM, lift/gains/uplift, distance metrics and Mahalanobis, variable importance types
 - Correspondence analysis, Gower worked example, PCA and clustering scaling effects
 
+### Extended in round 7 (Nrish_Karik_SataDience/Stats review)
+- Worked numbers for vectors, unit vectors, cosine similarity, projection, matrix multiplication, linear transformations, inverses, eigenvalues, derivative rules and gradient descent steps
+- Completed card examples for the addition and multiplication rules; worked binomial and Poisson probabilities; adjusted R² by hand
+- See [round 7 review](krish_naik_stats_notes_index.md#round-7-review-of-the-stats-folder) and [code/25](code/25_stats_math_worked_examples.py)
+
 ### Modeling / Systems
 - Ordinary least squares with standard errors
 - Weighted least squares
@@ -146,3 +151,11 @@ Practical NLP notes and solved notebooks: [yash9614/grnd_a](https://github.com/y
 ---
 
 **Last updated**: December 2026
+
+### Extended in round 8 (deeper pass over Nrish_Karik_SataDience/Stats)
+- Distributions: Bernoulli, standardization and z-scores, uniform, log-normal, power law and Pareto, QQ-plots, comparison table and decision flow
+- CLT simulation; point and interval estimates; confidence-interval walk-through
+- p-value coin example; Type I/II error numbers; z vs t vs chi-square vs ANOVA decision table
+- Conditional probability and Bayes worked problems
+- Spearman rank correlation worked; PCA computed by hand; multiple linear regression worked; train/validation/test split
+- See [round 8 review](krish_naik_stats_notes_index.md#round-8-review-of-the-stats-folder), [code/26](code/26_round8_distributions_inference.py) and [code/27](code/27_round8_bayes_tests_pca.py)
