@@ -8,6 +8,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 |------|-------------|
 | [ROADMAP.md](ROADMAP.md) | **Phased learning path (Phase 0–13), with a Mermaid roadmap linking every file, book chapter, Krish Naik PDF and script** |
 | [MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md) | 72 must-know concepts in one or two lines each, with a concept mind map |
+| [industry_readiness_checklist.md](industry_readiness_checklist.md) | **Checklist of topics expected in DS interviews and product analytics work (core + Round 11 gaps)** |
 | [descriptive_statistics_extras.md](descriptive_statistics_extras.md) | Descriptive vs inferential, choosing a center, five-number summary and fences, skewness, covariance (worked examples) |
 | [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) | Point vs interval estimates, z vs t decision tree, worked z, t and paired tests, Type I/II errors |
 | [model_evaluation_metrics.md](model_evaluation_metrics.md) | MAE/MSE/RMSE/R²/adjusted R², precision/recall/F-beta, cross-validation types, bias-variance, ridge/lasso/elastic net |
@@ -68,7 +69,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 
 ## Suggested Learning Path
 
-> **New:** follow the phased **[ROADMAP](ROADMAP.md)** (Phase 0 math → Phase 13 interview prep). For quick revision, use **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**. The numbered list below is the original order.
+> **New:** follow the phased **[ROADMAP](ROADMAP.md)** (Phase 0 math → Phase 13 interview prep). For quick revision, use **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)** and the **[Industry Readiness Checklist](industry_readiness_checklist.md)**. The numbered list below is the original order.
 
 1. [Codebasics Key Takeaways](codebasics_key_takeaways.md) — foundations
 2. [Descriptive Statistics & Outliers](descriptive_statistics_outliers.md) + [Formulas Cheatsheet](formulas_cheatsheet.md)
@@ -148,6 +149,8 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 ### Round 11 additions (industry gaps identified in review)
 
 45. [Practical causal inference](causal_inference_practical.md) → [Time series fundamentals](time_series_fundamentals.md) → [GLMs and advanced regression](glm_and_advanced_regression.md) → [Bayesian intuition](bayesian_intuition.md) → [Production experimentation](production_experimentation.md) → [Communicating uncertainty](communicating_uncertainty.md)
+
+46. [Industry readiness checklist](industry_readiness_checklist.md) — use this after the ROADMAP to self-assess
 
 ```mermaid
 flowchart LR
