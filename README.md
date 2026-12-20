@@ -21,6 +21,12 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [interview_qa_round5.md](interview_qa_round5.md) | **Round 5:** 123 more statistics interview Q&As by topic and difficulty (conceptual, compare, scenario, interpret, numerical, true/false, coding) plus 70 new flashcards |
 | [interview_qa_round6_practical.md](interview_qa_round6_practical.md) | **Round 6:** 104 practical statistics questions by topic and difficulty, mostly applied and numerical, plus 58 flashcards |
 | [interview_qa_industry_round10.md](interview_qa_industry_round10.md) | **Round 10:** Industry-relevant statistics interview questions (regression assumptions, metrics, CV, bias-variance, clustering, anomaly detection, production) |
+| [causal_inference_practical.md](causal_inference_practical.md) | **Round 11:** Practical causal inference (confounding, DAGs, DiD, propensity scores, RDD, selection bias) |
+| [time_series_fundamentals.md](time_series_fundamentals.md) | **Round 11:** Time series fundamentals (stationarity, seasonality, ACF, ARIMA/ETS, time-series CV, backtesting) |
+| [glm_and_advanced_regression.md](glm_and_advanced_regression.md) | **Round 11:** GLMs, Poisson/NB, zero-inflated, mixed-effects, survival, AIC/BIC |
+| [bayesian_intuition.md](bayesian_intuition.md) | **Round 11:** Bayesian intuition (prior/posterior, credible intervals, hierarchical models, MCMC) |
+| [production_experimentation.md](production_experimentation.md) | **Round 11:** Production experimentation (metrics, SRM, peeking, interference, CUPED, novelty effects) |
+| [communicating_uncertainty.md](communicating_uncertainty.md) | **Round 11:** Communicating statistical results to non-technical stakeholders |
 | [practical_concepts_and_numbers_round6.md](practical_concepts_and_numbers_round6.md) | **Round 6:** 20 practical concepts with worked numbers (survey design, ratio metrics, multiple testing, kappa, MCC, calibration, forecasting, Kaplan–Meier and more) |
 | [worked_examples_book_round4.md](worked_examples_book_round4.md) | **Round 4:** 35 worked numerical examples across book chapters 1–7, with steps shown |
 | [which_test_or_method.md](which_test_or_method.md) | **Round 4:** decision guide: which test, model or clustering method to use, with tables and flowcharts |
@@ -139,6 +145,10 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 
 44. [Industry-relevant statistics interview questions (Round 10)](interview_qa_industry_round10.md) — regression assumptions, regularization, metrics for imbalance, bias-variance, cross-validation strategies, clustering, anomaly detection, and production pitfalls
 
+### Round 11 additions (industry gaps identified in review)
+
+45. [Practical causal inference](causal_inference_practical.md) → [Time series fundamentals](time_series_fundamentals.md) → [GLMs and advanced regression](glm_and_advanced_regression.md) → [Bayesian intuition](bayesian_intuition.md) → [Production experimentation](production_experimentation.md) → [Communicating uncertainty](communicating_uncertainty.md)
+
 ```mermaid
 flowchart LR
     A[Descriptive + Probability] --> B[Distributions + Sampling / Bootstrap / CLT]
@@ -148,6 +158,8 @@ flowchart LR
     E --> F[Statistical ML: KNN, trees, RF, boosting]
     F --> G[Unsupervised: PCA, clustering]
     C --> H[Bayesian methods + bandits]
+    C --> I[Causal inference + Production experiments]
+    D --> J[Time series + GLMs]
 ```
 
 ## High-Priority Topics Covered
@@ -172,6 +184,12 @@ flowchart LR
 - Probability distributions (binomial, Poisson, exponential, Weibull, t, chi-square, F)
 - ANOVA (one-way, two-way, permutation), Fisher's exact test, multiple-testing corrections (Bonferroni, Holm, FDR)
 - Power and sample size, multi-arm bandits (epsilon-greedy, Thompson sampling)
+- Causal inference basics (confounding, DiD, propensity scores, selection bias)
+- Time series fundamentals (stationarity, seasonality, forecasting validation)
+- GLMs and advanced regression (Poisson, negative binomial, mixed-effects, survival)
+- Bayesian intuition and hierarchical models
+- Production experimentation (SRM, peeking, interference, metric design)
+- Communicating uncertainty to non-technical stakeholders
 
 ## Sources
 
@@ -179,7 +197,7 @@ flowchart LR
 - Codebasics Math & Stats takeaway PDFs
 - Krish Naik / related stats lecture notes (see index + extracted notes)
 - Practical coding-style statistics interview questions
-- Industry DS/ML practice (regression diagnostics, evaluation, production A/B)
+- Industry DS/ML practice (regression diagnostics, evaluation, production A/B, causal inference)
 
 Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
 
