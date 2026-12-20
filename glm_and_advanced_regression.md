@@ -6,57 +6,66 @@ Practical coverage of models beyond ordinary least squares that appear in indust
 
 GLMs extend linear regression to non-normal responses via a link function.
 
-| Response | Distribution | Link | Example |
-|----------|--------------|------|---------|
-| Continuous | Gaussian | Identity | Ordinary regression |
+| Response | Distribution | Canonical link | Example use |
+|----------|--------------|----------------|-------------|
+| Continuous | Gaussian | Identity | Ordinary linear regression |
 | Binary | Binomial | Logit | Logistic regression |
-| Count | Poisson | Log | Number of events |
-| Count (overdispersed) | Negative Binomial | Log | Claims, website visits |
+| Count | Poisson | Log | Number of events, page views |
+| Count (overdispersed) | Negative Binomial | Log | Insurance claims, website visits |
 
-**Key idea:** The linear predictor is linked to the mean of the distribution, not necessarily to the response itself.
+**Key idea:** The linear predictor is linked to the *mean* of the distribution, not necessarily to the raw response.
 
 ## Poisson and Negative Binomial regression
 
-- Use for count data.
-- Poisson assumes mean = variance. Real data often has overdispersion (variance > mean).
-- Negative binomial is more flexible for overdispersed counts.
+- Use for non-negative count data.
+- Poisson assumes mean = variance. Real count data often shows overdispersion (variance > mean).
+- Negative binomial adds a dispersion parameter and is more flexible.
 
 ## Zero-inflated models
 
-When you have more zeros than a Poisson or negative binomial would predict (e.g., number of purchases, number of defects).
+Useful when there are more zeros than a standard Poisson or negative binomial would predict (e.g., number of purchases, number of defects).
 
-Zero-inflated models combine a binary process (“will this observation be zero?”) with a count process.
+A zero-inflated model combines:
+1. A binary process (“will this observation be a structural zero?”)
+2. A count process for the non-zero observations
 
 ## Mixed-effects / hierarchical models
 
 Used when observations are grouped (students within schools, users within countries, repeated measures on the same person).
 
-- Fixed effects: overall average relationship
-- Random effects: group-specific deviations
+- **Fixed effects:** overall average relationship
+- **Random effects:** group-specific deviations
 
-Useful for partial pooling and accounting for clustering.
+These models allow partial pooling — groups with little data borrow strength from the overall average.
 
 ## Survival analysis (brief)
 
-Used when the outcome is “time until an event” and some observations are censored (the event has not happened yet).
+Used when the outcome is “time until an event” and some observations are censored (the event has not happened yet by the end of the study).
 
-- Kaplan-Meier: non-parametric survival curve
-- Cox proportional hazards: semi-parametric regression for survival data
+- **Kaplan-Meier:** non-parametric survival curve
+- **Cox proportional hazards:** semi-parametric regression for survival data
 
 ## Information criteria
 
-- **AIC** and **BIC** are used for model comparison.
+- **AIC** and **BIC** compare models.
 - Lower is better.
-- BIC penalizes complexity more than AIC.
+- BIC penalizes complexity more heavily than AIC.
 
 ## When to go beyond OLS
 
-- Binary outcome → logistic
+- Binary outcome → logistic regression
 - Count outcome → Poisson or negative binomial
-- Grouped / hierarchical data → mixed effects
+- Grouped / hierarchical data → mixed-effects models
 - Time-to-event with censoring → survival models
-- Non-linear relationships → GAMs, splines, or trees
+- Non-linear relationships → GAMs, splines, or tree-based models
+
+## Interview tip
+
+Be ready to explain:
+- Why you chose a particular model
+- What assumption it makes about the response distribution
+- What you would do if that assumption is violated
 
 ---
 
-*Interview tip: Be ready to explain why you chose a particular model and what assumption it makes about the response distribution.*
+*Related: [regression_correlation.md](regression_correlation.md), [model_evaluation_metrics.md](model_evaluation_metrics.md), [bayesian_intuition.md](bayesian_intuition.md)*
