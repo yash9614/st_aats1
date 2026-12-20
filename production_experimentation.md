@@ -4,49 +4,52 @@ Practical knowledge for running and interpreting experiments in real product env
 
 ## Metric design
 
-- **Primary metric:** The main decision metric (e.g., conversion rate, revenue per user).
-- **Guardrail metrics:** Metrics you do not want to harm (latency, error rate, customer satisfaction).
-- **Proxy metrics:** Short-term metrics that correlate with long-term outcomes.
+- **Primary metric:** The main decision metric (e.g., conversion rate, revenue per user, retention).
+- **Guardrail metrics:** Metrics you do not want to harm (latency, error rate, customer support contacts, long-term retention).
+- **Proxy / leading metrics:** Short-term metrics expected to correlate with longer-term outcomes.
 
-Be careful with ratio metrics (e.g., revenue / users). They can behave counterintuitively.
+**Ratio metrics caution:** Metrics like revenue per user or clicks per session can move in unexpected ways if the denominator changes. Always check both numerator and denominator.
 
 ## Sample ratio mismatch (SRM)
 
-If the observed split between treatment and control is far from the intended split, something is wrong with the experiment (bucketing bug, filtering, instrumentation).
+If the observed split between treatment and control is statistically far from the intended split, something is wrong (bucketing bug, filtering logic, instrumentation issue, or bot traffic).
 
-Always check SRM before interpreting results.
+**Always check SRM before interpreting results.** A significant SRM usually invalidates the experiment.
 
 ## Peeking and sequential testing
 
-Looking at results repeatedly and stopping early inflates Type I error.
+Looking at results repeatedly and stopping early inflates the Type I error rate.
 
-Solutions:
-- Fixed sample size decided in advance
-- Sequential testing methods (e.g., mSPRT, Bayesian sequential)
-- Always-valid confidence intervals
+**Safer approaches:**
+- Pre-commit to a fixed sample size or duration
+- Use sequential testing methods (mSPRT, Bayesian sequential designs)
+- Use always-valid confidence intervals or alpha-spending rules
 
 ## Interference and network effects
 
-When one user’s treatment affects another user (social features, marketplaces, shared resources), the simple A/B assumption breaks.
+When one user’s treatment affects another user, the simple SUTVA assumption breaks.
 
-Examples: viral features, ranking algorithms, pricing.
+**Examples:** Viral features, marketplace ranking, pricing, shared inventory, social features.
 
-Special designs (cluster randomization, switchback experiments) are sometimes needed.
+**Mitigations:** Cluster randomization, switchback experiments, geo experiments, or careful modeling of interference.
 
 ## CUPED and variance reduction
 
-CUPED uses pre-experiment data to reduce variance and increase power. Common in mature experimentation platforms.
+CUPED uses pre-experiment covariates (especially the same metric measured before the experiment) to reduce variance and increase power. It is standard in mature experimentation platforms.
 
-## Novelty effects
+## Novelty and primacy effects
 
-Users may react strongly to a new feature at first, then the effect fades. Long-running experiments or holdout groups help detect this.
+- **Novelty effect:** Users react strongly (positively or negatively) to something new; the effect fades.
+- **Primacy effect:** Users need time to adapt; early results understate long-term impact.
+
+Longer experiments, holdout groups, or post-experiment analysis help detect these.
 
 ## Communicating results
 
-- Report effect size + confidence interval, not just p-value.
-- State the practical significance, not only statistical significance.
+- Lead with effect size + confidence interval, not just the p-value.
+- Distinguish statistical significance from practical significance.
 - Mention power and what a non-significant result does *not* mean.
-- Be transparent about multiple testing and peeking.
+- Be transparent about multiple testing, peeking, and any data quality issues.
 
 ## Interview prompts
 
@@ -54,7 +57,8 @@ Users may react strongly to a new feature at first, then the effect fades. Long-
 - “What is sample ratio mismatch and why does it matter?”
 - “How do you handle multiple metrics or multiple variants?”
 - “A test is not significant after two weeks. What do you do?”
+- “How would you detect interference in an experiment?”
 
 ---
 
-*Complements the existing [ab_testing.md](ab_testing.md).*
+*Complements the existing [ab_testing.md](ab_testing.md) and [communicating_uncertainty.md](communicating_uncertainty.md).*
