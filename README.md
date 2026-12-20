@@ -20,6 +20,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [interview_qa_book_round4.md](interview_qa_book_round4.md) | **Round 4:** 80 book-based interview Q&As (30 conceptual, 20 scenario, 15 interpret-this-result, 15 short calculation) plus 92 flashcards |
 | [interview_qa_round5.md](interview_qa_round5.md) | **Round 5:** 123 more statistics interview Q&As by topic and difficulty (conceptual, compare, scenario, interpret, numerical, true/false, coding) plus 70 new flashcards |
 | [interview_qa_round6_practical.md](interview_qa_round6_practical.md) | **Round 6:** 104 practical statistics questions by topic and difficulty, mostly applied and numerical, plus 58 flashcards |
+| [interview_qa_industry_round10.md](interview_qa_industry_round10.md) | **Round 10:** Industry-relevant statistics interview questions (regression assumptions, metrics, CV, bias-variance, clustering, anomaly detection, production) |
 | [practical_concepts_and_numbers_round6.md](practical_concepts_and_numbers_round6.md) | **Round 6:** 20 practical concepts with worked numbers (survey design, ratio metrics, multiple testing, kappa, MCC, calibration, forecasting, Kaplan–Meier and more) |
 | [worked_examples_book_round4.md](worked_examples_book_round4.md) | **Round 4:** 35 worked numerical examples across book chapters 1–7, with steps shown |
 | [which_test_or_method.md](which_test_or_method.md) | **Round 4:** decision guide: which test, model or clustering method to use, with tables and flowcharts |
@@ -134,6 +135,10 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 
 43. [Practical examples on probability distributions (14 worked scenarios + goodness-of-fit suite)](distributions_practical_examples.md) → [Statistics interview questions: distributions, inference & applied scenarios (45 Q&As)](interview_qa_distributions_and_applied_round9.md) (number checks: code [28](code/28_round9_practical_distributions.py) and [29](code/29_round9_interview_checks.py))
 
+### Round 10 additions (industry-relevant questions from Nrish_Karik_SataDience/ML)
+
+44. [Industry-relevant statistics interview questions (Round 10)](interview_qa_industry_round10.md) — regression assumptions, regularization, metrics for imbalance, bias-variance, cross-validation strategies, clustering, anomaly detection, and production pitfalls
+
 ```mermaid
 flowchart LR
     A[Descriptive + Probability] --> B[Distributions + Sampling / Bootstrap / CLT]
@@ -167,20 +172,6 @@ flowchart LR
 - Probability distributions (binomial, Poisson, exponential, Weibull, t, chi-square, F)
 - ANOVA (one-way, two-way, permutation), Fisher's exact test, multiple-testing corrections (Bonferroni, Holm, FDR)
 - Power and sample size, multi-arm bandits (epsilon-greedy, Thompson sampling)
-- Regression diagnostics (leverage, Cook's distance, heteroskedasticity), CI vs prediction intervals, splines and GAMs
-- Classification: naive Bayes, LDA, logistic regression, ROC/AUC, lift, imbalanced data (SMOTE, weighting)
-- Statistical ML: KNN, decision trees, bagging, random forests, boosting
-- Unsupervised learning: PCA, K-means, hierarchical clustering, Gaussian mixtures, Gower's distance
-- Uniform, log-normal, power-law and Pareto distributions; Box-Cox and Yeo-Johnson transformations; PMF/PDF/CDF
-- Five-number summary and fences, skewness rules, covariance vs correlation
-- Worked z, t and paired tests; point vs interval estimates
-- MAE/MSE/RMSE, adjusted R², F-beta, cross-validation types, bias-variance, ridge/lasso/elastic net
-- DBSCAN, silhouette score, Isolation Forest
-- Linear algebra and calculus for ML: eigenvectors/PCA, OLS derivation, gradient descent
-- NOIR measurement scales, sampling designs (SRS, stratified, systematic, cluster) and missing-data mechanisms (MCAR/MAR/MNAR)
-- One-proportion z-test, chi-square goodness of fit, Yates correction vs Fisher's exact test, ANOVA table by hand and Tukey HSD, two-way ANOVA interactions
-- Outlier masking (z-score vs IQR vs modified z), coefficient of variation, kurtosis, Chebyshev's inequality, Simpson's paradox
-- Vast search effect and target shuffling, regression to the mean, weighted median, failure-rate estimation (rule of three)
 
 ## Sources
 
@@ -188,16 +179,7 @@ flowchart LR
 - Codebasics Math & Stats takeaway PDFs
 - Krish Naik / related stats lecture notes (see index + extracted notes)
 - Practical coding-style statistics interview questions
-- *Practical Statistics for Data Scientists*, 2nd ed., by Peter Bruce, Andrew Bruce and Peter Gedeck (O'Reilly, 2020): summarized in my own words
-- [yash9614/Nrish_Karik_SataDience](https://github.com/yash9614/Nrish_Karik_SataDience) (Krish Naik lecture notes, Stats and ML folders): round-2 topics re-explained in my own words
-- [krishnaik06/The-Grand-Complete-Data-Science-Materials, "Complete Statistics"](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (interview Q&A PDF, live-session notes stats1–5, two notebooks): round-3 problems rewritten in my own words and recomputed
-
-## Setup for the code
-
-```bash
-pip install -r requirements.txt
-python code/03_bootstrap_ci_clt.py
-```
+- Industry DS/ML practice (regression diagnostics, evaluation, production A/B)
 
 Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
 
