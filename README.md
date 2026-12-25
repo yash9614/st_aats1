@@ -28,6 +28,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [bayesian_intuition.md](bayesian_intuition.md) | **Round 11:** Bayesian intuition (prior/posterior, credible intervals, hierarchical models, MCMC) |
 | [production_experimentation.md](production_experimentation.md) | **Round 11:** Production experimentation (metrics, SRM, peeking, interference, CUPED, novelty effects) |
 | [communicating_uncertainty.md](communicating_uncertainty.md) | **Round 11:** Communicating statistical results to non-technical stakeholders |
+| [interview_qa_round12_pdf_compilation.md](interview_qa_round12_pdf_compilation.md) | **Round 12:** 29 statistics interview Q&As distilled from a 2020 data science interview compilation (probability puzzles, sampling designs and bias, inference corrections, regression interpretation, outliers and missing data, experiments), with corrections to the source and a coverage map (code [30](code/30_round12_pdf_interview_checks.py)) |
 | [practical_concepts_and_numbers_round6.md](practical_concepts_and_numbers_round6.md) | **Round 6:** 20 practical concepts with worked numbers (survey design, ratio metrics, multiple testing, kappa, MCC, calibration, forecasting, Kaplan–Meier and more) |
 | [worked_examples_book_round4.md](worked_examples_book_round4.md) | **Round 4:** 35 worked numerical examples across book chapters 1–7, with steps shown |
 | [which_test_or_method.md](which_test_or_method.md) | **Round 4:** decision guide: which test, model or clustering method to use, with tables and flowcharts |
@@ -207,3 +208,7 @@ Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
 ---
 
 **Last updated**: December 2026
+
+### Round 12 additions (statistics questions from a 2020 data science interview compilation)
+
+47. [Statistics interview questions, round 12 (29 Q&As)](interview_qa_round12_pdf_compilation.md) — probability puzzles (shooting stars, die to 1–7, two children, double-headed coin), sampling designs and bias types, p-values, confidence intervals, Type I/II errors and power, regression interpretation and assumptions, VIF, CLT, outliers and missing data, and choosing a test for a coupon experiment (number checks: code [30](code/30_round12_pdf_interview_checks.py))

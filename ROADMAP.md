@@ -215,3 +215,7 @@ flowchart TD
 
 - [Practical examples on probability distributions (14 scenarios)](distributions_practical_examples.md): Normal relief times, Binomial vs Poisson vs Normal factory defects (+ Chi-square GOF), zero sales in 200 clicks, Geometric/Negative Binomial, Hypergeometric vs Binomial, Exponential memorylessness & SciPy pitfall, Gamma, Weibull, Rule of Three, Log-Normal/Box-Cox/Yeo-Johnson transforms, Beta updating, Student's t heavy tails, Chi-square variance CI & Iris ANOVA, and normality testing traps (code [28](code/28_round9_practical_distributions.py))
 - [Statistics interview questions, round 9 (45 Q&As)](interview_qa_distributions_and_applied_round9.md) (answer checks: code [29](code/29_round9_interview_checks.py))
+
+## Round 12 additions (statistics questions from a 2020 interview compilation)
+
+- [Statistics interview questions, round 12 (29 Q&As)](interview_qa_round12_pdf_compilation.md) (answer checks: code [30](code/30_round12_pdf_interview_checks.py))
