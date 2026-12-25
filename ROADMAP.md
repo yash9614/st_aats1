@@ -219,3 +219,7 @@ flowchart TD
 ## Round 12 additions (statistics questions from a 2020 interview compilation)
 
 - [Statistics interview questions, round 12 (29 Q&As)](interview_qa_round12_pdf_compilation.md) (answer checks: code [30](code/30_round12_pdf_interview_checks.py))
+
+## Round 13 additions (statistics questions from scanned handwritten probability notes)
+
+- [Statistics interview questions, round 13 (52 Q&As)](interview_qa_round13_scanned_probability_notes.md) (answer checks: code [31](code/31_round13_scanned_notes_checks.py))

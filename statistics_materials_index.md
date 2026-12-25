@@ -166,3 +166,6 @@ Practical NLP notes and solved notebooks: [yash9614/grnd_a](https://github.com/y
 
 ### Added in round 12 (statistics questions from a 2020 data science interview compilation)
 - [interview_qa_round12_pdf_compilation.md](interview_qa_round12_pdf_compilation.md): 29 statistics interview Q&As with corrections to the source and a coverage map (code [30](code/30_round12_pdf_interview_checks.py))
+
+### Added in round 13 (statistics questions from scanned handwritten probability notes)
+- [interview_qa_round13_scanned_probability_notes.md](interview_qa_round13_scanned_probability_notes.md): 52 statistics Q&As with corrections to the handwritten solutions and a page-by-page coverage map (code [31](code/31_round13_scanned_notes_checks.py))

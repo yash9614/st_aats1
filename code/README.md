@@ -40,6 +40,7 @@ python code/01_eda_location_variability.py
 | [28_round9_practical_distributions.py](28_round9_practical_distributions.py) | Round 9 | Verifies all 14 practical distribution examples (Normal, Binomial/Poisson/Normal GOF, Geometric/NegBin, Hypergeometric, Exponential/SciPy trap, Gamma, Weibull, Rule of Three, Log/Box-Cox/Yeo-Johnson, Beta, Student's t, Chi-square variance CI, Iris ANOVA, large-n normality trap); deterministic |
 | [29_round9_interview_checks.py](29_round9_interview_checks.py) | Round 9 | Verifies numerical answers in the Round 9 interview Q&A bank (log-normal back-transform bias, FWER, SRM, CUPED, Bayes base-rate, Z-score masking vs IQR, 3-region CV); deterministic |
 | [30_round12_pdf_interview_checks.py](30_round12_pdf_interview_checks.py) | Round 12 | Verifies numerical answers in the Round 12 interview Q&A bank (shooting-star complement, die-to-1–7 rejection sampling, two-children conditioning, double-headed coin Bayes, CI coverage, Type I/II rates, power, interaction slopes, VIF, CLT skewness, missing-within-1-SD shares); deterministic |
+| [31_round13_scanned_notes_checks.py](31_round13_scanned_notes_checks.py) | Round 13 | Verifies numerical answers in the Round 13 Q&A bank from scanned probability notes (counting by enumeration, Bayes posteriors, expectations, distribution probabilities, covariance, waiting times by simulation) |
 
 Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
 
