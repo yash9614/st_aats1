@@ -163,3 +163,6 @@ Practical NLP notes and solved notebooks: [yash9614/grnd_a](https://github.com/y
 ### Added in round 9 (practical distribution examples & interview Q&A from Complete Statistics + PSDS)
 - [distributions_practical_examples.md](distributions_practical_examples.md): 14 practical real-world distribution scenarios with parameter estimation, goodness-of-fit/normality checks, transformations, and SciPy pitfalls (code [28](code/28_round9_practical_distributions.py))
 - [interview_qa_distributions_and_applied_round9.md](interview_qa_distributions_and_applied_round9.md): 45 interview questions with formulas, intuition, and common traps across distributions, normality/transformations, CLT/bootstrap, hypothesis testing/power, A/B testing/Bayes, and applied scenarios (code [29](code/29_round9_interview_checks.py))
+
+### Added in round 12 (statistics questions from a 2020 data science interview compilation)
+- [interview_qa_round12_pdf_compilation.md](interview_qa_round12_pdf_compilation.md): 29 statistics interview Q&As with corrections to the source and a coverage map (code [30](code/30_round12_pdf_interview_checks.py))
