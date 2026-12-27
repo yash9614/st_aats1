@@ -108,4 +108,4 @@ Cleaned and structured notes extracted via OCR from the image-based PDF lectures
 2. Refer to the original PDFs in the source repo for handwritten diagrams and examples.
 3. Cross-reference with the existing files in this repo (`inferential_statistics.md`, `descriptive_statistics_outliers.md`, interview Q&A, etc.).
 
-**Last updated:** November 2026 (OCR extraction pass)
+
