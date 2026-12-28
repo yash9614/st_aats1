@@ -36,7 +36,7 @@ The direction of $\mathbf u$ doesn't change under $A$. It is only stretched, by 
 
 1. Standardize the features.
 2. Find the unit vector $\mathbf u_1$ that **maximizes the variance of the projections** $X\mathbf u_1$. This is the eigenvector with the largest eigenvalue. Equivalently, it minimizes the squared distance from the points to the line.
-3. $\mathbf u_2$ is orthogonal to $\mathbf u_1$ and captures the next most variance, and so on. Then $\operatorname{Var}(PC_1)>\operatorname{Var}(PC_2)>\dots$
+3. $\mathbf u_2$ is orthogonal to $\mathbf u_1$ and captures the next most variance, and so on. Then $\text{Var}(PC_1)>\text{Var}(PC_2)>\dots$
 4. Keep the first $k$ components, which takes the data from $p$ dimensions to $k$. This is **feature extraction**, as opposed to **feature selection**, which keeps a subset of the original columns. It helps with the **curse of dimensionality**.
 
 The script checks that the eigenvectors of the covariance matrix match `sklearn.decomposition.PCA`, and that the variance of the PC1 scores equals $\lambda_1$.
@@ -128,7 +128,7 @@ The value is positive but well below 1, so the tastes are somewhat alike. Cosine
 The projection of $\mathbf x$ onto the line through $\mathbf v$ is
 
 $$
-\operatorname{proj}_{\mathbf v}\mathbf x=\frac{\mathbf x\cdot\mathbf v}{\mathbf v\cdot\mathbf v}\,\mathbf v .
+\text{proj}_{\mathbf v}\mathbf x=\frac{\mathbf x\cdot\mathbf v}{\mathbf v\cdot\mathbf v}\,\mathbf v .
 $$
 
 For $\mathbf x=(4,2)$ and $\mathbf v=(3,1)$: $\mathbf x\cdot\mathbf v=14$, $\mathbf v\cdot\mathbf v=10$, so the projection is $1.4\times(3,1)=(4.2,\ 1.4)$. Check: the residual $(4,2)-(4.2,1.4)=(-0.2,0.6)$ has dot product with $(3,1)$ equal to $-0.6+0.6=0$, so it is perpendicular to the line. Least squares and PCA both use this idea: the fitted values are projections of the response onto the space spanned by the predictors or components.
@@ -251,12 +251,12 @@ The notes picture the **curse of dimensionality**: as features are added, models
 **Step 2: covariance matrix** (divide by $n-1=4$).
 
 $$
-\operatorname{Var}(x)=\frac{7.84+3.24+0.04+1.44+10.24}{4}=5.70,\qquad
-\operatorname{Var}(y)=\frac{9+0+1+4+4}{4}=4.50,
+\text{Var}(x)=\frac{7.84+3.24+0.04+1.44+10.24}{4}=5.70,\qquad
+\text{Var}(y)=\frac{9+0+1+4+4}{4}=4.50,
 $$
 
 $$
-\operatorname{Cov}(x,y)=\frac{8.4+0-0.2+2.4+6.4}{4}=4.25,\qquad
+\text{Cov}(x,y)=\frac{8.4+0-0.2+2.4+6.4}{4}=4.25,\qquad
 \Sigma=\begin{pmatrix}5.70 & 4.25\\ 4.25 & 4.50\end{pmatrix}.
 $$
 

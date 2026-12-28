@@ -23,7 +23,7 @@
 
 ## A. Counting (1-13)
 
-### Q1. How many ordered pairs $(a, b)$ of positive integers satisfy $\operatorname{lcm}(a, b) = 3^4 \cdot 7^3$? (page 6)
+### Q1. How many ordered pairs $(a, b)$ of positive integers satisfy $\text{lcm}(a, b) = 3^4 \cdot 7^3$? (page 6)
 
 Work prime by prime. Write $a = 3^{x_1} 7^{y_1}$ and $b = 3^{x_2} 7^{y_2}$. The LCM takes the larger exponent of each prime, so $\max(x_1, x_2) = 4$ and $\max(y_1, y_2) = 3$.
 
@@ -312,23 +312,23 @@ $$
 
 ## E. Covariance, correlation and conditional expectation (39-44)
 
-### Q39. A fair coin is tossed three times. $X$ is the number of heads in the first two tosses and $Y$ the number in the last two. Find $\operatorname{Cov}(X, Y)$. (page 185)
+### Q39. A fair coin is tossed three times. $X$ is the number of heads in the first two tosses and $Y$ the number in the last two. Find $\text{Cov}(X, Y)$. (page 185)
 
-Write $X = I_1 + I_2$ and $Y = I_2 + I_3$. Only the shared toss contributes: $\operatorname{Cov}(X, Y) = \operatorname{Var}(I_2) = 1/4$.
+Write $X = I_1 + I_2$ and $Y = I_2 + I_3$. Only the shared toss contributes: $\text{Cov}(X, Y) = \text{Var}(I_2) = 1/4$.
 
-### Q40. $\operatorname{Var}(X + 2Y) = 40$ and $\operatorname{Var}(X - 2Y) = 20$. (a) Find $\operatorname{Cov}(X, Y)$. (b) If $\operatorname{Var}(X) = 2\operatorname{Var}(Y)$, find the correlation. (page 187)
+### Q40. $\text{Var}(X + 2Y) = 40$ and $\text{Var}(X - 2Y) = 20$. (a) Find $\text{Cov}(X, Y)$. (b) If $\text{Var}(X) = 2\text{Var}(Y)$, find the correlation. (page 187)
 
-(a) Subtracting the two expansions gives $8\operatorname{Cov}(X, Y) = 20$, so $\operatorname{Cov}(X, Y) = 2.5$.
+(a) Subtracting the two expansions gives $8\text{Cov}(X, Y) = 20$, so $\text{Cov}(X, Y) = 2.5$.
 
-(b) Adding gives $\operatorname{Var}(X) + 4\operatorname{Var}(Y) = 30$. With $\operatorname{Var}(X) = 2\operatorname{Var}(Y)$, $\operatorname{Var}(Y) = 5$ and $\operatorname{Var}(X) = 10$. So $\rho = 2.5/\sqrt{50} = 1/(2\sqrt{2}) \approx 0.354$.
+(b) Adding gives $\text{Var}(X) + 4\text{Var}(Y) = 30$. With $\text{Var}(X) = 2\text{Var}(Y)$, $\text{Var}(Y) = 5$ and $\text{Var}(X) = 10$. So $\rho = 2.5/\sqrt{50} = 1/(2\sqrt{2}) \approx 0.354$.
 
-### Q41. $X$ and $Y$ are independent standard normal, $Z = 1 + X + XY^2$ and $W = 1 + X$. Find $\operatorname{Cov}(Z, W)$. (page 189)
+### Q41. $X$ and $Y$ are independent standard normal, $Z = 1 + X + XY^2$ and $W = 1 + X$. Find $\text{Cov}(Z, W)$. (page 189)
 
 $$
-\operatorname{Cov}(Z, W) = \operatorname{Var}(X) + \operatorname{Cov}(XY^2, X) = 1 + E[X^2]E[Y^2] - E[X]^2 E[Y^2] = 1 + 1 = 2.
+\text{Cov}(Z, W) = \text{Var}(X) + \text{Cov}(XY^2, X) = 1 + E[X^2]E[Y^2] - E[X]^2 E[Y^2] = 1 + 1 = 2.
 $$
 
-Also, if $X_1$ and $X_2$ have the same distribution, $\operatorname{Cov}(X_1 - X_2, X_1 + X_2) = \operatorname{Var}(X_1) - \operatorname{Var}(X_2) = 0$ even when they are dependent (page 188).
+Also, if $X_1$ and $X_2$ have the same distribution, $\text{Cov}(X_1 - X_2, X_1 + X_2) = \text{Var}(X_1) - \text{Var}(X_2) = 0$ even when they are dependent (page 188).
 
 ### Q42. Given $Y = y > 0$, $X$ has density $y e^{-yx}$ for $x > 0$, and $Y$ has density $y e^{-y}$ for $y > 0$. Find $E[Y \mid X = 1]$ to one decimal. (page 265)
 
@@ -408,7 +408,7 @@ The mean of a geometric waiting time is $1/p = 4$, so $p = 1/4$. The first head 
 | 222 | Q34(b), $P(Y \le X^2)$ | concludes 0 | 1, because $X^2 \ge 4 \ge Y$ throughout the support |
 | 276 | Q46(b), prisoner who never repeats a door | unfinished, with weights that do not match the rule | 2.5 days |
 
-The other handwritten solutions that were legible and finished agree with the results above, including the LCM count (63), the committee count (78), the quiz-show values, the insurance premium (1200), the miner (10 hours), the gardener (30), $P(Y \le X) = 1/2$, $P(X + Y > 20) = 1/4$, the conditional uniform probability ($3/10$), the median parameter ($t = 2$), $\operatorname{Cov}(Z, W) = 2$, and Sam's expected misprints (3.5).
+The other handwritten solutions that were legible and finished agree with the results above, including the LCM count (63), the committee count (78), the quiz-show values, the insurance premium (1200), the miner (10 hours), the gardener (30), $P(Y \le X) = 1/2$, $P(X + Y > 20) = 1/4$, the conditional uniform probability ($3/10$), the median parameter ($t = 2$), $\text{Cov}(Z, W) = 2$, and Sam's expected misprints (3.5).
 
 ---
 

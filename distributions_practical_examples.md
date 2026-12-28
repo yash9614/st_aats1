@@ -120,7 +120,7 @@ A small batch contains $N=25$ circuit boards, of which $K=5$ are defective ($20\
 | $P(X = 0)$ (miss all defects) | $0.0565$ | $0.1074$ | Binomial nearly **doubles** the risk of missing all defects |
 | $P(X \ge 3)$ | $0.3012$ | $0.3222$ | Sampling without replacement narrows the spread |
 | Mean $E[X]$ | $2.0$ | $2.0$ | Same expected count $n(K/N)$ |
-| Variance $\operatorname{Var}(X)$ | $1.0$ | $1.6$ | Finite-population factor $(N-n)/(N-1) = 15/24 = 0.625$ |
+| Variance $\text{Var}(X)$ | $1.0$ | $1.6$ | Finite-population factor $(N-n)/(N-1) = 15/24 = 0.625$ |
 
 **Rule of thumb:** Use Hypergeometric whenever sampling without replacement takes more than ~5–10% of a finite population.
 

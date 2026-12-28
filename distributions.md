@@ -148,7 +148,7 @@ The mean and variance are both 3. If the interval doubles to two hours, the rate
 One trial with two outcomes, coded 1 (success) and 0 (failure). The notes use a new smartphone: 60% of users use it, so $p=0.6$ and $q=0.4$.
 
 - $E[X]=0\cdot q+1\cdot p=0\cdot0.4+1\cdot0.6=0.6=p$.
-- $\operatorname{Var}(X)=pq=0.6\times0.4=0.24$.
+- $\text{Var}(X)=pq=0.6\times0.4=0.24$.
 - Median and mode are both 1, because $p>0.5$.
 
 Intuition: the mean of a 0/1 variable is just the proportion of 1s, and the variance is largest at $p=0.5$ (0.25) and shrinks to 0 when the outcome is certain.
@@ -191,7 +191,7 @@ Intuition: every interval of the same length inside $[a,b]$ has the same probabi
 If $Y=\ln X\sim N(\mu,\sigma^2)$, then $X$ is log-normal. Here $\mu$ and $\sigma$ describe the **log** of $X$, not $X$ itself.
 
 $$
-\operatorname{median}(X)=e^{\mu},\qquad E[X]=e^{\mu+\sigma^2/2},\qquad \operatorname{Var}(X)=(e^{\sigma^2}-1)\,e^{2\mu+\sigma^2}.
+\text{median}(X)=e^{\mu},\qquad E[X]=e^{\mu+\sigma^2/2},\qquad \text{Var}(X)=(e^{\sigma^2}-1)\,e^{2\mu+\sigma^2}.
 $$
 
 | $\sigma$ (with $\mu=0$) | Median | Mean | Variance | Skewness |

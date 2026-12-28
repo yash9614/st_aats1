@@ -52,7 +52,7 @@ Quick reference for commonly used formulas. All notation follows standard conven
 | Weighted mean | $\bar{x}_w = \frac{\sum w_i x_i}{\sum w_i}$ |
 | Trimmed mean | $\bar{x}_{trim} = \frac{1}{n-2p}\sum_{i=p+1}^{n-p} x_{(i)}$ (sorted values) |
 | Mean absolute deviation | $\frac{1}{n}\sum \lvert x_i - \bar{x} \rvert$ |
-| Median absolute deviation | $\text{MAD} = \operatorname{median}(\lvert x_i - m \rvert)$, with $\sigma \approx 1.4826\,\text{MAD}$ |
+| Median absolute deviation | $\text{MAD} = \text{median}(\lvert x_i - m \rvert)$, with $\sigma \approx 1.4826\,\text{MAD}$ |
 | Pearson correlation | $r = \frac{\sum (x_i-\bar x)(y_i-\bar y)}{(n-1)s_x s_y}$ |
 | Expected value | $E[X] = \sum x_i\,p(x_i)$ |
 
@@ -85,7 +85,7 @@ Details: [distributions.md](distributions.md)
 | Two-proportion z | $z = \frac{\hat p_1-\hat p_2}{\sqrt{\hat p(1-\hat p)(1/n_1+1/n_2)}}$, with $\hat p$ the pooled rate |
 | One-way ANOVA | $F = \frac{SS_B/(k-1)}{SS_W/(N-k)}$ |
 | Chi-square expected count | $E_{ij} = R_i C_j / N$, $df=(r-1)(c-1)$ |
-| Permutation p-value | $\frac{\#\{T^* \ge T_{obs}\}+1}{R+1}$ |
+| Permutation p-value | $\frac{\lvert\{T^* \ge T_{obs}\}\rvert + 1}{R+1}$ |
 | Family-wise error | $1-(1-\alpha)^m$, Bonferroni $\alpha/m$ |
 | Sample size (two proportions, approx.) | $n \approx \frac{(z_{1-\alpha/2}+z_{1-\beta})^2\,[p_1(1-p_1)+p_2(1-p_2)]}{(p_1-p_2)^2}$ per group |
 
@@ -132,7 +132,7 @@ Details: [distributions.md](distributions.md)
 |----------|---------|
 | Percentile position ($n+1$ rule) | $\frac{p}{100}(n+1)$ in the sorted data |
 | Population vs sample variance | $\sigma^2=\frac1N\sum(x_i-\mu)^2$, $\ s^2=\frac{1}{n-1}\sum(x_i-\bar x)^2$ |
-| Covariance | $\operatorname{Cov}(X,Y)=\frac{1}{n-1}\sum(x_i-\bar x)(y_i-\bar y)$ |
+| Covariance | $\text{Cov}(X,Y)=\frac{1}{n-1}\sum(x_i-\bar x)(y_i-\bar y)$ |
 | Uniform $U(a,b)$ | mean $\frac{a+b}{2}$, variance $\frac{(b-a)^2}{12}$ |
 | Discrete uniform ($n$ values) | variance $\frac{n^2-1}{12}$ |
 | Pareto survival | $P(X>x)=(x_m/x)^{\alpha}$ |

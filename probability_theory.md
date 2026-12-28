@@ -117,13 +117,13 @@ E[X]=\sum_x x\,p(x)\quad\text{(discrete)},\qquad E[X]=\int x\,f(x)\,dx\quad\text
 $$
 
 $$
-\operatorname{Var}(X)=E[(X-\mu)^2]=E[X^2]-(E[X])^2
+\text{Var}(X)=E[(X-\mu)^2]=E[X^2]-(E[X])^2
 $$
 
 **Rules:**
 - $E[aX+b]=aE[X]+b$
-- $\operatorname{Var}(aX+b)=a^2\operatorname{Var}(X)$
-- $\operatorname{Var}(X+Y)=\operatorname{Var}(X)+\operatorname{Var}(Y)+2\operatorname{Cov}(X,Y)$
+- $\text{Var}(aX+b)=a^2\text{Var}(X)$
+- $\text{Var}(X+Y)=\text{Var}(X)+\text{Var}(Y)+2\text{Cov}(X,Y)$
 
 **Book example (EDA chapter):** a site offers a \$300 service (5% of signups take it), a \$50 one (15%), or nothing (80%). The expected value per signup is $300(0.05)+50(0.15)+0(0.80)=22.5$ dollars.
 

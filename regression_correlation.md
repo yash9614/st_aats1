@@ -11,7 +11,7 @@
 | Kendall $\tau$ | Concordant vs discordant pairs | Yes |
 
 $$
-r=\frac{\operatorname{cov}(X,Y)}{s_X s_Y},\qquad \operatorname{cov}(X,Y)=\frac{1}{n-1}\sum (x_i-\bar x)(y_i-\bar y)
+r=\frac{\text{cov}(X,Y)}{s_X s_Y},\qquad \text{cov}(X,Y)=\frac{1}{n-1}\sum (x_i-\bar x)(y_i-\bar y)
 $$
 
 - $r^2$ in simple linear regression equals $R^2$.
