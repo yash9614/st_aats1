@@ -125,7 +125,7 @@ Handling methods, from simplest to most principled:
 
 Spearman's $\rho$ is Pearson's correlation applied to the **ranks**:
 
-$$r_s=\frac{\operatorname{Cov}(R_X,R_Y)}{\sigma_{R_X}\,\sigma_{R_Y}}\qquad\text{(no ties: } r_s=1-\frac{6\sum d_i^2}{n(n^2-1)}\text{)}$$
+$$r_s=\frac{\text{Cov}(R_X,R_Y)}{\sigma_{R_X}\,\sigma_{R_Y}}\qquad\text{(no ties: } r_s=1-\frac{6\sum d_i^2}{n(n^2-1)}\text{)}$$
 
 Here $d_i$ is the rank difference for each pair.
 
