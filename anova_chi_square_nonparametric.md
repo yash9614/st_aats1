@@ -46,7 +46,7 @@ $$
 
 1. Compute the observed statistic.
 2. Pool the data, shuffle and re-split into the original group sizes. Recompute the statistic.
-3. Repeat $R$ times. Then $p = \dfrac{\text{\#}\{\text{permuted} \ge \text{observed}\} + 1}{R + 1}$.
+3. Repeat $R$ times. Then $p = \dfrac{\lvert\{\text{permuted} \ge \text{observed}\}\rvert + 1}{R + 1}$.
 
 They suit skewed data, small samples, odd statistics such as medians, ratios or a 95th percentile, and unequal group sizes.
 
