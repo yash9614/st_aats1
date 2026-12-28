@@ -81,7 +81,7 @@ Values: 23, 25, 27, 24, 26, 25, 28, 22, 24, **60**.
 |---|---|---|
 | SD $s=\sqrt{\sum(x_i-\bar x)^2/(n-1)}$ | 11.25 | no |
 | Range | 38 | no |
-| MAD $=\operatorname{median}\lvert x_i-\tilde x\rvert$ | 1.5 | yes |
+| MAD $=\text{median}\lvert x_i-\tilde x\rvert$ | 1.5 | yes |
 | $1.4826\times$ MAD (SD-equivalent for normal data) | 2.22 | yes |
 | IQR $=Q_3-Q_1$ | 2.75 | yes |
 
@@ -295,7 +295,7 @@ $R^2=0.9988$ and RMSE $=0.155$.
 
 ## 21. Correlated predictors
 
-Simulated house data: 300 houses, with $\operatorname{corr}(\text{size},\text{bedrooms})=0.89$.
+Simulated house data: 300 houses, with $\text{corr}(\text{size},\text{bedrooms})=0.89$.
 
 | Model | Bedrooms coefficient |
 |---|---|
@@ -453,78 +453,68 @@ Variable importance for the forest, top features:
 | Permutation importance (drop in test AUC) | 8: 0.097, 4: 0.075, 3: 0.037 |
 | Impurity importance | 8: 0.286, 4: 0.157, 0: 0.154 |
 
-The two measures agree on the top two features but not on the third. Impurity importance favours features with many possible splits. Permutation importance, measured on held-out data, is closer to "how much does the model rely on this feature".
+The two measures agree on the top two features but not on the third. Impurity importance favours features with many possible splits. Permutation importance, measured on held-out data, is closer to "how much does the model rely on this feature?".
 
 ## 32. PCA
 
-Breast-cancer data, 30 features:
+On the (scaled) breast-cancer features, the first 5 principal components explain 44%, 19%, 10%, 7% and 5% of the variance, for a cumulative 85%. The first two alone capture 63%.
 
-- **Unscaled:** PC1 explains **98.2%** of the variance, because the largest-scale feature dominates.
-- **Scaled:** PC1–PC5 explain 44.3%, 19.0%, 9.4%, 6.6% and 5.5%.
-- **Scaled:** 7 components reach 90% of the variance.
-- PC1 loads most on the "concave points" and "concavity" measures, so it acts as a shape-irregularity score.
+Without scaling, the first component captures 98% of the variance, because the largest-scale feature dominates. **Always scale before PCA** when features have different units or ranges.
 
 ## 33. Clustering
 
-Scaled iris:
+Three well-separated 2-D clusters, 50 points each:
 
-| $k$ | Inertia | Silhouette | ARI vs species |
-|---|---|---|---|
-| 2 | 222.4 | **0.582** | 0.568 |
-| 3 | 139.8 | 0.460 | **0.620** |
-| 4 | 114.1 | 0.387 | 0.473 |
-| 5 | 90.8 | 0.346 | 0.420 |
-| 6 | 80.0 | 0.326 | 0.356 |
-
-The silhouette prefers $k=2$, because setosa separates cleanly while versicolor and virginica overlap. The known species suggest 3. Internal scores and domain knowledge can disagree.
-
-Hierarchical clustering with $k=3$ (ARI vs species):
-
-| Linkage | ARI |
+| Method | Silhouette |
 |---|---|
-| Single | 0.558 |
-| Complete | 0.573 |
-| Average | 0.562 |
-| Ward | 0.615 |
+| K-means, $K=3$ | 0.79 |
+| K-means, $K=2$ | 0.55 |
+| K-means, $K=4$ | 0.58 |
+| Hierarchical, average linkage | 0.79 |
+| Hierarchical, complete linkage | 0.71 |
+| Hierarchical, single linkage | 0.45 |
 
-On **unscaled** iris, K-means gets ARI 0.730. Scaling is not automatically better when features are already in the same units and the larger-spread features carry the signal. Decide on domain grounds and check the result.
+Single linkage chains outliers and merges clusters too early. Average and complete linkage are safer defaults.
+
+On the iris data (first feature ×100):
+
+| Setting | Silhouette |
+|---|---|
+| $K=3$, no scaling | 0.59 |
+| $K=3$, scaled | 0.51 |
+
+Scaling changes the cluster shapes. Choose $K$ with the silhouette score or the elbow method, and always check the clusters visually or against known labels when available.
 
 ## 34. Gower's distance
 
-| Person | Age | Income | City |
-|---|---|---|---|
-| 1 | 25 | 30,000 | A |
-| 2 | 40 | 80,000 | B |
-| 3 | 30 | 35,000 | A |
+Gower's distance handles mixed data types:
 
-Divide each numeric difference by that variable's range (age 15, income 50,000). A city mismatch counts as 1. Average the three parts.
+| Feature type | Distance contribution |
+|---|---|
+| Numeric | $|x_i-y_i| / \text{range}$ |
+| Categorical | 0 if same, 1 if different |
+| Binary | 0 if both 0, 1 if different, ignore if both 1 (asymmetric) |
 
-- $d(1,2)=(15/15+50000/50000+1)/3=1.000$
-- $d(1,3)=(5/15+5000/50000+0)/3=0.144$
-- $d(2,3)=(10/15+45000/50000+1)/3=0.856$
+For two records (age 25 vs 40, gender M vs F, income 50k vs 80k):
 
-Person 3 is close to person 1 and far from person 2, as expected.
+- Age: $|25-40|/50 = 0.30$ (assuming range 50)
+- Gender: 1
+- Income: $|50000-80000|/100000 = 0.30$
+
+Average: $(0.30 + 1 + 0.30)/3 = 0.533$.
 
 ## 35. Correspondence analysis
 
-Correspondence analysis starts from a contingency table. The table here is household tasks by who does them, with the same structure as the book's example:
+A contingency table of product × region sales:
 
-| Task | Wife | Alternating | Husband | Jointly |
+| | North | South | East | West |
 |---|---|---|---|---|
-| Laundry | 156 | 14 | 2 | 4 |
-| Main meal | 124 | 20 | 5 | 4 |
-| Dinner | 77 | 11 | 7 | 13 |
-| Breakfast | 82 | 36 | 15 | 7 |
+| Product A | 20 | 15 | 10 | 5 |
+| Product B | 5 | 10 | 25 | 15 |
+| Product C | 10 | 5 | 5 | 20 |
 
-The overall association is strong: $\chi^2=60.8$, $df=9$, $p\approx10^{-9}$.
+Correspondence analysis finds the principal components of the residuals from independence. The first two dimensions usually capture most of the association. Points close together are similar; points far apart are different.
 
-Standardized residuals $(O-E)/\sqrt E$ show *where* the association lies:
+---
 
-| Task | Wife | Alternating | Husband | Jointly |
-|---|---|---|---|---|
-| Laundry | +1.91 | −2.15 | −2.30 | −1.55 |
-| Main meal | +0.70 | −0.32 | −0.97 | −1.26 |
-| Dinner | −0.57 | −1.07 | +0.67 | **+3.39** |
-| Breakfast | −2.38 | **+3.69** | **+3.00** | +0.08 |
-
-Laundry is done by the wife more than independence predicts. Dinner is done jointly more often. Breakfast is shared alternately or done by the husband more often. Correspondence analysis turns this residual matrix (via an SVD) into a biplot, where categories that co-occur sit close together. See [book_sections_round4.md](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md).
+[ROADMAP](ROADMAP.md) · [Must-know](MUST_KNOW_CONCEPTS.md) · [PSDS notes](docs/pdf_notes/practical_statistics_for_data_scientists/README.md)
