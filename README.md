@@ -217,3 +217,18 @@ Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
 ### Round 13 additions (statistics questions from scanned handwritten probability notes)
 
 48. [Statistics interview questions, round 13 (52 Q&As)](interview_qa_round13_scanned_probability_notes.md) — counting (LCM pairs, derangements, stars and bars, inclusion-exclusion, circular arrangements), conditional probability and Bayes, expectation by indicators (quiz show, buses, married couples, coupons), joint densities, uniform, Poisson, hypergeometric, normal and exponential problems, covariance and conditional expectation, and waiting-time problems solved by conditioning (miner, prisoner, rat, coin and die patterns) (number checks: code [31](code/31_round13_scanned_notes_checks.py))
+
+### Review feedback additions (interview consolidation, coding, visuals, mocks and gaps)
+
+49. [Master interview Q&A index and canonical answers](INTERVIEW_QA_MASTER_INDEX.md) — every Q&A bank organised by topic with section links, question counts and type tags, plus 12 canonical answers for the most repeated questions. All existing Q&A files are unchanged.
+50. [Glossary](GLOSSARY.md) — searchable A–Z glossary of core terms with topic tags and links to the notes.
+51. [Interview gotchas](INTERVIEW_GOTCHAS.md) — Simpson's paradox, paired vs two-sample tests and grain, interaction terms, p-value fallacies, peeking and multiple testing, common biases, log back-transformation, zero-inflated metrics.
+52. [From-scratch coding interview problems](interview_coding_from_scratch.md) — 9 implementations without `scipy.stats` (permutation tests, bootstrap CIs, OLS, Welch and two-proportion tests, classification metrics and ROC-AUC, weighted statistics, IQR flags, SRM), checked by code [32](code/32_from_scratch_interview_checks.py).
+53. [Visual diagrams guide](VISUAL_DIAGRAMS_GUIDE.md) — Mermaid diagrams for sampling designs, bias–variance diagnosis, ROC vs precision-recall, hierarchical clustering dendrograms and linkage, and experiment interference/peeking checks.
+54. [30-minute mock interviews](mock_interviews_30min.md) — 4 timed mocks (product analytics and A/B testing; inference and regression; SQL + statistics; ML metrics, time series and communication) with answer keys.
+55. [Time-series basics](time_series_basics.md) — trend, seasonality, stationarity, ACF/PACF, walk-forward validation, forecasting metrics and baselines, with 10 Q&As checked by code [33](code/33_time_series_basics.py). Builds on [time_series_fundamentals.md](time_series_fundamentals.md).
+56. [SQL + statistics interview problems](sql_stats_interview_qa.md) — 10 problems combining queries with statistical reasoning (retention, Simpson's paradox, SRM, grain, NULLs, percentiles, rolling windows, funnels).
+57. [Experiment design edge cases](experiment_design_edge_cases.md) — SUTVA, marketplace interference, novelty and primacy, SRM, sequential testing, guardrails and CUPED, with 10 Q&As.
+58. [Stakeholder communication scripts](stakeholder_communication_qa.md) — 12 plain-English explanations for non-technical stakeholders, each with "what NOT to say".
+
+**Progress tracking:** [ROADMAP.md](ROADMAP.md) now has a `- [ ]` checkbox under each phase (Phase 0–13) and a [progress checklist](ROADMAP.md#progress-checklist-review-feedback-additions) for the modules above.

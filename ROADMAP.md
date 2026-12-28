@@ -43,6 +43,8 @@ flowchart TD
 ---
 
 ## Phase 0 — Math foundations
+
+- [ ] **Progress:** Phase 0 complete
 - **Learn:** vectors, dot products and projections, matrices, eigenvalues and eigenvectors, derivatives, the chain rule, gradient descent, the OLS derivation.
 - **Read:** [math_foundations.md](math_foundations.md)
 - **Krish Naik PDFs:** `1-Introduction To Linear algebra`, `3-Vectors`, `15-Vector Length`, `15.1-Projection`, `8to9-Matrix`, `19-eigen Vector`, `1-4 derivatives`, `10-12 Chain rule`
@@ -51,6 +53,8 @@ flowchart TD
 - **Checkpoint:** derive $\hat b_1$ for simple regression, and explain why PCA uses the eigenvectors of the covariance matrix.
 
 ## Phase 1 — Descriptive statistics and EDA
+
+- [ ] **Progress:** Phase 1 complete
 - **Learn:** data types and measurement scales (NOIR); mean, median, mode, trimmed mean, weighted median; coefficient of variation; kurtosis; outlier masking; range, variance, SD, IQR, MAD; percentiles and the five-number summary; histograms, KDE, boxplots; skewness; covariance and correlation.
 - **Read:**
   - [descriptive_statistics_outliers.md](descriptive_statistics_outliers.md)
@@ -71,12 +75,16 @@ flowchart TD
 - **Checkpoint:** given a skewed dataset, choose and justify a center and spread, and find its outliers with the IQR fences.
 
 ## Phase 2 — Probability
+
+- [ ] **Progress:** Phase 2 complete
 - **Learn:** the addition and multiplication rules, conditional probability, independence vs mutually exclusive events, total probability, Bayes' theorem, random variables, expected value and variance, counting.
 - **Read:** [probability_theory.md](probability_theory.md), [concepts_notes.md](concepts_notes.md) (Bayes for rare events, dice-game EV)
 - **Krish Naik PDFs:** `13-Probability Addition rule`, `14-Probability Multiplication Rule`, `4-Random variable`, `8.0-Bayes theorem`
 - **Checkpoint:** solve the base-rate (rare-disease test) question without notes.
 
 ## Phase 3 — Distributions
+
+- [ ] **Progress:** Phase 3 complete
 - **Learn:** PMF, PDF and CDF; Bernoulli, binomial, Poisson, discrete and continuous uniform, normal and the z-score, the empirical rule, log-normal, power law and Pareto, t, chi-square, F, exponential, Weibull; QQ-plots; transformations (log, Box-Cox, Yeo-Johnson).
 - **Read:** [distributions.md](distributions.md), [krish_naik_stats_extracted_notes.md](krish_naik_stats_extracted_notes.md), [codebasics_distributions_outliers_zscore.md](codebasics_distributions_outliers_zscore.md)
 - **PSDS:** [Ch 2](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md) (section 6)
@@ -86,6 +94,8 @@ flowchart TD
 - **Checkpoint:** pick the right distribution for five real scenarios, and explain why the PDF is the slope of the CDF.
 
 ## Phase 4 — Sampling, CLT and bootstrap
+
+- [ ] **Progress:** Phase 4 complete
 - **Learn:** random, stratified, systematic and cluster sampling, sample bias and selection bias, the vast search effect and target shuffling, regression to the mean, sampling distributions, the CLT, standard error, the bootstrap.
 - **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [inferential_statistics.md](inferential_statistics.md) (CLT, bias), [data_types_sampling_missing_data.md](data_types_sampling_missing_data.md) (section 4), [PSDS deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md)
 - **PSDS:** [Ch 2](docs/pdf_notes/practical_statistics_for_data_scientists/ch02_data_and_sampling_distributions.md)
@@ -95,6 +105,8 @@ flowchart TD
 - **Checkpoint:** explain the difference between SD and SE, and bootstrap a CI for a median.
 
 ## Phase 5 — Estimation and confidence intervals
+
+- [ ] **Progress:** Phase 5 complete
 - **Learn:** point vs interval estimates, z and t intervals, intervals for proportions, how sample size changes the margin of error, interpreting a CI correctly.
 - **Read:** [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md), [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md) (estimates), [codebasics_confidence_interval_exercise.md](codebasics_confidence_interval_exercise.md), [casebook CIs](stats_casebook_worked_problems.md#confidence-intervals-z-and-t)
 - **Krish Naik PDFs:** `13-Estimates`; **KN-CS:** `stats4.pdf` and `stats5.pdf` (z and t intervals for the exam-score example)
@@ -103,6 +115,8 @@ flowchart TD
 - **Checkpoint:** compute 90%, 95% and 99% CIs by hand and explain why they get wider.
 
 ## Phase 6 — Hypothesis testing
+
+- [ ] **Progress:** Phase 6 complete
 - **Learn:** $H_0$ and $H_1$, one- vs two-tailed tests, p-values, alpha, Type I and II errors, power; z vs t; one-sample, paired and Welch t-tests; the one-proportion z-test; chi-square (goodness of fit, independence, Yates vs Fisher); ANOVA (one-way by hand, Tukey HSD, repeated measures, two-way); permutation and rank tests; multiple testing.
 - **Read:**
   - [hypothesis_testing_worked_examples.md](hypothesis_testing_worked_examples.md)
@@ -121,6 +135,8 @@ flowchart TD
 - **Checkpoint:** pick and run the right test for six scenarios, and explain a p-value without the common mistakes.
 
 ## Phase 7 — A/B testing and experiments
+
+- [ ] **Progress:** Phase 7 complete
 - **Learn:** control groups, randomization, metric choice, power and sample size, SRM, CUPED, network effects, multi-arm bandits.
 - **Read:** [ab_testing.md](ab_testing.md), [codebasics_ab_design_comparison.md](codebasics_ab_design_comparison.md), [concepts_notes.md](concepts_notes.md) (bucketing, Poisson rates)
 - **PSDS:** [Ch 3](docs/pdf_notes/practical_statistics_for_data_scientists/ch03_experiments_and_significance_testing.md) (sections 1, 10, 11)
@@ -130,6 +146,8 @@ flowchart TD
 - **Checkpoint:** design an A/B test end to end: hypothesis, metric, sample size, analysis plan, pitfalls.
 
 ## Phase 8 — Regression and correlation
+
+- [ ] **Progress:** Phase 8 complete
 - **Learn:**
   - Simple and multiple OLS
   - LINE assumptions and diagnostics: leverage, Cook's distance, VIF, heteroskedasticity
@@ -145,6 +163,8 @@ flowchart TD
 - **Checkpoint:** interpret a coefficient whose sign looks wrong, and choose between ridge and lasso.
 
 ## Phase 9 — Bayesian methods
+
+- [ ] **Progress:** Phase 9 complete
 - **Learn:** prior, likelihood and posterior; Beta-Binomial models; credible vs confidence intervals; Bayesian A/B testing; Thompson sampling; naive Bayes variants (Gaussian, Bernoulli, multinomial).
 - **Read:** [bayesian_methods.md](bayesian_methods.md)
 - **PSDS:** Ch 3 bandits, [Ch 5](docs/pdf_notes/practical_statistics_for_data_scientists/ch05_classification.md) naive Bayes
@@ -152,6 +172,8 @@ flowchart TD
 - **Checkpoint:** compute $P(B > A)$ from two Beta posteriors.
 
 ## Phase 10 — Classification and model evaluation
+
+- [ ] **Progress:** Phase 10 complete
 - **Learn:** logistic regression and odds ratios; LDA; the confusion matrix; precision, recall, F1 and F-beta; ROC/AUC; lift; imbalanced data; cross-validation types; the bias-variance trade-off.
 - **Read:** [model_evaluation_metrics.md](model_evaluation_metrics.md)
 - **PSDS:** [Ch 5](docs/pdf_notes/practical_statistics_for_data_scientists/ch05_classification.md)
@@ -161,6 +183,8 @@ flowchart TD
 - **Checkpoint:** choose a metric and a cutoff for fraud detection vs spam filtering.
 
 ## Phase 11 — Statistical ML
+
+- [ ] **Progress:** Phase 11 complete
 - **Learn:** KNN and scaling, decision trees (Gini and entropy, pruning), bagging and random forests (OOB, importance), boosting (AdaBoost, gradient boosting, XGBoost).
 - **PSDS:** [Ch 6](docs/pdf_notes/practical_statistics_for_data_scientists/ch06_statistical_machine_learning.md)
 - **Krish Naik:** ML notebooks for KNN, decision trees, random forest, AdaBoost, gradient boosting and XGBoost
@@ -169,6 +193,8 @@ flowchart TD
 - **Checkpoint:** explain why random forests reduce variance and boosting reduces bias.
 
 ## Phase 12 — Unsupervised learning and anomaly detection
+
+- [ ] **Progress:** Phase 12 complete
 - **Learn:** PCA; K-means (elbow, silhouette); hierarchical clustering (linkages); DBSCAN (core, border and noise points); Gaussian mixtures (BIC); Gower distance; Isolation Forest.
 - **Read:** [clustering_anomaly_detection.md](clustering_anomaly_detection.md)
 - **PSDS:** [Ch 7](docs/pdf_notes/practical_statistics_for_data_scientists/ch07_unsupervised_learning.md)
@@ -178,6 +204,8 @@ flowchart TD
 - **Checkpoint:** say when DBSCAN beats K-means, and compute a silhouette value by hand.
 
 ## Phase 13 — Interview prep
+
+- [ ] **Progress:** Phase 13 complete
 1. [MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md): one-line definitions to recall quickly.
 2. [formulas_cheatsheet.md](formulas_cheatsheet.md): formulas.
 3. Conceptual Q&A:
@@ -223,3 +251,18 @@ flowchart TD
 ## Round 13 additions (statistics questions from scanned handwritten probability notes)
 
 - [Statistics interview questions, round 13 (52 Q&As)](interview_qa_round13_scanned_probability_notes.md) (answer checks: code [31](code/31_round13_scanned_notes_checks.py))
+
+## Progress checklist (review feedback additions)
+
+Tick a phase above when you can pass its checkpoint. Then work through the interview-readiness and gap modules added after the review feedback:
+
+- [ ] [Master Q&A index and canonical answers](INTERVIEW_QA_MASTER_INDEX.md): find questions by topic and memorise the 12 canonical answers
+- [ ] [Glossary](GLOSSARY.md): look up unfamiliar terms while studying
+- [ ] [Interview gotchas](INTERVIEW_GOTCHAS.md): review the common traps
+- [ ] [From-scratch coding problems](interview_coding_from_scratch.md): implement all 9 problems, then run [code/32](code/32_from_scratch_interview_checks.py)
+- [ ] [Visual diagrams guide](VISUAL_DIAGRAMS_GUIDE.md): redraw the 5 diagrams from memory
+- [ ] [Time-series basics](time_series_basics.md): answer the 10 Q&As, then run [code/33](code/33_time_series_basics.py)
+- [ ] [SQL + statistics problems](sql_stats_interview_qa.md): write the 10 queries before reading the answers
+- [ ] [Experiment design edge cases](experiment_design_edge_cases.md): answer the 10 product-analytics questions
+- [ ] [Stakeholder communication scripts](stakeholder_communication_qa.md): say all 12 scripts out loud
+- [ ] [30-minute mock interviews](mock_interviews_30min.md): complete all 4 mocks under time
