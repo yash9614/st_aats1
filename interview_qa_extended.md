@@ -9,7 +9,7 @@
 3. **In a right-skewed distribution, how are the mean, median and mode ordered?** Mean > median > mode, and the upper quartile gap is larger: $Q_3-Q_2 > Q_2-Q_1$.
 4. **Which measure would you use to impute missing values?** The mode for categorical columns, the median for skewed numeric columns, and the mean for roughly symmetric numeric columns.
 5. **Covariance vs correlation?** Covariance has units and no fixed range. Correlation is covariance divided by both SDs, so it is unitless and lies in $[-1,1]$.
-6. **What does $\operatorname{Cov}(X,X)$ equal?** $\operatorname{Var}(X)$.
+6. **What does $\text{Cov}(X,X)$ equal?** $\text{Var}(X)$.
 7. **How does the number of histogram bins affect interpretation?** Too few bins hide structure such as multimodality, and too many show noise. Try several bin counts or use a KDE.
 
 ## Probability and distributions
