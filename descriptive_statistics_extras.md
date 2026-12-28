@@ -37,7 +37,7 @@
 ## Percentiles, quartiles and the five-number summary
 
 - **Percentile position (the $n+1$ convention):** $\text{position} = \frac{p}{100}(n+1)$ in the sorted data. Interpolate between neighbours when the position isn't a whole number. Software defaults differ: numpy uses linear interpolation by default, and `method="weibull"` gives the $n+1$ rule.
-- **Percentile rank** of $x$: $\frac{\#\{\text{values below } x\}}{n}\times 100$.
+- **Percentile rank** of $x$: $\frac{\lvert\{\text{values below } x\}\rvert}{n}\times 100$.
 - **Five-number summary:** min, $Q_1$, median, $Q_3$, max, which is what a boxplot draws.
 - **Fences:** lower $= Q_1 - 1.5\,IQR$, upper $= Q_3 + 1.5\,IQR$. Points beyond them are drawn as outliers.
 
@@ -69,8 +69,8 @@ flowchart LR
 ## Covariance and correlation
 
 $$
-\operatorname{Cov}(X,Y)=\frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar x)(y_i-\bar y),\qquad \operatorname{Cov}(X,X)=\operatorname{Var}(X),\qquad
-\rho=\frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y}
+\text{Cov}(X,Y)=\frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar x)(y_i-\bar y),\qquad \text{Cov}(X,X)=\text{Var}(X),\qquad
+\rho=\frac{\text{Cov}(X,Y)}{\sigma_X\sigma_Y}
 $$
 
 **Worked example:** hours studied are $[2,3,4,5,6]$ and exam scores are $[50,60,70,80,90]$. The products of deviations are $40, 10, 0, 10, 40$, so $\text{Cov} = 100/4 = 25$ (positive) and $r = 1$.
@@ -102,7 +102,7 @@ For the ages 12, 13, 14, 15 and 16, the range is $16-12=4$. Add one person aged 
 Spearman correlation is the Pearson correlation computed on **ranks**:
 
 $$
-r_s=\frac{\operatorname{Cov}(R(x),R(y))}{\sigma_{R(x)}\,\sigma_{R(y)}}=1-\frac{6\sum d_i^2}{n(n^2-1)}\quad(\text{no ties}).
+r_s=\frac{\text{Cov}(R(x),R(y))}{\sigma_{R(x)}\,\sigma_{R(y)}}=1-\frac{6\sum d_i^2}{n(n^2-1)}\quad(\text{no ties}).
 $$
 
 The notes give this table:
@@ -129,7 +129,7 @@ The notes use a house-price dataset: size and number of rooms rise together with
 
 - Using the mean for skewed data with outliers; use the median.
 - Reporting the range as a measure of spread when outliers exist.
-- Dividing the population variance by $n-1$ or the sample variance by $n$ without thinking about which one is meant. `numpy.var` uses $n$ by default and `pandas` uses $n-1$.
+- Dividing the population variance by $n-1$ or the sample variance by $n$ without thinking about which one is meant. `numpy.var` uses $n$ by default and `pandas` uses $n-1`.
 - Interpreting a Pearson correlation near 0 as "no relationship"; a curved relationship can have $r\approx0$.
 - Treating correlation as causation.
 - Comparing covariance values across variables with different units; use correlation.
