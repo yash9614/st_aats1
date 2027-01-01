@@ -135,3 +135,15 @@ Choice rules of thumb:
 | Naive Bayes | conditional independence of predictors given the class |
 
 Back to: [ROADMAP](ROADMAP.md) · [Pitfalls](statistics_pitfalls.md) · [Index](statistics_materials_index.md)
+
+## 8. Applied methods: worked examples and decision flows
+
+| Situation | Worked example | Decision flow |
+|---|---|---|
+| A policy or rollout changed one group over time | [DiD, small case](causal_inference_practical.md#worked-example-difference-in-differences-small-case) | [Choosing a causal method](VISUAL_DIAGRAMS_GUIDE.md#8-choosing-a-causal-method-for-observational-data) |
+| Users chose a treatment themselves | [Propensity matching and IPW, small case](causal_inference_practical.md#worked-example-propensity-score-matching-and-ipw-small-case) | [Choosing a causal method](VISUAL_DIAGRAMS_GUIDE.md#8-choosing-a-causal-method-for-observational-data) |
+| An experiment needs more power without more users | [CUPED, small case](production_experimentation.md#worked-example-cuped-small-case) | [Peeking and multiple testing](VISUAL_DIAGRAMS_GUIDE.md#10-peeking-and-multiple-testing) |
+| The observed split differs from the planned split | [SRM, small cases](production_experimentation.md#worked-example-srm-small-cases) | [A/B result not significant](VISUAL_DIAGRAMS_GUIDE.md#7-the-ab-test-is-not-significant-what-next) |
+| A forecast model must be chosen | [Stationarity, ACF/PACF, Ljung–Box, ARIMA vs baseline](time_series_fundamentals.md#worked-example-stationarity-diagnostics-acfpacf-ljungbox-and-arima-vs-a-baseline) | [Time-series model choice](VISUAL_DIAGRAMS_GUIDE.md#9-time-series-model-choice) |
+| A metric moved unexpectedly | — | [Metric debug flow](VISUAL_DIAGRAMS_GUIDE.md#6-a-metric-moved-unexpectedly-debug-flow) |
+| An interval is needed | — | [Choosing a CI method](VISUAL_DIAGRAMS_GUIDE.md#11-choosing-a-confidence-interval-method) |

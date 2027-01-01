@@ -4,7 +4,7 @@ A phased learning path through this repo. Each phase lists what to learn, which 
 
 > Time estimates assume about 1 hour a day. Short on time? Do the **Must-know** items first ([MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)).
 >
-> **Short on time? Start with [START_HERE.md](START_HERE.md)**, a 36-hour core track with tracks by goal. This ROADMAP is the complete map. Its phase estimates for Phases 0–12 add up to about 80–98 days at 1 hour a day (roughly 80–98 hours), before the ongoing interview phase; START_HERE covers the statistics core, experiments, regression and applied [projects](projects/README.md) in 36 hours and leaves the rest for later.
+> **Last updated 2027-01-01:** see the [changelog](CHANGELOG.md). **Short on time? Start with [START_HERE.md](START_HERE.md)**, which offers 2-, 4- and 8-week paths, a 36-hour core track and tracks by goal. This ROADMAP is the complete map. Its phase estimates for Phases 0–12 add up to about 80–98 days at 1 hour a day (roughly 80–98 hours), before the ongoing interview phase; START_HERE covers the statistics core, experiments, regression and applied [projects](projects/README.md) in 36 hours and leaves the rest for later.
 
 ```mermaid
 flowchart TD

@@ -64,4 +64,4 @@ This project is deliberately a case where the key assumption fails, because chec
 - Use a wild cluster bootstrap for inference with only 60 clusters.
 - Add staggered adoption dates and see why two-way fixed effects can be biased there.
 
-Related notes: [practical causal inference](../../causal_inference_practical.md).
+Related notes: [practical causal inference](../../causal_inference_practical.md). Small hand-checkable case: [DiD worked example](../../causal_inference_practical.md#worked-example-difference-in-differences-small-case). Observational alternative: [causal case notebook](../notebooks/observational_causal_case.ipynb).

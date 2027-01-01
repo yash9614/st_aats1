@@ -1,6 +1,6 @@
 # Start Here: A Guided Path Through This Repo
 
-This repo is a large reference library: more than 100 notes, 13 rounds of interview questions and 33 code scripts. You do not need to read it from top to bottom. This page gives you a **short, ordered core track (36 hours, about 3 weeks at 12 hours a week)**, three tracks by goal, a list of what to skip for now, and a way to use the question banks without reading them linearly.
+This repo is a large reference library: more than 100 notes, 13 rounds of interview questions and 33 code scripts. You do not need to read it from top to bottom. This page gives you a **short, ordered core track (36 hours, about 3 weeks at 12 hours a week)**, [compressed 2-, 4- and 8-week paths](#compressed-paths-2-4-or-8-weeks), tracks by goal, a list of what to skip for now, and a way to use the question banks without reading them linearly.
 
 - Want the full, phase-by-phase map of every file? Use the [ROADMAP](ROADMAP.md). It stays the complete reference; this page is the short route through it.
 - Want to check a claim against a textbook or paper? See [Sources and verification](SOURCES_AND_VERIFICATION.md).
@@ -12,8 +12,100 @@ This repo is a large reference library: more than 100 notes, 13 rounds of interv
 |---|---|---|
 | Learn the core properly, then apply it | [Core track](#core-track-36-hours-about-3-weeks) | 36 h, about 3 weeks |
 | Interview in about two weeks | [2-week interview sprint](#track-a-2-week-interview-sprint-28-hours) | 28 h |
+| About a month for a solid first pass | [4-week path](#4-week-path-40-hours) | 40 h |
+| Two months for a thorough pass | [8-week path](#8-week-path-64-hours) | 64 h |
 | Use statistics at work (analysis, experiments, forecasts) | [Practical / work track](#track-b-practical--work-track-32-hours) | 32 h |
 | You know the basics and want a refresh | [Refresher](#track-c-refresher-8-hours) | 8 h |
+
+## Compressed paths: 2, 4 or 8 weeks
+
+Choose by the time you have. Each path lists the **minimum files** to read and a **minimum question set**, named by the sections of the [master Q&A index](INTERVIEW_QA_MASTER_INDEX.md#index-by-topic). The paths build on each other: the 4-week path extends the 2-week sprint, and the 8-week path extends the 4-week path.
+
+| Time available | Path | Hours | Pace |
+|---|---|---|---|
+| 2 weeks | [2-week interview sprint](#2-week-interview-sprint-28-hours) | 28 | about 2 h/day |
+| 4 weeks | [4-week path](#4-week-path-40-hours) | 40 | about 10 h/week |
+| 8 weeks | [8-week path](#8-week-path-64-hours) | 64 | about 8 h/week |
+
+The [36-hour core track](#core-track-36-hours-about-3-weeks) is the topic-by-topic version of roughly the 4-week path, for anyone who prefers stages to weeks.
+
+### 2-week interview sprint (28 hours)
+
+The day-by-day plan is in [Track A](#track-a-2-week-interview-sprint-28-hours) below. Minimum set:
+
+**Minimum files**
+- [Must-know concepts](MUST_KNOW_CONCEPTS.md)
+- [Descriptive statistics extras](descriptive_statistics_extras.md)
+- [Sampling, bootstrap, CLT and CIs](sampling_bootstrap_clt.md)
+- [Hypothesis testing worked examples](hypothesis_testing_worked_examples.md)
+- [Which test or method](which_test_or_method.md)
+- [A/B testing](ab_testing.md) and [experiment design edge cases](experiment_design_edge_cases.md)
+- [Correlation and regression](regression_correlation.md)
+- [Canonical answers](INTERVIEW_QA_MASTER_INDEX.md#canonical-answers-high-frequency-core)
+- [Project 1: A/B readout](projects/01_ab_test_srm_cuped/README.md)
+
+**Minimum question set (about 70 questions)**
+
+| Master-index section | Questions in section | Use |
+|---|---|---|
+| [Round 5: descriptive statistics](interview_qa_round5.md#descriptive-statistics) | 11 | all |
+| [Round 5: probability and counting](interview_qa_round5.md#probability-and-counting) | 16 | first 8 |
+| [Round 9: sampling, CLT, bootstrap and confidence intervals](interview_qa_distributions_and_applied_round9.md#c-sampling-clt-bootstrap--confidence-intervals-2026) | 7 | all |
+| [Round 5: hypothesis testing](interview_qa_round5.md#hypothesis-testing) | 17 | all |
+| [Round 5: experiments and A/B testing](interview_qa_round5.md#experiments-and-ab-testing) | 10 | all |
+| [Round 5: regression and correlation](interview_qa_round5.md#regression-and-correlation) | 13 | all |
+| [Experiment design edge cases: interview questions](experiment_design_edge_cases.md#interview-questions) | 10 | first 5 |
+
+### 4-week path (40 hours)
+
+For a solid first pass that includes applied work.
+
+| Week | Focus | Minimum files | Hours | Running total |
+|---|---|---|---|---|
+| 1 | Describe data, probability, distributions | [Descriptive statistics and outliers](descriptive_statistics_outliers.md), [descriptive extras](descriptive_statistics_extras.md), [probability theory](probability_theory.md), [distributions: quick reference](distributions.md#quick-reference); run [code/01](code/01_eda_location_variability.py), [code/02](code/02_distributions.py) | 9 | 9 |
+| 2 | Sampling, CIs, hypothesis tests | [Sampling, bootstrap, CLT and CIs](sampling_bootstrap_clt.md), [hypothesis testing worked examples](hypothesis_testing_worked_examples.md), [ANOVA, chi-square and resampling](anova_chi_square_nonparametric.md), [which test or method](which_test_or_method.md); run [code/03](code/03_bootstrap_ci_clt.py), [code/05](code/05_anova_chisquare_multiple_testing.py) | 11 | 20 |
+| 3 | A/B testing, experiments, regression | [A/B testing](ab_testing.md), [production experimentation](production_experimentation.md) including the [CUPED worked example](production_experimentation.md#worked-example-cuped-small-case), [experiment edge cases](experiment_design_edge_cases.md), [correlation and regression](regression_correlation.md); [Project 1](projects/01_ab_test_srm_cuped/README.md) | 11 | 31 |
+| 4 | Applied topics and interview practice | [Causal inference](causal_inference_practical.md) including the [DiD worked example](causal_inference_practical.md#worked-example-difference-in-differences-small-case), [time series fundamentals](time_series_fundamentals.md) including the [diagnostics worked example](time_series_fundamentals.md#worked-example-stationarity-diagnostics-acfpacf-ljungbox-and-arima-vs-a-baseline), [Project 4](projects/04_causal_diff_in_diff/README.md), [canonical answers](INTERVIEW_QA_MASTER_INDEX.md#canonical-answers-high-frequency-core), two [mocks](mock_interviews_30min.md) | 9 | 40 |
+| | **Total** | | **40** | |
+
+**Minimum question set (about 140 questions):** the 2-week set, plus:
+
+| Master-index section | Questions in section |
+|---|---|
+| [Round 5: random variables and distributions](interview_qa_round5.md#random-variables-and-distributions) | 17 |
+| [Round 5: sampling and estimation](interview_qa_round5.md#sampling-and-estimation) | 15 |
+| [Round 6: experiments and A/B tests in practice](interview_qa_round6_practical.md#experiments-and-ab-tests-in-practice) | 16 |
+| [Round 6: regression and causal questions in practice](interview_qa_round6_practical.md#regression-and-causal-questions-in-practice) | 11 |
+| [Time-series basics Q&A](time_series_basics.md#interview-questions-with-worked-numbers) | 10 |
+
+### 8-week path (64 hours)
+
+For a thorough pass that also covers ML-adjacent statistics, coding and communication.
+
+| Week | Focus | Minimum files | Hours | Running total |
+|---|---|---|---|---|
+| 1 | Describe data, probability | Week 1 of the 4-week path, plus [data types, sampling and missing data](data_types_sampling_missing_data.md) | 7 | 7 |
+| 2 | Distributions and sampling | [Distributions](distributions.md), [sampling, bootstrap, CLT and CIs](sampling_bootstrap_clt.md); run [code/03](code/03_bootstrap_ci_clt.py) | 7 | 14 |
+| 3 | Hypothesis testing | [Hypothesis testing worked examples](hypothesis_testing_worked_examples.md), [ANOVA, chi-square and resampling](anova_chi_square_nonparametric.md), [casebook tests](stats_casebook_worked_problems.md#t-tests-paired-and-welch) | 8 | 22 |
+| 4 | A/B testing and production experiments | [A/B testing](ab_testing.md), [production experimentation](production_experimentation.md), [experiment edge cases](experiment_design_edge_cases.md); [Project 1](projects/01_ab_test_srm_cuped/README.md) and the [A/B case notebook](projects/notebooks/ab_test_full_case.ipynb) | 9 | 31 |
+| 5 | Regression and drivers | [Correlation and regression](regression_correlation.md), [model evaluation metrics](model_evaluation_metrics.md); [Project 2](projects/02_regression_drivers/README.md) | 8 | 39 |
+| 6 | Causal inference and time series | [Causal inference](causal_inference_practical.md) with both worked examples, [time series fundamentals](time_series_fundamentals.md) with the diagnostics example, [time-series basics](time_series_basics.md); [Project 4](projects/04_causal_diff_in_diff/README.md), [Project 3](projects/03_time_series_forecast/README.md), [causal notebook](projects/notebooks/observational_causal_case.ipynb) | 10 | 49 |
+| 7 | Bayesian ideas, classification metrics, resampling | [Bayesian methods](bayesian_methods.md), [model evaluation: classification metrics](model_evaluation_metrics.md), [clustering](clustering_anomaly_detection.md); [Project 6](projects/06_bootstrap_permutation/README.md), [Project 5](projects/05_segmentation_validation/README.md) | 8 | 57 |
+| 8 | Interview consolidation | [Canonical answers](INTERVIEW_QA_MASTER_INDEX.md#canonical-answers-high-frequency-core), [gotchas](INTERVIEW_GOTCHAS.md), [from-scratch coding](interview_coding_from_scratch.md), [SQL + statistics](sql_stats_interview_qa.md), [stakeholder scripts](stakeholder_communication_qa.md), all 4 [mocks](mock_interviews_30min.md) | 7 | 64 |
+| | **Total** | | **64** | |
+
+**Minimum question set (about 215 questions):** the 4-week set, plus:
+
+| Master-index section | Questions in section |
+|---|---|
+| [Round 6: comparing groups and practical tests](interview_qa_round6_practical.md#comparing-groups-and-practical-tests) | 11 |
+| [StrataScratch: advanced A/B testing and causal inference](stratascratch_stats_ab_causal.md#advanced-ab-testing-and-causal-inference) | 6 |
+| [Round 5: Bayesian statistics](interview_qa_round5.md#bayesian-statistics) | 8 |
+| [Round 6: model evaluation and classification in practice](interview_qa_round6_practical.md#model-evaluation-and-classification-in-practice) | 12 |
+| [Round 5: time series and ML-adjacent statistics](interview_qa_round5.md#time-series-and-ml-adjacent-statistics) | 8 |
+| [From-scratch interview problems](interview_coding_from_scratch.md#problems) | 9 |
+| [SQL + statistics interview problems](sql_stats_interview_qa.md#problems) | 10 |
+| [Stakeholder communication scripts](stakeholder_communication_qa.md#scripts) | 12 |
 
 ## Core track (36 hours, about 3 weeks)
 
