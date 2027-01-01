@@ -60,4 +60,4 @@ The new page increased sessions per user by about 0.12–0.14 sessions (roughly 
 - Estimate $\theta$ on control only, or with cross-fitting, and compare.
 - Try CUPED with a weaker covariate and see how the variance reduction changes with $\rho$.
 
-Related notes: [A/B testing](../../ab_testing.md), [SRM](../../experiment_design_edge_cases.md#4-sample-ratio-mismatch), [CUPED](../../experiment_design_edge_cases.md#7-cuped-variance-reduction).
+Related notes: [A/B testing](../../ab_testing.md), [SRM](../../experiment_design_edge_cases.md#4-sample-ratio-mismatch), [CUPED](../../experiment_design_edge_cases.md#7-cuped-variance-reduction). Full narrative case: [A/B case notebook](../notebooks/ab_test_full_case.ipynb). Small hand-checkable cases: [CUPED](../../production_experimentation.md#worked-example-cuped-small-case) and [SRM](../../production_experimentation.md#worked-example-srm-small-cases).

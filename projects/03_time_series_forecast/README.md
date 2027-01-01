@@ -86,4 +86,4 @@ Holt–Winters beats every baseline clearly: on the rolling evaluation its MAE i
 - Try prediction intervals from simulation in statsmodels and compare coverage.
 - Evaluate horizons of 1, 3 and 6 months separately.
 
-Related notes: [time-series basics](../../time_series_basics.md), [time series fundamentals](../../time_series_fundamentals.md).
+Related notes: [time-series basics](../../time_series_basics.md), [time series fundamentals](../../time_series_fundamentals.md). Small worked diagnostics: [stationarity, ACF/PACF, Ljung–Box and ARIMA vs a baseline](../../time_series_fundamentals.md#worked-example-stationarity-diagnostics-acfpacf-ljungbox-and-arima-vs-a-baseline).

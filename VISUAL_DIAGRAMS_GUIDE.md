@@ -1,6 +1,6 @@
 # Visual Diagrams Guide
 
-Five Mermaid diagrams for topics that are easier to understand visually: sampling designs, the bias–variance tradeoff, ROC vs precision-recall curves, hierarchical clustering dendrograms, and experiment diagnostics for interference and peeking. GitHub renders the `mermaid` blocks below directly. Labels that contain parentheses, colons or slashes are quoted so the diagrams stay valid.
+Eleven Mermaid diagrams for topics that are easier to understand visually: sampling designs, the bias–variance tradeoff, ROC vs precision-recall curves, hierarchical clustering dendrograms, and experiment diagnostics for interference and peeking. GitHub renders the `mermaid` blocks below directly. Labels that contain parentheses, colons or slashes are quoted so the diagrams stay valid.
 
 ## Contents
 
@@ -9,6 +9,12 @@ Five Mermaid diagrams for topics that are easier to understand visually: samplin
 - [3. ROC vs precision-recall curves and threshold movement](#3-roc-vs-precision-recall-curves-and-threshold-movement)
 - [4. Hierarchical clustering dendrogram and linkage choice](#4-hierarchical-clustering-dendrogram-and-linkage-choice)
 - [5. Experiment design, interference and peeking diagnostic](#5-experiment-design-interference-and-peeking-diagnostic)
+- [6. A metric moved unexpectedly: debug flow](#6-a-metric-moved-unexpectedly-debug-flow)
+- [7. The A/B test is not significant: what next](#7-the-ab-test-is-not-significant-what-next)
+- [8. Choosing a causal method for observational data](#8-choosing-a-causal-method-for-observational-data)
+- [9. Time-series model choice](#9-time-series-model-choice)
+- [10. Peeking and multiple testing](#10-peeking-and-multiple-testing)
+- [11. Choosing a confidence interval method](#11-choosing-a-confidence-interval-method)
 
 ## 1. Sampling designs comparison
 
@@ -152,3 +158,111 @@ flowchart TD
 ---
 
 Related: [INTERVIEW_QA_MASTER_INDEX.md](INTERVIEW_QA_MASTER_INDEX.md) · [ROADMAP.md](ROADMAP.md) · [README.md](README.md)
+
+
+## 6. A metric moved unexpectedly: debug flow
+
+Use this when a dashboard metric jumps or drops and someone asks why.
+
+```mermaid
+flowchart TD
+    A["A metric moved unexpectedly"] --> B{"Did data collection or definitions change?"}
+    B -- "Yes" --> C["Fix logging, filters, joins or metric definition, then recompute"]
+    B -- "No" --> D{"Is the move within normal variation?"}
+    D -- "Yes" --> E["Compare with history and a confidence interval; keep monitoring"]
+    D -- "No" --> F{"Is the move concentrated in one segment?"}
+    F -- "Yes" --> G["Inspect that segment: mix shift, outage, campaign or bots"]
+    F -- "No" --> H{"Did an experiment, release or external event happen?"}
+    H -- "Yes" --> I["Estimate its effect with a proper comparison group"]
+    H -- "No" --> J["Check seasonality, calendar effects and outliers"]
+    G --> K["Write up cause, evidence and uncertainty"]
+    I --> K
+    J --> K
+```
+
+## 7. The A/B test is not significant: what next
+
+```mermaid
+flowchart TD
+    A["A/B result is not significant"] --> B{"Did the SRM check pass?"}
+    B -- "No" --> C["Debug assignment and logging before interpreting anything"]
+    B -- "Yes" --> D{"Was the planned sample size reached?"}
+    D -- "No" --> E["Keep running to the planned end; do not stop on interim looks"]
+    D -- "Yes" --> F{"Does the confidence interval rule out the smallest worthwhile effect?"}
+    F -- "Yes" --> G["Conclude no practically meaningful effect; do not ship for this metric"]
+    F -- "No" --> H["Inconclusive: the test was underpowered for that effect"]
+    H --> I["Options: more traffic, a lower-variance metric such as CUPED, or a larger change"]
+    G --> J["Report effect size and interval, not just the p-value"]
+    I --> J
+```
+
+## 8. Choosing a causal method for observational data
+
+```mermaid
+flowchart TD
+    A["Estimate a causal effect without a randomized experiment"] --> B{"Is there a sharp eligibility cutoff?"}
+    B -- "Yes" --> C["Regression discontinuity around the cutoff"]
+    B -- "No" --> D{"Is there an instrument that shifts treatment only?"}
+    D -- "Yes" --> E["Instrumental variables"]
+    D -- "No" --> F{"Are there pre and post periods for treated and comparison groups?"}
+    F -- "Yes" --> G["Difference-in-differences; check parallel pre-trends"]
+    F -- "No" --> H{"Are the likely confounders measured?"}
+    H -- "Yes" --> I["Regression adjustment, propensity matching or weighting; check balance"]
+    H -- "No" --> J["Do not claim causality; collect better data or randomize"]
+```
+
+## 9. Time-series model choice
+
+```mermaid
+flowchart TD
+    A["Forecast a time series"] --> B["Plot the series and compute a naive and seasonal-naive baseline"]
+    B --> C{"Trend or seasonality present?"}
+    C -- "Yes" --> D["Difference, seasonal difference or transform; confirm with ADF and KPSS"]
+    C -- "No" --> E["Read ACF and PACF"]
+    D --> E
+    E --> F{"Seasonal spikes?"}
+    F -- "Yes" --> G["Seasonal model: SARIMA or Holt-Winters with seasonality"]
+    F -- "No" --> H["Non-seasonal model: ARIMA or exponential smoothing"]
+    G --> I["Check residual Ljung-Box and compare AIC candidates"]
+    H --> I
+    I --> J{"Beats the baseline in rolling-origin evaluation?"}
+    J -- "Yes" --> K["Use the model and report intervals"]
+    J -- "No" --> L["Keep the baseline"]
+```
+
+## 10. Peeking and multiple testing
+
+```mermaid
+flowchart TD
+    A["Planning to test significance"] --> B{"Will results be checked repeatedly over time?"}
+    B -- "Yes" --> C{"Can interim looks be planned in advance?"}
+    C -- "Yes" --> D["Use a sequential design: alpha spending or always-valid intervals"]
+    C -- "No" --> E["Fix the sample size and end date, then analyse once"]
+    B -- "No" --> F{"More than one metric, variant or segment?"}
+    F -- "Yes" --> G["Correct for multiple comparisons: Bonferroni, Holm or FDR"]
+    F -- "No" --> H["Single test at the pre-set alpha"]
+    D --> I["Report the design and the correction used"]
+    E --> I
+    G --> I
+    H --> I
+```
+
+## 11. Choosing a confidence interval method
+
+```mermaid
+flowchart TD
+    A["Need an interval for a quantity"] --> B{"Which quantity?"}
+    B -- "Mean" --> C{"Small sample and strongly skewed data?"}
+    C -- "No" --> D["t interval"]
+    C -- "Yes" --> E["Bootstrap interval, BCa if skewed"]
+    B -- "Proportion" --> F{"Small n or proportion near 0 or 1?"}
+    F -- "Yes" --> G["Wilson or exact interval"]
+    F -- "No" --> H["Wald interval"]
+    B -- "Median, ratio or other statistic" --> E
+    B -- "Time series forecast" --> I["Interval from forecast errors at each horizon"]
+    D --> J["State the confidence level and the repeated-sampling interpretation"]
+    E --> J
+    G --> J
+    H --> J
+    I --> J
+```

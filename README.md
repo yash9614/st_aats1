@@ -2,13 +2,17 @@
 
 A focused repository of statistics notes, formulas, practical code patterns, and interview questions (conceptual + coding-style with solutions), aligned with high-priority StrataScratch and FAANG-style topics.
 
-> **New here? Start with [START_HERE.md](START_HERE.md).** It gives a 36-hour core track (about 3 weeks) that links the exact files and sections in order, plus a 2-week interview sprint, a practical/work track and an 8-hour refresher, with checkpoints and a "skip for now" list. The full phase-by-phase map remains the [ROADMAP](ROADMAP.md). For applied practice, see the [projects](projects/README.md); to check claims against textbooks and papers, see [Sources and verification](SOURCES_AND_VERIFICATION.md).
+> **Last updated: 2027-01-01. What's new:** compressed 2-, 4- and 8-week paths, worked examples for DiD, matching/IPW, CUPED, SRM and time-series diagnostics, two executed case notebooks, six more decision-flow diagrams, and a [changelog](CHANGELOG.md).
+
+> **New here? Start with [START_HERE.md](START_HERE.md).** Choose a path by the time you have: **[2 weeks](START_HERE.md#2-week-interview-sprint-28-hours) (28 h)**, **[4 weeks](START_HERE.md#4-week-path-40-hours) (40 h)** or **[8 weeks](START_HERE.md#8-week-path-64-hours) (64 h)**. It also gives a 36-hour core track (about 3 weeks) that links the exact files and sections in order, plus a practical/work track and an 8-hour refresher, with checkpoints and a "skip for now" list. The full phase-by-phase map remains the [ROADMAP](ROADMAP.md). For applied practice, see the [projects](projects/README.md); to check claims against textbooks and papers, see [Sources and verification](SOURCES_AND_VERIFICATION.md).
 
 ## Contents
 
 | File | Description |
 |------|-------------|
-| [START_HERE.md](START_HERE.md) | **Short guided path: 36-hour core track, tracks by goal, checkpoints, skip-for-now list** |
+| [START_HERE.md](START_HERE.md) | **Short guided path: 2-, 4- and 8-week compressed paths, 36-hour core track, tracks by goal, checkpoints, skip-for-now list** |
+| [CHANGELOG.md](CHANGELOG.md) | **History of rounds and pull requests, newest first** |
+| [projects/notebooks/](projects/notebooks/README.md) | **Two executed case notebooks on simulated data: a full A/B analysis and an observational causal sketch** |
 | [projects/](projects/README.md) | **Six end-to-end applied projects (A/B with SRM and CUPED, regression drivers, forecasting, difference-in-differences, segmentation, bootstrap/permutation), each with a runnable script and recorded output** |
 | [SOURCES_AND_VERIFICATION.md](SOURCES_AND_VERIFICATION.md) | **Primary references by content area, and a log of spot-checked claims** |
 | [ROADMAP.md](ROADMAP.md) | **Phased learning path (Phase 0–13), with a Mermaid roadmap linking every file, book chapter, Krish Naik PDF and script** |
@@ -71,7 +75,7 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, CI vs prediction intervals, splines (PSDS Ch 4) |
 | [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial A/B tests, Thompson sampling, naive Bayes (PSDS Ch 3 and 5) |
 | [docs/pdf_notes/practical_statistics_for_data_scientists/](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | **Chapter notes for *Practical Statistics for Data Scientists*, 2nd ed. (all 7 chapters), 50 interview Q&As, a 196-term [glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md) and [deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md), plus round-4 [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md) and [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md)** |
-| [code/](code/README.md) | 33 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, 23 checks the round-5 numerical answers, 24 checks the round-6 numerical answers, 25 checks the round-7 worked examples from the Stats notes, 26–27 check the round-8 additions, and 28–29 check the round-9 practical distribution examples and interview Q&As (see [requirements.txt](requirements.txt)) |
+| [code/](code/README.md) | 34 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, 23 checks the round-5 numerical answers, 24 checks the round-6 numerical answers, 25 checks the round-7 worked examples from the Stats notes, 26–27 check the round-8 additions, and 28–29 check the round-9 practical distribution examples and interview Q&As , and 34 checks the worked examples for DiD, matching/IPW, CUPED, SRM and time-series diagnostics (see [requirements.txt](requirements.txt)) |
 | [statistics_materials_index.md](statistics_materials_index.md) | Index of notes and topics |
 
 ## Suggested Learning Path

@@ -2,7 +2,7 @@
 
 Six end-to-end projects that take one question from data to a stakeholder write-up. Each project follows the same structure: question, dataset, EDA, method choice with justification, assumption checks, analysis, effect sizes and confidence intervals, interpretation, a stakeholder write-up template, and extensions.
 
-Every number in these write-ups comes from running the project's script. Each folder contains the script (`analysis.py`) and its recorded output (`output.txt`). Two projects use **simulated data with a fixed seed**; they are labelled as simulated.
+Every number in these write-ups comes from running the project's script. Each folder contains the script (`analysis.py`) and its recorded output (`output.txt`). Two projects use **simulated data with a fixed seed**; they are labelled as simulated. For narrative full-case walkthroughs, see the two executed [case notebooks](notebooks/README.md).
 
 | # | Project | Question | Data | Main methods |
 |---|---|---|---|---|
