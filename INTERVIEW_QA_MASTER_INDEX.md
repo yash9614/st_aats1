@@ -46,11 +46,11 @@ One searchable map of every interview Q&A bank in this repo, grouped by topic, p
 | [Round 5](interview_qa_round5.md) | 123 (+70 flashcards) | tagged by style and difficulty | same file |
 | [Round 6 practical](interview_qa_round6_practical.md) | 104 (+58 flashcards) | [Numerical], [Case] | same file |
 | [Round 9 distributions and applied](interview_qa_distributions_and_applied_round9.md) | 45 | [Conceptual], [Numerical] | same file |
-| [Round 10 industry](interview_qa_industry_round10.md) | 15 | [Conceptual], [Case] | same file |
+| [Round 10 industry](interview_qa_industry_round10.md) | 18 | [Conceptual], [Case] | same file |
 | [Round 12 compilation](interview_qa_round12_pdf_compilation.md) | 29 | [Conceptual], [Numerical] | same file |
 | [Round 13 probability notes](interview_qa_round13_scanned_probability_notes.md) | 52 | [Numerical] probability | same file |
 | [StrataScratch stats, A/B and causal](stratascratch_stats_ab_causal.md) | 20 | [Case] | same file |
-| **Existing total** | **683** | | |
+| **Existing total** | **686** | | |
 | [From-scratch coding problems (new)](interview_coding_from_scratch.md) | 9 | [Coding] | same file, checked by [code/32](code/32_from_scratch_interview_checks.py) |
 | [Time-series basics (new)](time_series_basics.md) | 10 | [Conceptual], [Numerical] | same file, checked by [code/33](code/33_time_series_basics.py) |
 | [SQL + statistics (new)](sql_stats_interview_qa.md) | 10 | [SQL] | same file |
