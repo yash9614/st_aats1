@@ -64,6 +64,7 @@ Cleaned and structured notes extracted via OCR from the image-based PDF lectures
   2. Collect data / perform experiment
   3. Calculate test statistic
   4. Decide: Accept H₀ or Reject H₀
+  - *Correction:* say **fail to reject H₀** rather than "accept H₀". A non-significant result means the data did not provide enough evidence against H₀, not that H₀ is true.
 - Example in notes: College pass percentage (sample vs hypothesized population percentage).
 
 ---

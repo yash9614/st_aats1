@@ -3,6 +3,8 @@
 A phased learning path through this repo. Each phase lists what to learn, which repo files to read, the matching chapter of *Practical Statistics for Data Scientists* (2nd ed., abbreviated **PSDS**), the related Krish Naik lecture PDFs in [Nrish_Karik_SataDience/Stats](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/Stats) or [/ML](https://github.com/yash9614/Nrish_Karik_SataDience/tree/main/ML), runnable code, and a checkpoint for testing yourself. Round 3 adds worked problems from the [Krish Naik "Complete Statistics" folder](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials/tree/main/Complete%20Statistics) (marked **KN-CS**) and PSDS deep dives. Round 4 adds more from the book: [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md), [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md), [worked examples](worked_examples_book_round4.md), the [decision guide](which_test_or_method.md) and [pitfalls](statistics_pitfalls.md).
 
 > Time estimates assume about 1 hour a day. Short on time? Do the **Must-know** items first ([MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)).
+>
+> **Short on time? Start with [START_HERE.md](START_HERE.md)**, a 36-hour core track with tracks by goal. This ROADMAP is the complete map. Its phase estimates for Phases 0–12 add up to about 80–98 days at 1 hour a day (roughly 80–98 hours), before the ongoing interview phase; START_HERE covers the statistics core, experiments, regression and applied [projects](projects/README.md) in 36 hours and leaves the rest for later.
 
 ```mermaid
 flowchart TD

@@ -44,7 +44,7 @@ python code/01_eda_location_variability.py
 | [32_from_scratch_interview_checks.py](32_from_scratch_interview_checks.py) | Review feedback | From-scratch interview implementations without `scipy.stats`: permutation tests, bootstrap percentile CIs, OLS, Welch t-test and two-proportion z-test (with normal and t tails), confusion-matrix metrics and ROC-AUC, weighted statistics, IQR flags and SRM chi-square; self-checking with assertions; stdlib + numpy only |
 | [33_time_series_basics.py](33_time_series_basics.py) | Review feedback | Worked numbers for [time_series_basics.md](../time_series_basics.md): ACF, seasonal differencing, MAE/RMSE/MAPE/sMAPE/MASE, naive, seasonal-naive, moving-average and SES baselines, and walk-forward validation; stdlib + numpy only |
 
-Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.1, statsmodels 0.15 and scikit-learn 1.10.
+Each script prints its results, and a few use `assert` to check a known answer. Tested with Python 3.13, numpy 2.6.0, scipy 1.18.1, pandas 3.1.2, statsmodels 0.15.0 and scikit-learn 1.10.0 (pinned in [requirements.txt](../requirements.txt)). Applied projects live in [projects/](../projects/README.md).
 
 Chapter notes: [docs/pdf_notes/practical_statistics_for_data_scientists/](../docs/pdf_notes/practical_statistics_for_data_scientists/README.md)
 

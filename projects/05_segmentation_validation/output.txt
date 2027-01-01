@@ -1,0 +1,78 @@
+=== Project 5: segmentation with validation (seaborn penguins) ===
+rows = 344, missing per column: {'species': 0, 'island': 0, 'bill_length_mm': 2, 'bill_depth_mm': 2, 'flipper_length_mm': 2, 'body_mass_g': 2, 'sex': 11}
+rows used (complete measurements) = 342
+
+--- EDA ---
+       bill_length_mm  bill_depth_mm  flipper_length_mm  body_mass_g
+count          342.00         342.00             342.00       342.00
+mean            43.92          17.15             200.92      4201.75
+std              5.46           1.97              14.06       801.95
+min             32.10          13.10             172.00      2700.00
+25%             39.22          15.60             190.00      3550.00
+50%             44.45          17.30             197.00      4050.00
+75%             48.50          18.70             213.00      4750.00
+max             59.60          21.50             231.00      6300.00
+correlations:
+                   bill_length_mm  bill_depth_mm  flipper_length_mm  body_mass_g
+bill_length_mm              1.000         -0.235              0.656        0.595
+bill_depth_mm              -0.235          1.000             -0.584       -0.472
+flipper_length_mm           0.656         -0.584              1.000        0.871
+body_mass_g                 0.595         -0.472              0.871        1.000
+species counts: {'Adelie': 151, 'Gentoo': 123, 'Chinstrap': 68}
+PCA explained variance ratio: [0.688, 0.193, 0.091, 0.027]
+
+--- Choosing K (K-means, n_init=20) ---
+   inertia  silhouette
+k                     
+2  565.708       0.532
+3  379.393       0.447
+4  300.400       0.400
+5  232.605       0.379
+6  204.393       0.368
+7  187.029       0.331
+
+--- Methods compared (silhouette; ARI vs held-back species) ---
+                           silhouette  ARI_vs_species
+method                                               
+K-means k=2                     0.532           0.655
+hierarchical ward k=2           0.532           0.655
+hierarchical average k=2        0.532           0.655
+hierarchical complete k=2       0.532           0.655
+K-means k=3                     0.447           0.793
+hierarchical ward k=3           0.454           0.916
+hierarchical average k=3        0.442           0.637
+hierarchical complete k=3       0.452           0.895
+
+--- Segment profiles (K-means, k=3), original units ---
+         bill_length_mm  bill_depth_mm  flipper_length_mm  body_mass_g    n
+segment                                                                    
+0                  47.5           18.8              196.9       3902.0   87
+1                  47.5           15.0              217.2       5076.0  123
+2                  38.2           18.1              188.4       3584.7  132
+segment x species:
+species  Adelie  Chinstrap  Gentoo
+segment                           
+0            24         63       0
+1             0          0     123
+2           127          5       0
+segment x island:
+island   Biscoe  Dream  Torgersen
+segment                          
+0             7     69         11
+1           123      0          0
+2            37     55         40
+mean silhouette by segment: {0: 0.301, 1: 0.568, 2: 0.431}
+points with negative silhouette: 5
+
+--- Stability: 200 bootstrap reclusterings (K-means k=3) ---
+ARI vs full-data segmentation: mean = 0.939, 5th pct = 0.844, min = 0.770
+ARI across 50 single-start seeds: min = 0.467, mean = 0.913
+
+--- Scaling check ---
+unscaled K-means k=3: silhouette = 0.577, ARI vs species = 0.314
+
+--- k=2 segmentation vs species ---
+species  Adelie  Chinstrap  Gentoo
+row_0                             
+0           151         68       0
+1             0          0     123
