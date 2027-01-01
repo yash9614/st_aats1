@@ -14,7 +14,9 @@ Most A/B tests reduce to a two-sample hypothesis test or a two-proportion z-test
 
 ### Continuous metrics (time on page, revenue, latency)
 
-$$ Z = \frac{\bar{x}_B - \bar{x}_A}{\sqrt{\frac{s_A^2}{n_A} + \frac{s_B^2}{n_B}}} $$
+$$ t = \frac{\bar{x}_B - \bar{x}_A}{\sqrt{\frac{s_A^2}{n_A} + \frac{s_B^2}{n_B}}} $$
+
+Because the standard deviations are estimated from the samples ($s_A$, $s_B$), this is the **Welch t statistic**, compared with a t distribution whose degrees of freedom are given by the Welch–Satterthwaite formula. For large samples the t distribution is close to the standard normal, so treating it as a z statistic gives almost the same p-value.
 
 ### Proportions (conversion rate, click-through rate)
 

@@ -2,10 +2,15 @@
 
 A focused repository of statistics notes, formulas, practical code patterns, and interview questions (conceptual + coding-style with solutions), aligned with high-priority StrataScratch and FAANG-style topics.
 
+> **New here? Start with [START_HERE.md](START_HERE.md).** It gives a 36-hour core track (about 3 weeks) that links the exact files and sections in order, plus a 2-week interview sprint, a practical/work track and an 8-hour refresher, with checkpoints and a "skip for now" list. The full phase-by-phase map remains the [ROADMAP](ROADMAP.md). For applied practice, see the [projects](projects/README.md); to check claims against textbooks and papers, see [Sources and verification](SOURCES_AND_VERIFICATION.md).
+
 ## Contents
 
 | File | Description |
 |------|-------------|
+| [START_HERE.md](START_HERE.md) | **Short guided path: 36-hour core track, tracks by goal, checkpoints, skip-for-now list** |
+| [projects/](projects/README.md) | **Six end-to-end applied projects (A/B with SRM and CUPED, regression drivers, forecasting, difference-in-differences, segmentation, bootstrap/permutation), each with a runnable script and recorded output** |
+| [SOURCES_AND_VERIFICATION.md](SOURCES_AND_VERIFICATION.md) | **Primary references by content area, and a log of spot-checked claims** |
 | [ROADMAP.md](ROADMAP.md) | **Phased learning path (Phase 0–13), with a Mermaid roadmap linking every file, book chapter, Krish Naik PDF and script** |
 | [MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md) | 72 must-know concepts in one or two lines each, with a concept mind map |
 | [industry_readiness_checklist.md](industry_readiness_checklist.md) | **Checklist of topics expected in DS interviews and product analytics work (core + Round 11 gaps)** |
@@ -66,12 +71,12 @@ A focused repository of statistics notes, formulas, practical code patterns, and
 | [regression_correlation.md](regression_correlation.md) | Correlation, OLS, diagnostics, CI vs prediction intervals, splines (PSDS Ch 4) |
 | [bayesian_methods.md](bayesian_methods.md) | Bayesian updating, Beta-Binomial A/B tests, Thompson sampling, naive Bayes (PSDS Ch 3 and 5) |
 | [docs/pdf_notes/practical_statistics_for_data_scientists/](docs/pdf_notes/practical_statistics_for_data_scientists/README.md) | **Chapter notes for *Practical Statistics for Data Scientists*, 2nd ed. (all 7 chapters), 50 interview Q&As, a 196-term [glossary](docs/pdf_notes/practical_statistics_for_data_scientists/glossary.md) and [deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md), plus round-4 [book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md) and [revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md)** |
-| [code/](code/README.md) | 29 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, 23 checks the round-5 numerical answers, 24 checks the round-6 numerical answers, 25 checks the round-7 worked examples from the Stats notes, 26–27 check the round-8 additions, and 28–29 check the round-9 practical distribution examples and interview Q&As (see [requirements.txt](requirements.txt)) |
+| [code/](code/README.md) | 33 runnable Python scripts: 01–10 follow the book chapters, 11–16 cover the round-2 topics, 17–19 cover the round-3 casebook and book deep dives, 20–22 reproduce the round-4 worked examples, 23 checks the round-5 numerical answers, 24 checks the round-6 numerical answers, 25 checks the round-7 worked examples from the Stats notes, 26–27 check the round-8 additions, and 28–29 check the round-9 practical distribution examples and interview Q&As (see [requirements.txt](requirements.txt)) |
 | [statistics_materials_index.md](statistics_materials_index.md) | Index of notes and topics |
 
 ## Suggested Learning Path
 
-> **New:** follow the phased **[ROADMAP](ROADMAP.md)** (Phase 0 math → Phase 13 interview prep). For quick revision, use **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)** and the **[Industry Readiness Checklist](industry_readiness_checklist.md)**. The numbered list below is the original order.
+> **Start with [START_HERE.md](START_HERE.md)** for the short guided path. For the full map, follow the phased **[ROADMAP](ROADMAP.md)** (Phase 0 math → Phase 13 interview prep). For quick revision, use **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)** and the **[Industry Readiness Checklist](industry_readiness_checklist.md)**. The numbered list below is the original order.
 
 1. [Codebasics Key Takeaways](codebasics_key_takeaways.md) — foundations
 2. [Descriptive Statistics & Outliers](descriptive_statistics_outliers.md) + [Formulas Cheatsheet](formulas_cheatsheet.md)
@@ -208,7 +213,7 @@ Related NLP notes: [yash9614/grnd_a](https://github.com/yash9614/grnd_a)
 
 ---
 
-**Last updated**: December 2026
+**Last updated**: January 2027
 
 ### Round 12 additions (statistics questions from a 2020 data science interview compilation)
 

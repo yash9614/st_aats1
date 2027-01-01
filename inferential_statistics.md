@@ -15,7 +15,7 @@ This justifies normal-based confidence intervals and z-tests for means and propo
 
 ## Confidence Intervals
 
-A range that is likely to contain the true population parameter at a chosen confidence level (commonly 95%).
+An interval produced by a procedure that, if sampling were repeated many times, would contain the true population parameter in a chosen percentage of cases (commonly 95%). For any single computed interval the parameter is fixed, so it is not correct to say there is a 95% probability that the parameter lies inside it (see [sampling_bootstrap_clt.md](sampling_bootstrap_clt.md#pitfalls)).
 
 Large-sample formula for a mean (known σ):
 
@@ -90,8 +90,9 @@ Larger effect sizes and larger sample sizes both increase statistical power.
 
 ### When to Use Z-Test vs T-Test
 
-- Use the **Z-test** when the sample size is > 30 (and σ is known or well-estimated).
-- Use the **T-test** when the sample size is ≤ 30 (or when σ is unknown and we use the sample standard deviation).
+- Use the **Z-test** when the population standard deviation σ is **known** and the data are roughly normal or the sample is large.
+- Use the **T-test** when σ is **unknown** and estimated by the sample standard deviation $s$. This applies at any sample size; for large $n$ the t critical values are very close to the z values.
+- The common rule "z if n > 30, t otherwise" is a simplification. What decides between z and t is whether σ is known, not the sample size alone. See the [z vs t decision tree](hypothesis_testing_worked_examples.md#z-test-or-t-test).
 
 ## A/B Testing
 

@@ -1,0 +1,37 @@
+=== Project 1: A/B test readout (SIMULATED data, seed 20270101 ) ===
+rows: 20000
+
+--- EDA: per-variant summary ---
+          pre_sessions                      sessions                      converted                     
+                 count   mean    std median    count   mean    std median     count   mean    std median
+variant                                                                                                 
+control          10021  4.024  2.012    4.0    10021  5.427  2.148   5.38     10021  0.125  0.331    0.0
+treatment         9979  3.998  2.006    4.0     9979  5.548  2.176   5.52      9979  0.127  0.333    0.0
+sessions skewness (all users): 0.141
+corr(pre_sessions, sessions): 0.559
+pre-period balance (treatment - control pre_sessions): -0.0264 95% CI [-0.0820, 0.0293], p = 0.354
+
+--- SRM check (chi-square goodness of fit vs planned 50/50) ---
+control = 10021, treatment = 9979, chi2 = 0.088, p = 0.7665
+broken log: control = 9994, treatment = 9503, chi2 = 12.365, p = 0.000437
+
+--- Primary metric: sessions per user (Welch t-test) ---
+control mean = 5.4269, treatment mean = 5.5484
+difference = 0.1216 (2.24% relative), 95% CI [0.0616, 0.1815], p = 7.032e-05, df = 19992.1
+Cohen's d = 0.0562
+Mann-Whitney U (robustness check) p = 4.486e-05
+
+--- CUPED adjustment using pre_sessions ---
+theta = 0.6013
+variance after CUPED / before = 0.6880 (reduction 31.2%); 1 - rho^2 = 0.6880
+CUPED difference = 0.1374, 95% CI [0.0877, 0.1871], p = 6.022e-08
+CI width raw = 0.1199, CUPED = 0.0994 (17.1% narrower)
+relative CUPED lift = 2.53% [1.62%, 3.45%]
+
+--- Secondary metric: conversion (two-proportion z-test) ---
+control = 1256/10021 (12.53%), treatment = 1263/9979 (12.66%)
+difference = 0.12 pp, 95% CI [-0.80, 1.04] pp, z = 0.262, p = 0.7934
+relative lift = 0.98%
+
+--- Why SRM matters: same analysis on the broken log ---
+broken-log difference = 0.3818, 95% CI [0.3231, 0.4405], p = 4.817e-37

@@ -2,7 +2,10 @@
 
 ## Start Here
 
+- **[START_HERE.md](START_HERE.md)**: short guided path (36-hour core track and tracks by goal)
 - **[ROADMAP.md](ROADMAP.md)**: phased learning path (Phase 0–13)
+- **[projects/](projects/README.md)**: six end-to-end applied projects
+- **[SOURCES_AND_VERIFICATION.md](SOURCES_AND_VERIFICATION.md)**: primary references and spot-check log
 - **[MUST_KNOW_CONCEPTS.md](MUST_KNOW_CONCEPTS.md)**: 72 concepts for quick recall
 - **[which_test_or_method.md](which_test_or_method.md)**: decision guide for choosing a test or method
 
@@ -61,7 +64,7 @@
 | [Deep dives](docs/pdf_notes/practical_statistics_for_data_scientists/book_deep_dives.md) | Vast search effect, target shuffling, regression to the mean, weighted median, failure rates, sampling designs, two-way ANOVA, Chebyshev |
 | [Book sections in depth](docs/pdf_notes/practical_statistics_for_data_scientists/book_sections_round4.md) | Prediction vs explanation, stepwise, weighted regression, high-cardinality factors, GLM, lift/uplift, Mahalanobis, variable importance, correspondence analysis, exhaustive permutation |
 | [Revision points](docs/pdf_notes/practical_statistics_for_data_scientists/revision_points.md) | Key ideas of each chapter, condensed |
-| [code/](code/README.md) | 24 runnable Python scripts + [requirements.txt](requirements.txt) |
+| [code/](code/README.md) | 33 runnable Python scripts + [requirements.txt](requirements.txt) |
 
 ## Topics Covered (aligned with common StrataScratch / FAANG questions)
 

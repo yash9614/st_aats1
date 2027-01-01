@@ -1,0 +1,59 @@
+=== Project 6: bootstrap and permutation (seaborn tips) ===
+rows = 244
+
+--- EDA ---
+       total_bill     tip  tip_pct    size
+count      244.00  244.00   244.00  244.00
+mean        19.79    3.00    16.08    2.57
+std          8.90    1.38     6.11    0.95
+min          3.07    1.00     3.56    1.00
+25%         13.35    2.00    12.91    2.00
+50%         17.80    2.90    15.48    2.00
+75%         24.13    3.56    19.15    3.00
+max         50.81   10.00    71.03    6.00
+skewness: tip = 1.456, tip_pct = 3.329
+        count    mean  median    std
+smoker                              
+Yes        93  16.320  15.385  8.512
+No        151  15.933  15.562  3.991
+
+--- Bootstrap CI for the median tip % (all tables) ---
+median tip % = 15.477; percentile 95% CI [14.959, 16.110]; bootstrap SE = 0.291
+BCa 95% CI [14.961, 16.138]
+mean tip % = 16.080; t-interval [15.310, 16.850]; BCa bootstrap [15.406, 16.990]
+
+--- Smokers minus non-smokers: tip % ---
+mean difference = 0.387 pp, bootstrap percentile 95% CI [-1.320, 2.337]
+median difference = -0.178 pp, bootstrap percentile 95% CI [-1.508, 1.920]
+Welch t-test on means: t = 0.411, df = 117.3, p = 0.6817, 95% CI [-1.476, 2.249]
+Cohen's d = 0.063
+Levene test (spread): stat = 14.737, p = 0.0002; SD smokers = 8.512, SD non-smokers = 3.991
+
+--- Permutation tests (difference of means and of medians) ---
+difference of means: p = 0.6175
+difference of medians: p = 0.8273
+Mann-Whitney U: p = 0.5607
+
+--- Spread: SD ratio smokers / non-smokers ---
+SD ratio = 2.133, bootstrap percentile 95% CI [1.307, 3.144]
+permutation test on SD difference: p = 0.0004
+
+--- Outlier sensitivity ---
+ total_bill  tip  tip_pct smoker
+       7.25 5.15    71.03    Yes
+       9.60 4.00    41.67    Yes
+       3.07 1.00    32.57    Yes
+without the single largest tip %: mean difference = -0.208 pp, bootstrap 95% CI [-1.587, 1.261]
+
+--- Confounding check ---
+time    Lunch  Dinner
+smoker               
+Yes     0.247   0.753
+No      0.298   0.702
+mean party size by smoker: {'Yes': 2.409, 'No': 2.669}
+median tip % by smoker and time:
+        median         count       
+time     Lunch  Dinner Lunch Dinner
+smoker                             
+Yes     15.432  14.933    23     70
+No      15.349  15.625    45    106
