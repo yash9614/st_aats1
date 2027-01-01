@@ -79,5 +79,7 @@ The measurements recover a clear "large penguin" segment (segment 1, exactly the
 - Try DBSCAN and see whether it finds the same groups.
 - Profile segments with variables not used for clustering (island, sex).
 - Repeat the bootstrap stability check for K = 2 and K = 4.
+- Validate segments against an outcome that was not used to build them. For example, in an employee or customer segmentation, compare a held-out outcome such as attrition or churn across segments with a chi-square test, and report Cramér's V as well as the p-value. A public example of this pattern, with a candid limitations section, is [anay-singh-gh/Employee-Segmentation-Clustering-Model](https://github.com/anay-singh-gh/Employee-Segmentation-Clustering-Model) (MIT license). Its silhouette at K = 3 is 0.086, a useful contrast with the well-separated penguins here.
+- Check that segment names are not tied to arbitrary cluster IDs, so they survive retraining.
 
 Related notes: [clustering and anomaly detection](../../clustering_anomaly_detection.md).
