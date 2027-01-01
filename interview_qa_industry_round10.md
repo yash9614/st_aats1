@@ -107,6 +107,18 @@ DBSCAN is better for:
 
 It isolates points by randomly partitioning features. Anomalies are easier to isolate (fewer splits needed) and receive higher anomaly scores.
 
+**16. A segmentation keeps an outcome such as attrition out of the clustering features, then compares attrition across segments with a chi-square test. What does a significant result tell you?**
+
+It tells you the attrition rate differs across segments more than chance would suggest, so the segments carry information about that outcome. It does not say the segments *cause* attrition, and it does not predict who will leave. With large samples even tiny differences become significant, so also report an effect size such as Cramér's $V = \sqrt{\chi^2 / (n \cdot (\min(r, c) - 1))}$ and the segment rates themselves. Check that expected counts are large enough (a common rule is at least 5 in most cells).
+
+**17. An outlier check flags $|z| > 3$ on a heavily right-skewed variable such as sales, and marks well over a hundred ordinary-looking rows. Why, and what would you use instead?**
+
+The z-score assumes a roughly symmetric distribution. On a right-skewed variable the long tail inflates the standard deviation, but the rule still treats the distribution as if it were symmetric, and the many moderately large values in the tail can cross the threshold. Use the IQR rule on the log-transformed values, a robust z-score based on the median and MAD, or percentile cut-offs, and look at the flagged rows before removing anything. Extreme values can be real and important. See also the [masking problem with z-scores](interview_qa_distributions_and_applied_round9.md#f-applied-scenarios-from-complete-statistics--psds-4145) and the [casebook comparison of outlier rules](stats_casebook_worked_problems.md#outlier-detection-z-score-masking-vs-iqr-vs-robust-z).
+
+**18. A segmentation maps segment names to cluster IDs. What can go wrong after retraining, and how do you check the segments are stable?**
+
+Cluster IDs from K-means are arbitrary, so retraining can permute them and silently swap the names. Match new clusters to old ones by centroid similarity, or assign names from profile rules. For stability, compare clusterings from different seeds and from bootstrap or subsampled data using ARI, which ignores label numbering. Seed checks alone miss sensitivity to the sample.
+
 ---
 
 ## Production & Practical Questions

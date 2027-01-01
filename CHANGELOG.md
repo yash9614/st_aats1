@@ -2,6 +2,11 @@
 
 A short history of this repository, newest first. Dates are the merge or commit dates in IST. See the [README](README.md) for the current contents and [START_HERE.md](START_HERE.md) for the guided paths.
 
+## 2027-01-02 — Portfolio review: segmentation validation questions
+
+- Three questions (16–18) added to [Round 10 industry](interview_qa_industry_round10.md#clustering--unsupervised): chi-square validation of segments against a held-out outcome with Cramér's V, z-score outlier flags on skewed data, and cluster-ID label drift with stability checks.
+- [Project 5](projects/05_segmentation_validation/README.md#7-extensions): two extensions on held-out outcome validation and segment naming.
+
 ## 2027-01-01 — Second-iteration review (this pull request)
 
 - **Compressed paths:** [START_HERE.md](START_HERE.md#compressed-paths-2-4-or-8-weeks) now has 2-week (28 h), 4-week (40 h) and 8-week (64 h) paths, each with minimum files and a minimum question set named by master-index sections.
